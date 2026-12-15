@@ -1,0 +1,120 @@
+{
+  "lang": "zh-CN",
+  "siteTitle": "弧光 H1｜桌面台灯",
+  "siteDescription": "12W、Ra97、2700–5000K 可调，一盏从傍晚用到深夜的台灯。",
+  "theme": {
+    "palette": "paper"
+  },
+  "share": {
+    "image": "media/product-hero.jpg"
+  },
+  "footer": {
+    "text": "顺丰包邮，七天无理由",
+    "sign": "弧光"
+  },
+  "productName": "弧光 H1 台灯",
+  "tagline": "色温从傍晚的暖调到深夜的白，旋一下就好",
+  "heroImage": "media/gen-lamp-hero.jpg",
+  "gallery": [
+    {
+      "src": "media/gen-lamp-detail.jpg",
+      "alt": "转轴与灯头细节"
+    },
+    {
+      "src": "media/gen-lamp-desk.jpg",
+      "alt": "书桌上的弧光 H1"
+    }
+  ],
+  "sellingPoints": [
+    {
+      "title": "Ra97，纸不发绿",
+      "desc": "显色指数 97，看印刷样张和画册不会偏色；灯下拍照片也不用另补光。"
+    },
+    {
+      "title": "2700K 到 5000K",
+      "desc": "旋钮无级调色温，傍晚 2700K 看闲书，深夜 5000K 改稿，中间不用换灯。"
+    },
+    {
+      "title": "一个转轴，两个方向",
+      "desc": "灯头可上下 120°、左右 45°，底座只有 160mm，桌上不占地方。"
+    }
+  ],
+  "specs": [
+    {
+      "label": "功率",
+      "value": "12W（整机）"
+    },
+    {
+      "label": "光通量",
+      "value": "900lm"
+    },
+    {
+      "label": "色温",
+      "value": "2700–5000K 无级"
+    },
+    {
+      "label": "显色指数",
+      "value": "Ra97 / R9 90"
+    },
+    {
+      "label": "眩光",
+      "value": "UGR < 16"
+    },
+    {
+      "label": "材质",
+      "value": "压铸铝 + PC 扩散板"
+    },
+    {
+      "label": "尺寸",
+      "value": "底座 Ø160 × 高 420mm"
+    },
+    {
+      "label": "重量",
+      "value": "1.8kg"
+    },
+    {
+      "label": "供电",
+      "value": "DC 24V / 1A 适配器"
+    },
+    {
+      "label": "寿命",
+      "value": "30000 小时（L70）"
+    }
+  ],
+  "scenarios": [
+    {
+      "title": "傍晚读书",
+      "desc": "2700K、30% 亮度，光只落在书页上，旁边的人不觉得刺眼。",
+      "image": "media/gen-lamp-desk.jpg"
+    },
+    {
+      "title": "深夜改稿",
+      "desc": "5000K 拉满，桌面 500lux，纸上的铅笔线看得清。",
+      "image": "media/gen-lamp-detail.jpg"
+    }
+  ],
+  "price": {
+    "amount": "¥699",
+    "note": "含 24V 适配器，两年质保"
+  },
+  "buyUrl": "https://example.com/buy/h1",
+  "faq": [
+    {
+      "q": "能当补光灯用吗？",
+      "a": "可以，Ra97 色偏很小；但它不是影视灯，不能调频闪。"
+    },
+    {
+      "q": "灯珠坏了能换吗？",
+      "a": "灯头模块可整体更换，¥180，寄回换新。"
+    },
+    {
+      "q": "有电池版吗？",
+      "a": "没有。这一版只做有线，为了不牺牲亮度和显色。"
+    }
+  ],
+  "contact": {
+    "phone": "400-000-0000",
+    "email": "hi@arc-light.example.com",
+    "hours": "周一至周五 10:00–18:00"
+  }
+}

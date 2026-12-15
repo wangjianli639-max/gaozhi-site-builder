@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="{{lang}}">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>{{siteTitle}}</title>
+<meta name="description" content="{{siteDescription}}">
+<meta name="theme-color" content="#f7f5f0">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{{siteTitle}}">
+<meta property="og:description" content="{{siteDescription}}">
+<meta property="og:image" content="{{share.image}}">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="assets/runtime.css">
+<link rel="stylesheet" href="assets/theme.css">
+</head>
+<body>
+
+<div class="sheet" id="top">
+
+  <div class="rail">
+    <span>{{enName}}</span>
+    <span class="rail-yr">{{derived.year}}</span>
+    <a href="#contact">联系</a>
+  </div>
+
+  <div class="doc">
+
+    <header class="cover">
+      <p class="meta">年度说明 · {{foundedYear}} 年至今</p>
+      <h1>{{companyName}}</h1>
+      {{#if slogan}}<p class="lead">{{slogan|br}}</p>{{/if}}
+      <div class="rule"></div>
+    </header>
+
+    {{#if intro}}
+    <section class="sec" id="overview" data-reveal>
+      <p class="sec-no">00 &nbsp;/&nbsp; 概览</p>
+      <div class="col2">
+        <div class="body drop">{{intro|br}}</div>
+        {{#if stats}}
+        <table class="kv">
+          {{#each stats}}
+          <tr><th>{{label}}</th><td>{{value}}</td></tr>
+          {{/each}}
+        </table>
+        {{/if}}
+      </div>
+    </section>
+    {{/if}}
+
+    {{#unless derived.hidden.businesses}}
+    {{#if businesses}}
+    <section data-sec="businesses" class="sec" id="biz" data-reveal>
+      <p class="sec-no">01 &nbsp;/&nbsp; 业务</p>
+      <ol class="lines">
+        {{#each businesses}}
+        <li class="line">
+          <span class="no">{{@number}}</span>
+          <div class="line-body">
+            <h2>{{title}}</h2>
+            {{#if desc}}<p>{{desc}}</p>{{/if}}
+          </div>
+          {{#if image}}<figure class="line-fig"><img src="{{image}}" alt="{{title}}" data-lightbox></figure>{{/if}}
+        </li>
+        {{/each}}
+      </ol>
+    </section>
+    {{/if}}
+    {{/unless}}
+
+    {{#unless derived.hidden.milestones}}
+    {{#if milestones}}
+    <section data-sec="milestones" class="sec" id="story" data-reveal>
+      <p class="sec-no">02 &nbsp;/&nbsp; 大事记</p>
+      <table class="log">
+        {{#each milestones}}
+        <tr><th>{{year}}</th><td>{{text}}</td></tr>
+        {{/each}}
+      </table>
+    </section>
+    {{/if}}
+    {{/unless}}
+
+    {{#unless derived.hidden.team}}
+    {{#if team}}
+    <section data-sec="team" class="sec" id="team" data-reveal>
+      <p class="sec-no">03 &nbsp;/&nbsp; 人员</p>
+      <ul class="roster">
+        {{#each team}}
+        <li>
+          {{#if photo}}<img src="{{photo}}" alt="{{name}}">{{/if}}
+          <span class="rn">{{name}}</span>
+          <span class="rr">{{role}}</span>
+        </li>
+        {{/each}}
+      </ul>
+    </section>
+    {{/if}}
+    {{/unless}}
+
+    {{#unless derived.hidden.contact}}
+    <section data-sec="contact" class="sec" id="contact" data-reveal>
+      <p class="sec-no">04 &nbsp;/&nbsp; 联系</p>
+      <table class="kv wide">
+        {{#if contact.address}}<tr><th>地址</th><td>{{contact.address}}</td></tr>{{/if}}
+        {{#if contact.email}}<tr><th>邮箱</th><td><a href="mailto:{{contact.email}}">{{contact.email}}</a></td></tr>{{/if}}
+        {{#if contact.phone}}<tr><th>电话</th><td><button type="button" data-copy="{{contact.phone}}">{{contact.phone}}</button></td></tr>{{/if}}
+        {{#if contact.hours}}<tr><th>时间</th><td>{{contact.hours}}</td></tr>{{/if}}
+        {{#if contact.mapUrl}}<tr><th>地图</th><td><a href="{{contact.mapUrl}}" target="_blank" rel="noopener">在地图上查看</a></td></tr>{{/if}}
+      </table>
+    </section>
+    {{/unless}}
+
+    {{#each customSections}}
+    <section data-block="{{@index}}" class="sec" data-reveal>
+      <p class="sec-no">{{title}}</p>
+      {{#if kicker}}<p class="kick">{{kicker}}</p>{{/if}}
+      {{#if image}}<figure class="wide-fig"><img src="{{image}}" alt="{{imageAlt}}" data-lightbox></figure>{{/if}}
+      {{#if body}}<div class="body">{{body|br}}</div>{{/if}}
+    </section>
+    {{/each}}
+
+    <footer class="foot">
+      <div class="rule"></div>
+      {{#if footer.sign}}<span class="sign">{{footer.sign}}</span>{{/if}}
+      {{#if footer.text}}<span class="ftext">{{footer.text}}</span>{{/if}}
+      <span class="pg">— {{derived.year}} —</span>
+    </footer>
+
+  </div>
+</div>
+
+<script src="assets/runtime.js"></script>
+</body>
+</html>

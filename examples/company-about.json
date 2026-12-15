@@ -1,0 +1,85 @@
+{
+  "lang": "zh-CN",
+  "siteTitle": "拾光食堂｜社区里的一顿热饭",
+  "siteDescription": "开在小区门口的社区食堂，每天中午三百份，六十岁以上半价。",
+  "theme": {
+    "palette": "moss"
+  },
+  "share": {
+    "image": "media/company-biz-1.jpg"
+  },
+  "footer": {
+    "text": "六十岁以上凭证件半价",
+    "sign": "拾光食堂"
+  },
+  "companyName": "拾光食堂",
+  "enName": "SHIGUANG KITCHEN",
+  "logo": "media/logo.svg",
+  "slogan": "一顿热饭，\n不让人走远。",
+  "intro": "食堂开在两个小区中间，中午十一点半开饭，晚上五点半开饭。\n菜单一周一换，固定四菜一汤；六十岁以上半价，行动不便的老人可以打电话留饭。",
+  "foundedYear": "2019",
+  "stats": [
+    {
+      "value": "6 年",
+      "label": "开了多久"
+    },
+    {
+      "value": "300 份",
+      "label": "每天中午"
+    },
+    {
+      "value": "11 人",
+      "label": "厨房与前厅"
+    }
+  ],
+  "businesses": [
+    {
+      "title": "堂食",
+      "desc": "四十个座位，中午翻两轮。窗口点菜，米饭自己盛，汤免费加。",
+      "image": "media/gen-kitchen-hall.jpg"
+    },
+    {
+      "title": "留饭与送餐",
+      "desc": "打一个电话我们留一份，志愿者中午送到家，饭盒可回收。",
+      "image": "media/gen-chef.jpg"
+    },
+    {
+      "title": "周末长桌",
+      "desc": "每月最后一个周六摆一张长桌，谁都能来，自带一个菜也行。",
+      "image": "media/gen-granary.jpg"
+    }
+  ],
+  "milestones": [
+    {
+      "year": "2019",
+      "text": "租下小区门口的两间门面，只做中午一顿。"
+    },
+    {
+      "year": "2021",
+      "text": "加了晚餐和留饭，志愿者从 3 人变成 14 人。"
+    },
+    {
+      "year": "2024",
+      "text": "换掉全部灶具，厨房装了明档，客人能看见炒菜。"
+    }
+  ],
+  "team": [
+    {
+      "name": "陈师傅",
+      "role": "主厨",
+      "photo": "media/gen-chef.jpg"
+    },
+    {
+      "name": "阿岚",
+      "role": "前厅与送餐协调",
+      "photo": "media/gen-coach.jpg"
+    }
+  ],
+  "contact": {
+    "address": "上海市某某区某某路 12 号 1 层",
+    "phone": "021-0000-0000",
+    "email": "hi@shiguang.example.com",
+    "hours": "11:30–13:30 / 17:30–19:30，周一休",
+    "mapUrl": "https://uri.amap.com/search?keyword=%E7%A4%BE%E5%8C%BA%E9%A3%9F%E5%A0%82"
+  }
+}

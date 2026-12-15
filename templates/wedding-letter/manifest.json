@@ -1,0 +1,139 @@
+{
+  "id": "wedding-letter",
+  "name": "一封信",
+  "category": "wedding",
+  "version": "1.0.0",
+  "description": "全篇按一封信来排：竖排姓名、窄栏正文、错落的相片，适合不想放太多照片、想让人读完的人",
+  "thumb": "thumb.svg",
+  "schema": "../../schema/wedding.schema.json",
+  "engine": "1.0",
+  "sections": [
+    {
+      "id": "header",
+      "name": "姓名与时间",
+      "required": true,
+      "fields": [
+        "siteTitle",
+        "siteDescription",
+        "theme.palette",
+        "share.image",
+        "groom",
+        "bride",
+        "date",
+        "dateText",
+        "lunarText",
+        "time",
+        "venue",
+        "cover",
+        "invitation"
+      ]
+    },
+    {
+      "id": "countdown",
+      "name": "倒计时",
+      "required": false,
+      "fields": [
+        "countdown"
+      ]
+    },
+    {
+      "id": "story",
+      "name": "故事",
+      "required": false,
+      "fields": [
+        "story"
+      ]
+    },
+    {
+      "id": "gallery",
+      "name": "相片",
+      "required": false,
+      "fields": [
+        "gallery"
+      ]
+    },
+    {
+      "id": "notes",
+      "name": "几件小事",
+      "required": false,
+      "fields": [
+        "notes"
+      ]
+    },
+    {
+      "id": "quote",
+      "name": "引文",
+      "required": false,
+      "fields": [
+        "quote",
+        "quoteTranslation"
+      ]
+    },
+    {
+      "id": "footer",
+      "name": "页脚",
+      "required": false,
+      "fields": [
+        "footer.text",
+        "footer.sign"
+      ]
+    }
+  ],
+  "features": [
+    "reveal",
+    "lightbox",
+    "countdown",
+    "music",
+    "top"
+  ],
+  "palettes": [
+    {
+      "id": "paper",
+      "name": "素纸松绿",
+      "values": {
+        "--paper": "#f8f7f3",
+        "--paper-2": "#eeeee7",
+        "--ink": "#1c1e1a",
+        "--ink-soft": "#555a50",
+        "--grey": "#8a8f83",
+        "--line": "#dedfd5",
+        "--accent": "#3f5c3a"
+      }
+    },
+    {
+      "id": "slate",
+      "name": "暗厅烛光",
+      "values": {
+        "--paper": "#1a1c19",
+        "--paper-2": "#232621",
+        "--ink": "#f2f0e8",
+        "--ink-soft": "#bfc0b3",
+        "--grey": "#8b8e80",
+        "--line": "#31352e",
+        "--accent": "#c9a227"
+      }
+    }
+  ],
+  "slots": {
+    "cover": {
+      "ratio": "4:5",
+      "minWidth": 1400,
+      "note": "封面主图，竖版；放两人的背影或合影"
+    },
+    "story[].photo": {
+      "ratio": "3:2",
+      "minWidth": 1200,
+      "note": "故事插图，横版"
+    },
+    "gallery[].src": {
+      "ratio": "3:4",
+      "minWidth": 900,
+      "note": "相片墙，横竖都行，会自动裁切"
+    },
+    "share.image": {
+      "ratio": "1.91:1",
+      "minWidth": 1200,
+      "note": "分享缩略图"
+    }
+  }
+}

@@ -1,0 +1,59 @@
+/* 一言 —— 整页只有一句引文：把邀请做成一张海报，信息压成四行小字 */
+:root{
+  --paper:#f7f4ee; --paper-2:#ece7dc; --ink:#1b1a16; --ink-soft:#55504a;
+  --grey:#8b8377; --line:#ded8cc; --accent:#8a2b1d;
+  --serif:"Songti SC","Noto Serif CJK SC","Source Han Serif SC",Georgia,serif;
+  --sans:-apple-system,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;
+  --mono:ui-monospace,"SF Mono","Cascadia Mono",Consolas,monospace;
+}
+
+body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.8;
+  -webkit-font-smoothing:antialiased}
+.poster{max-width:900px;margin:0 auto;padding:64px 48px 80px;position:relative}
+
+.tag{margin:0 0 40px;font-size:11px;letter-spacing:.4em;color:var(--grey)}
+.tag::after{content:"";display:block;width:46px;height:2px;background:var(--accent);margin-top:14px}
+
+/* 引文：整页的主角，字距放松、行高拉开 */
+.say{margin:0;font-family:var(--serif);font-weight:400;
+  font-size:clamp(28px,5.6vw,52px);line-height:1.62;letter-spacing:.02em;
+  max-width:16em;text-wrap:balance}
+.say.is-name{font-size:clamp(30px,6vw,56px);letter-spacing:.08em}
+
+.trans{margin:22px 0 0;font-size:12.5px;color:var(--grey);letter-spacing:.08em;font-family:var(--mono)}
+
+/* 四行小字：左标签右内容，只用一条竖线牵着 */
+.meta{margin-top:56px;padding-left:18px;border-left:1px solid var(--line);max-width:520px}
+.m-row{display:flex;gap:16px;align-items:baseline;padding:6px 0}
+.mk{flex:0 0 44px;font-size:11.5px;letter-spacing:.16em;color:var(--grey)}
+.mv{font-size:14px;color:var(--ink);font-family:var(--mono);letter-spacing:.02em}
+.m-link{display:inline-block;margin-top:12px;font-size:12.5px;color:var(--accent);
+  text-decoration:none;border-bottom:1px solid var(--accent);padding-bottom:2px}
+
+/* 一张图，偏右下，留出大量空白 */
+.shot{margin:64px 0 0 auto;width:min(100%,520px)}
+.shot img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover;background:var(--paper-2)}
+
+.word{margin:56px 0 0;max-width:30em;font-family:var(--serif);font-size:16px;line-height:2.05;
+  color:var(--ink-soft)}
+.ps{margin:26px 0 0;font-family:var(--serif);font-size:13px;line-height:1.9;color:var(--grey);
+  white-space:pre-line;max-width:30em}
+
+.foot{display:flex;justify-content:space-between;align-items:baseline;margin-top:72px;
+  padding-top:16px;border-top:1px solid var(--line);font-size:12px;color:var(--grey);font-family:var(--mono)}
+.sign{font-family:var(--serif);font-size:14px;color:var(--ink);letter-spacing:.1em}
+
+@media(max-width:640px){
+  .poster{padding:40px 22px 60px}
+  .tag{margin-bottom:28px}
+  .meta{margin-top:40px;max-width:none}
+  .shot{margin-top:44px;width:100%}
+  .word{margin-top:40px}
+  .foot{margin-top:52px}
+}
+/* 自己加的内容块 */
+.add{margin:56px 0 0}
+.add h2{margin:0 0 14px;font-family:var(--serif);font-size:17px;font-weight:400;letter-spacing:.04em;color:var(--ink)}
+.add p{margin:0;font-family:var(--serif);font-size:16px;line-height:2.05;color:var(--ink-soft)}
+.add figure{margin:18px 0 0}
+.add img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover;background:var(--paper-2)}

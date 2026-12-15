@@ -1,0 +1,132 @@
+{
+  "id": "resume-index",
+  "name": "索引",
+  "category": "resume",
+  "version": "1.0.0",
+  "description": "左边一条目录轨、右边 01–07 编号章节：适合经历多、想让 HR 直接跳到想看那一段的简历",
+  "thumb": "thumb.svg",
+  "schema": "../../schema/resume.schema.json",
+  "engine": "1.0",
+  "sections": [
+    {
+      "id": "header",
+      "name": "姓名与概述",
+      "required": true,
+      "fields": [
+        "siteTitle",
+        "siteDescription",
+        "theme.palette",
+        "share.image",
+        "name",
+        "enName",
+        "jobTitle",
+        "photo",
+        "contact",
+        "summary"
+      ]
+    },
+    {
+      "id": "education",
+      "name": "教育",
+      "required": true,
+      "fields": [
+        "education"
+      ]
+    },
+    {
+      "id": "experience",
+      "name": "经历",
+      "required": false,
+      "fields": [
+        "experience"
+      ]
+    },
+    {
+      "id": "projects",
+      "name": "项目",
+      "required": false,
+      "fields": [
+        "projects"
+      ]
+    },
+    {
+      "id": "skills",
+      "name": "技能",
+      "required": false,
+      "fields": [
+        "skills"
+      ]
+    },
+    {
+      "id": "awards",
+      "name": "荣誉",
+      "required": false,
+      "fields": [
+        "awards"
+      ]
+    },
+    {
+      "id": "languages",
+      "name": "语言",
+      "required": false,
+      "fields": [
+        "languages"
+      ]
+    },
+    {
+      "id": "footer",
+      "name": "页脚",
+      "required": false,
+      "fields": [
+        "footer.text",
+        "footer.sign"
+      ]
+    }
+  ],
+  "features": [
+    "reveal",
+    "lightbox",
+    "copy",
+    "top"
+  ],
+  "palettes": [
+    {
+      "id": "slate",
+      "name": "白纸朱红",
+      "values": {
+        "--paper": "#fbfbf9",
+        "--paper-2": "#f0f0ec",
+        "--ink": "#0e0f10",
+        "--ink-soft": "#4a4d50",
+        "--grey": "#84888c",
+        "--line": "#e0e0da",
+        "--accent": "#c8401d"
+      }
+    },
+    {
+      "id": "ink",
+      "name": "夜档",
+      "values": {
+        "--paper": "#111315",
+        "--paper-2": "#1a1d20",
+        "--ink": "#f2f3f1",
+        "--ink-soft": "#b0b6ba",
+        "--grey": "#7c8288",
+        "--line": "#262b2f",
+        "--accent": "#ff6b3d"
+      }
+    }
+  ],
+  "slots": {
+    "photo": {
+      "ratio": "3:4",
+      "minWidth": 600,
+      "note": "证件照或半身像，竖版"
+    },
+    "share.image": {
+      "ratio": "1.91:1",
+      "minWidth": 1200,
+      "note": "分享缩略图"
+    }
+  }
+}

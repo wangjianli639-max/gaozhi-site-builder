@@ -1,0 +1,128 @@
+{
+  "id": "product-tabs",
+  "name": "参数台",
+  "category": "product",
+  "version": "1.0.0",
+  "description": "顶部横条常驻名字与价格，左边粘着产品大图，右边密排卖点、参数表和可折叠问答：偏向理性比价的一页",
+  "thumb": "thumb.svg",
+  "schema": "../../schema/product.schema.json",
+  "engine": "1.0",
+  "sections": [
+    {
+      "id": "header",
+      "name": "产品与价格",
+      "required": true,
+      "fields": [
+        "siteTitle",
+        "siteDescription",
+        "theme.palette",
+        "share.image",
+        "productName",
+        "tagline",
+        "heroImage",
+        "price.amount",
+        "price.note",
+        "buyUrl"
+      ]
+    },
+    {
+      "id": "gallery",
+      "name": "图片",
+      "required": false,
+      "fields": ["gallery"]
+    },
+    {
+      "id": "sellingPoints",
+      "name": "关键几点",
+      "required": true,
+      "fields": ["sellingPoints"]
+    },
+    {
+      "id": "specs",
+      "name": "参数",
+      "required": true,
+      "fields": ["specs"]
+    },
+    {
+      "id": "scenarios",
+      "name": "使用场景",
+      "required": false,
+      "fields": ["scenarios"]
+    },
+    {
+      "id": "faq",
+      "name": "常见问题",
+      "required": false,
+      "fields": ["faq"]
+    },
+    {
+      "id": "custom",
+      "name": "自定义区块",
+      "required": false,
+      "fields": ["customSections"]
+    },
+    {
+      "id": "contact",
+      "name": "联系",
+      "required": false,
+      "fields": ["contact"]
+    },
+    {
+      "id": "footer",
+      "name": "页脚",
+      "required": false,
+      "fields": ["footer.text", "footer.sign"]
+    }
+  ],
+  "features": ["reveal", "lightbox", "copy"],
+  "palettes": [
+    {
+      "id": "paper",
+      "name": "工业白",
+      "values": {
+        "--paper": "#f2f2f0",
+        "--paper-2": "#e8e8e4",
+        "--ink": "#121314",
+        "--ink-soft": "#4a4c4e",
+        "--grey": "#85888a",
+        "--line": "#d9dad6",
+        "--accent": "#c2410c"
+      }
+    },
+    {
+      "id": "night",
+      "name": "夜台",
+      "values": {
+        "--paper": "#111214",
+        "--paper-2": "#1a1c1f",
+        "--ink": "#eef0f2",
+        "--ink-soft": "#a9adb2",
+        "--grey": "#72777c",
+        "--line": "#2a2d31",
+        "--accent": "#ff7a45"
+      }
+    }
+  ],
+  "slots": {
+    "heroImage": {
+      "ratio": "4:5",
+      "minWidth": 1100,
+      "note": "产品主图，竖版"
+    },
+    "gallery[].src": {
+      "ratio": "1:1",
+      "minWidth": 800,
+      "note": "底部小图，方图"
+    },
+    "scenarios[].image": {
+      "ratio": "4:3",
+      "minWidth": 1000,
+      "note": "使用场景图，横版"
+    },
+    "share.image": {
+      "ratio": "1.91:1",
+      "minWidth": 1200,
+      "note": "分享缩略图"
+    }
+  }
+}

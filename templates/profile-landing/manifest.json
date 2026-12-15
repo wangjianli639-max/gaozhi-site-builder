@@ -1,0 +1,91 @@
+{
+  "id": "profile-landing",
+  "name": "个人落地页",
+  "category": "resume",
+  "version": "1.1.0",
+  "description": "居中大头像 + 一句话介绍 + 精选项目卡：适合做成个人主页、名片页、社交主页的落地页",
+  "thumb": "thumb.svg",
+  "schema": "../../schema/resume.schema.json",
+  "engine": "1.0",
+  "sections": [
+    {
+      "id": "hero",
+      "name": "首屏",
+      "required": true,
+      "fields": [
+        "siteTitle",
+        "siteDescription",
+        "name",
+        "enName",
+        "photo",
+        "jobTitle",
+        "links",
+        "theme.palette",
+        "share.image"
+      ]
+    },
+    {
+      "id": "about",
+      "name": "关于我",
+      "required": true,
+      "fields": ["summary", "contact"]
+    },
+    {
+      "id": "projects",
+      "name": "精选项目",
+      "required": false,
+      "fields": ["projects"]
+    },
+    {
+      "id": "education",
+      "name": "教育经历",
+      "required": false,
+      "fields": ["education"]
+    },
+    {
+      "id": "skills",
+      "name": "技能与证书",
+      "required": false,
+      "fields": ["skills", "languages", "awards"]
+    },
+    {
+      "id": "footer",
+      "name": "页脚",
+      "required": false,
+      "fields": ["footer.text", "footer.sign"]
+    }
+  ],
+  "features": ["reveal", "lightbox", "copy", "top"],
+  "palettes": [
+    {
+      "id": "slate",
+      "name": "石板蓝",
+      "values": {
+        "--paper": "#f5f6f8",
+        "--paper-2": "#ffffff",
+        "--ink": "#14181f",
+        "--ink-soft": "#4a5261",
+        "--grey": "#8b93a1",
+        "--line": "#dfe3ea",
+        "--accent": "#2f5d8c"
+      }
+    },
+    {
+      "id": "ember",
+      "name": "暖橙",
+      "values": {
+        "--paper": "#faf7f4",
+        "--paper-2": "#ffffff",
+        "--ink": "#1d1814",
+        "--ink-soft": "#5a5048",
+        "--grey": "#9a8f84",
+        "--line": "#e8e0d6",
+        "--accent": "#c0562b"
+      }
+    }
+  ],
+  "slots": {
+    "photo": { "ratio": "1:1", "minWidth": 800, "note": "头像，圆形裁切" },
+    "share.image": { "ratio": "1:1", "minWidth": 600, "note": "分享缩略图" }
+  }
+}

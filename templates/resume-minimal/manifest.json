@@ -1,0 +1,73 @@
+{
+  "id": "resume-minimal",
+  "name": "极简单页简历",
+  "category": "resume",
+  "version": "1.1.0",
+  "description": "单页文字型简历：适合打印与分享，模块按需隐藏",
+  "thumb": "thumb.svg",
+  "schema": "../../schema/resume.schema.json",
+  "engine": "1.0",
+  "sections": [
+    {
+      "id": "header", "name": "基本信息", "required": true,
+      "fields": ["siteTitle", "siteDescription", "name", "enName", "photo", "jobTitle", "contact", "links", "theme.palette", "share.image"]
+    },
+    {
+      "id": "summary", "name": "个人优势", "required": true,
+      "fields": ["summary"]
+    },
+    {
+      "id": "education", "name": "教育经历", "required": true,
+      "fields": ["education"]
+    },
+    {
+      "id": "experience", "name": "工作/实习经历", "required": false,
+      "fields": ["experience"]
+    },
+    {
+      "id": "projects", "name": "项目经历", "required": false,
+      "fields": ["projects"]
+    },
+    {
+      "id": "skills", "name": "专业技能", "required": false,
+      "fields": ["skills"]
+    },
+    {
+      "id": "awards", "name": "获奖与证书", "required": false,
+      "fields": ["awards", "languages", "footer.text", "footer.sign"]
+    }
+  ],
+  "features": ["reveal", "copy", "top"],
+  "palettes": [
+    {
+      "id": "slate",
+      "name": "石板灰",
+      "values": {
+        "--paper": "#ffffff",
+        "--paper-2": "#f5f6f7",
+        "--ink": "#1c2026",
+        "--ink-soft": "#4a525d",
+        "--grey": "#8a929c",
+        "--line": "#e2e5e8",
+        "--accent": "#2f5d8c"
+      }
+    },
+    {
+      "id": "forest",
+      "name": "松林绿",
+      "values": {
+        "--paper": "#fbfcfa",
+        "--paper-2": "#f0f3ee",
+        "--ink": "#1b231c",
+        "--ink-soft": "#465247",
+        "--grey": "#8b9689",
+        "--line": "#dfe5dc",
+        "--accent": "#2f6b4f"
+      }
+    }
+  ],
+  "slots": {
+    "photo": { "ratio": "1:1", "minWidth": 480, "note": "头像，可留空" },
+    "share.image": { "ratio": "1:1", "minWidth": 600, "note": "分享缩略图，可留空" }
+  }
+}

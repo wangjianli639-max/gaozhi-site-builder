@@ -1,0 +1,103 @@
+{
+  "lang": "zh-CN",
+  "siteTitle": "沈砚｜器物作者",
+  "siteDescription": "做陶十年，专做日常能用的碗与杯。",
+  "theme": {
+    "palette": "paper"
+  },
+  "share": {
+    "image": "media/portfolio-work-1.jpg"
+  },
+  "footer": {
+    "text": "工作室在景德镇三宝村，来之前先微信",
+    "sign": "沈砚 陶作"
+  },
+  "name": "沈砚",
+  "role": "器物作者 · 陶艺",
+  "avatar": "media/portfolio-avatar.jpg",
+  "bio": "在景德镇做陶十年，只做能天天用的东西。\n偏爱粗陶与灰釉，喜欢手指留在坯体上的那道痕。",
+  "works": [
+    {
+      "title": "《日常》系列",
+      "cover": "media/gen-pottery-1.jpg",
+      "summary": "六只碗、四只杯，釉色从米白到灰青。为一家小餐馆做的整套餐具，要求能进洗碗机、能叠放。",
+      "detail": [
+        "手拉坯，1240℃ 还原烧",
+        "单件重量控制在 220g 以内"
+      ],
+      "tags": [
+        "餐具",
+        "灰釉"
+      ],
+      "year": "2026",
+      "link": "https://example.com/works/daily"
+    },
+    {
+      "title": "《冲印》茶器",
+      "cover": "media/gen-pottery-2.jpg",
+      "summary": "为一间暗房主题的茶室做的壶与公道杯。壶身留了指压痕，不上釉，靠养。",
+      "detail": [
+        "粗陶，无釉",
+        "壶容量 180ml"
+      ],
+      "tags": [
+        "茶器",
+        "粗陶"
+      ],
+      "year": "2025"
+    },
+    {
+      "title": "《速写》花器",
+      "cover": "media/gen-pottery-3.jpg",
+      "summary": "一组十二只小花器，形状随手捏，像速写本上没擦掉的草稿。",
+      "detail": [
+        "手捏成型",
+        "每只高 8–14cm 不等"
+      ],
+      "tags": [
+        "花器",
+        "手捏"
+      ],
+      "year": "2025"
+    }
+  ],
+  "services": [
+    {
+      "title": "定制餐具",
+      "desc": "按餐厅需求打样，起订 30 件",
+      "price": "面议"
+    },
+    {
+      "title": "小批量礼盒",
+      "desc": "杯、碗、花器组合，可烫字",
+      "price": "¥380 起"
+    },
+    {
+      "title": "陶艺工作坊",
+      "desc": "半天，6 人以内，含材料与烧制",
+      "price": "¥680 / 人"
+    }
+  ],
+  "clients": [
+    "某某小馆",
+    "冲印茶室",
+    "山雾咖啡",
+    "本地设计周"
+  ],
+  "contact": {
+    "phone": "137-0000-0000",
+    "email": "shenyan@example.com",
+    "city": "景德镇",
+    "wechat": "zhouye_photo"
+  },
+  "social": [
+    {
+      "label": "小红书",
+      "url": "https://example.com/xhs"
+    },
+    {
+      "label": "Instagram",
+      "url": "https://example.com/ig"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "id": "portfolio-cases",
+  "name": "案例作品集",
+  "category": "portfolio",
+  "version": "1.1.0",
+  "description": "每个作品写成一张案例卡：大图 + 标题年份 + 要点清单 + 链接：适合接单、投标、给客户看",
+  "thumb": "thumb.svg",
+  "schema": "../../schema/portfolio.schema.json",
+  "engine": "1.0",
+  "sections": [
+    {
+      "id": "intro",
+      "name": "简介",
+      "required": true,
+      "fields": ["siteTitle", "siteDescription", "name", "role", "avatar", "bio", "theme.palette", "share.image"]
+    },
+    {
+      "id": "works",
+      "name": "案例",
+      "required": true,
+      "fields": ["works"]
+    },
+    {
+      "id": "clients",
+      "name": "合作方",
+      "required": false,
+      "fields": ["clients"]
+    },
+    {
+      "id": "services",
+      "name": "服务与报价",
+      "required": false,
+      "fields": ["services"]
+    },
+    {
+      "id": "contact",
+      "name": "联系与页脚",
+      "required": true,
+      "fields": ["contact", "social", "footer.text", "footer.sign"]
+    }
+  ],
+  "features": ["reveal", "lightbox", "copy", "top"],
+  "palettes": [
+    {
+      "id": "paper",
+      "name": "纸白墨黑",
+      "values": {
+        "--paper": "#f7f6f2",
+        "--paper-2": "#ffffff",
+        "--ink": "#191917",
+        "--ink-soft": "#55524b",
+        "--grey": "#8f8b81",
+        "--line": "#e2dfd6",
+        "--accent": "#3d5a4c"
+      }
+    },
+    {
+      "id": "clay",
+      "name": "陶土",
+      "values": {
+        "--paper": "#f8f5f1",
+        "--paper-2": "#ffffff",
+        "--ink": "#1f1a16",
+        "--ink-soft": "#5c5148",
+        "--grey": "#968b80",
+        "--line": "#e7dfd5",
+        "--accent": "#a2552f"
+      }
+    }
+  ],
+  "slots": {
+    "avatar": { "ratio": "1:1", "minWidth": 600, "note": "头像" },
+    "works[].cover": { "ratio": "4:3", "minWidth": 1200, "note": "案例封面" },
+    "share.image": { "ratio": "1:1", "minWidth": 600, "note": "分享缩略图" }
+  }
+}

@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="{{lang}}">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>{{siteTitle}}</title>
+<meta name="description" content="{{siteDescription}}">
+<meta name="theme-color" content="#f7f3ec">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{{siteTitle}}">
+<meta property="og:description" content="{{siteDescription}}">
+<meta property="og:image" content="{{share.image}}">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="assets/runtime.css">
+<link rel="stylesheet" href="assets/theme.css">
+</head>
+<body>
+
+<div class="page">
+
+  <!-- 首屏 -->
+  <header class="hero">
+    <div class="hero-text" data-reveal>
+      <h1>{{productName}}</h1>
+      <p class="tagline">{{tagline}}</p>
+      {{#if price.amount}}
+      <div class="price"><span class="amount">{{price.amount}}</span>{{#if price.note}}<span class="note">{{price.note}}</span>{{/if}}</div>
+      {{/if}}
+      {{#if buyUrl}}<a class="btn" href="{{buyUrl}}" target="_blank" rel="noopener">立即购买</a>{{/if}}
+    </div>
+    <figure class="hero-fig" data-reveal>
+      <img src="{{heroImage}}" alt="{{productName}}" data-lightbox>
+    </figure>
+  </header>
+
+  <!-- 卖点 -->
+  {{#unless derived.hidden.sellingPoints}}
+  <section data-sec="sellingPoints" class="points">
+    <div class="sec-head" data-reveal>
+      <span class="sec-no"></span><span class="sec-title">为什么值得买</span>
+      <span class="label sec-en">Why</span>
+    </div>
+    <div class="cards">
+      {{#each sellingPoints}}
+      <div class="pt" data-reveal>
+        <span class="no">{{@number}}</span>
+        <h3>{{title}}</h3>
+        <p>{{desc}}</p>
+      </div>
+      {{/each}}
+    </div>
+  </section>
+  {{/unless}}
+
+  <!-- 图集 -->
+  {{#unless derived.hidden.gallery}}
+  {{#if gallery}}
+  <section data-sec="gallery" class="gallery">
+    <div class="sec-head" data-reveal>
+      <span class="sec-no"></span><span class="sec-title">细节</span>
+      <span class="label sec-en">Gallery</span>
+    </div>
+    <div class="shots" data-reveal>
+      {{#each gallery}}<img src="{{src}}" alt="{{alt}}" data-lightbox>{{/each}}
+    </div>
+  </section>
+  {{/if}}
+  {{/unless}}
+
+  <!-- 使用场景 -->
+  {{#unless derived.hidden.scenarios}}
+  {{#if scenarios}}
+  <section data-sec="scenarios" class="scenes">
+    <div class="sec-head" data-reveal>
+      <span class="sec-no"></span><span class="sec-title">用在哪</span>
+      <span class="label sec-en">Scenarios</span>
+    </div>
+    {{#each scenarios}}
+    <article class="scene" data-reveal>
+      {{#if image}}<figure><img src="{{image}}" alt="{{title}}" data-lightbox></figure>{{/if}}
+      <div class="txt">
+        <h3>{{title}}</h3>
+        <p>{{desc}}</p>
+      </div>
+    </article>
+    {{/each}}
+  </section>
+  {{/if}}
+  {{/unless}}
+
+  <!-- 规格 -->
+  {{#unless derived.hidden.specs}}
+  {{#if specs}}
+  <section data-sec="specs" class="specs">
+    <div class="sec-head" data-reveal>
+      <span class="sec-no"></span><span class="sec-title">规格</span>
+      <span class="label sec-en">Specs</span>
+    </div>
+    <dl class="spec-list" data-reveal>
+      {{#each specs}}<div class="row"><dt>{{label}}</dt><dd>{{value}}</dd></div>{{/each}}
+    </dl>
+  </section>
+  {{/if}}
+  {{/unless}}
+
+  <!-- 常见问题 -->
+  {{#unless derived.hidden.faq}}
+  {{#if faq}}
+  <section data-sec="faq" class="faq">
+    <div class="sec-head" data-reveal>
+      <span class="sec-no"></span><span class="sec-title">常见问题</span>
+      <span class="label sec-en">FAQ</span>
+    </div>
+    {{#each faq}}
+    <details class="qa" data-reveal>
+      <summary>{{q}}</summary>
+      <p>{{a|br}}</p>
+    </details>
+    {{/each}}
+  </section>
+  {{/if}}
+  {{/unless}}
+
+  <!-- 联系 -->
+  {{#unless derived.hidden.contact}}
+  {{#if derived.hasContact}}
+  <section data-sec="contact" class="contact">
+    <div class="sec-head" data-reveal>
+      <span class="sec-no"></span><span class="sec-title">联系我们</span>
+      <span class="label sec-en">Contact</span>
+    </div>
+    <ul class="reach" data-reveal>
+      {{#if contact.phone}}<li><button type="button" data-copy="{{contact.phone}}">{{contact.phone}}</button></li>{{/if}}
+      {{#if contact.email}}<li><button type="button" data-copy="{{contact.email}}">{{contact.email}}</button></li>{{/if}}
+      {{#if contact.wechat}}<li><span class="plain">微信 {{contact.wechat}}</span></li>{{/if}}
+      {{#if contact.hours}}<li><span class="plain">{{contact.hours}}</span></li>{{/if}}
+    </ul>
+  </section>
+  {{/if}}
+  {{/unless}}
+
+  <!-- 自己加的区块 -->
+  {{#each customSections}}
+  <section data-block="{{@index}}" class="custom">
+    <div class="sec-head" data-reveal>
+      <span class="sec-no"></span><span class="sec-title">{{title}}</span>
+      {{#if kicker}}<span class="label sec-en">{{kicker}}</span>{{/if}}
+    </div>
+    {{#if image}}<figure class="fig" data-reveal><img src="{{image}}" alt="{{imageAlt}}" data-lightbox></figure>{{/if}}
+    {{#if body}}<div class="body" data-reveal>{{body|br}}</div>{{/if}}
+    {{#if images}}<div class="shots" data-reveal>{{#each images}}<img src="{{this}}" alt="" data-lightbox>{{/each}}</div>{{/if}}
+    {{#if buttonUrl}}<a class="btn" href="{{buttonUrl}}" target="_blank" rel="noopener">{{#if buttonLabel}}{{buttonLabel}}{{else}}查看详情{{/if}}</a>{{/if}}
+  </section>
+  {{/each}}
+
+  <footer class="foot">
+    {{#if buyUrl}}<a class="btn" href="{{buyUrl}}" target="_blank" rel="noopener">立即购买</a>{{/if}}
+    {{#if footer.sign}}<div class="foot-sign">{{footer.sign}}</div>{{/if}}
+    {{#if footer.text}}<div class="foot-text">{{footer.text}}</div>{{/if}}
+  </footer>
+
+</div>
+
+<button type="button" class="to-top" data-top aria-label="返回顶部">↑</button>
+<script src="assets/runtime.js"></script>
+</body>
+</html>

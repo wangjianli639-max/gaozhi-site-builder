@@ -1,0 +1,106 @@
+{
+  "id": "portfolio-note",
+  "name": "手记",
+  "category": "portfolio",
+  "version": "1.0.0",
+  "description": "作品按「笔记」写：年份当眉批、宋体正文、图夹在段落之间，适合偏文字、偏过程的人",
+  "thumb": "thumb.svg",
+  "schema": "../../schema/portfolio.schema.json",
+  "engine": "1.0",
+  "sections": [
+    {
+      "id": "header",
+      "name": "你是谁",
+      "required": true,
+      "fields": [
+        "siteTitle",
+        "siteDescription",
+        "theme.palette",
+        "share.image",
+        "name",
+        "role",
+        "avatar",
+        "bio",
+        "contact"
+      ]
+    },
+    {
+      "id": "works",
+      "name": "手记",
+      "required": true,
+      "fields": [
+        "works"
+      ]
+    },
+    {
+      "id": "services",
+      "name": "能帮你做什么",
+      "required": false,
+      "fields": [
+        "services"
+      ]
+    },
+    {
+      "id": "clients",
+      "name": "合作过",
+      "required": false,
+      "fields": [
+        "clients"
+      ]
+    },
+    {
+      "id": "footer",
+      "name": "页脚",
+      "required": false,
+      "fields": [
+        "footer.text",
+        "footer.sign"
+      ]
+    }
+  ],
+  "features": [
+    "reveal",
+    "lightbox",
+    "top"
+  ],
+  "palettes": [
+    {
+      "id": "paper",
+      "name": "旧纸赭石",
+      "values": {
+        "--paper": "#f9f7f2",
+        "--paper-2": "#efece4",
+        "--ink": "#1e1d1a",
+        "--ink-soft": "#55524b",
+        "--grey": "#8d887e",
+        "--line": "#e2ddd2",
+        "--accent": "#a8492a"
+      }
+    },
+    {
+      "id": "night",
+      "name": "夜灯",
+      "values": {
+        "--paper": "#15140f",
+        "--paper-2": "#201e18",
+        "--ink": "#f3efe4",
+        "--ink-soft": "#c0b8a8",
+        "--grey": "#897f6f",
+        "--line": "#322e25",
+        "--accent": "#d08a5e"
+      }
+    }
+  ],
+  "slots": {
+    "works[].cover": {
+      "ratio": "4:3",
+      "minWidth": 1400,
+      "note": "插图，横版；留白多比满构图好"
+    },
+    "share.image": {
+      "ratio": "1.91:1",
+      "minWidth": 1200,
+      "note": "分享缩略图"
+    }
+  }
+}

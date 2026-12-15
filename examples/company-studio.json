@@ -1,0 +1,85 @@
+{
+  "lang": "zh-CN",
+  "siteTitle": "纸间书店｜一间只卖三百种书的店",
+  "siteDescription": "社区独立书店，卖书、做出版，角落里有一台咖啡机。",
+  "theme": {
+    "palette": "forest"
+  },
+  "share": {
+    "image": "media/company-biz-1.jpg"
+  },
+  "footer": {
+    "text": "会员借阅，押金两百",
+    "sign": "纸间书店"
+  },
+  "companyName": "纸间书店",
+  "enName": "PAPER BETWEEN BOOKS",
+  "logo": "media/logo.svg",
+  "slogan": "书架不满，\n才看得清。",
+  "intro": "店里常备三百种书，卖完不急着补，让位置空一阵。\n二层做小型展览和读书会，一年出两本自己的小册子，印五百本，编号卖。",
+  "foundedYear": "2018",
+  "stats": [
+    {
+      "value": "300 种",
+      "label": "常备在架"
+    },
+    {
+      "value": "2 本/年",
+      "label": "自出版小册子"
+    },
+    {
+      "value": "7 年",
+      "label": "开店时间"
+    }
+  ],
+  "businesses": [
+    {
+      "title": "选书",
+      "desc": "文学、艺术、建筑为主，每本都写过一张 60 字的手写卡片。",
+      "image": "media/gen-bookstore.jpg"
+    },
+    {
+      "title": "出版",
+      "desc": "和摄影师、插画作者合作，一年两本，纸张和装订自己盯。",
+      "image": "media/gen-type-sheet.jpg"
+    },
+    {
+      "title": "活动",
+      "desc": "二层三十个座位，读书会、放映、小展都办，酒水自带。",
+      "image": "media/gen-granary.jpg"
+    }
+  ],
+  "milestones": [
+    {
+      "year": "2018",
+      "text": "十八平米的门面，只有一面墙的书。"
+    },
+    {
+      "year": "2020",
+      "text": "开始做自出版，第一本印了 300 本，两个月卖完。"
+    },
+    {
+      "year": "2023",
+      "text": "租下二层，改成能坐三十人的活动空间。"
+    }
+  ],
+  "team": [
+    {
+      "name": "林见",
+      "role": "店主、选书",
+      "photo": "media/gen-bookseller.jpg"
+    },
+    {
+      "name": "小满",
+      "role": "出版与活动",
+      "photo": "media/gen-designer.jpg"
+    }
+  ],
+  "contact": {
+    "address": "上海市某某区某某路 5 号",
+    "phone": "021-0000-0000",
+    "email": "hello@paperbetween.example.com",
+    "hours": "12:00–21:00，周二休",
+    "mapUrl": "https://uri.amap.com/search?keyword=%E4%B9%A6%E5%BA%97"
+  }
+}

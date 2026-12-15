@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="{{lang}}">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>{{siteTitle}}</title>
+<meta name="description" content="{{siteDescription}}">
+<meta name="theme-color" content="#f6f3ec">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{{siteTitle}}">
+<meta property="og:description" content="{{siteDescription}}">
+<meta property="og:image" content="{{share.image}}">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="assets/runtime.css">
+<link rel="stylesheet" href="assets/theme.css">
+</head>
+<body>
+
+{{#if music.src}}
+<audio id="bgm" src="{{music.src}}" preload="none"></audio>
+<button class="music" data-music aria-pressed="false" aria-label="背景音乐开关">
+  <span class="sb-bars"><i></i><i></i><i></i></span>
+  <span data-music-label>开启音乐</span>
+</button>
+{{/if}}
+
+<div class="page"><div class="inner">
+
+  <!-- 刊头 -->
+  <div class="masthead">
+    <span class="label">Wedding Invitation</span>
+    <span class="label">{{groom.name}} &amp; {{bride.name}}</span>
+  </div>
+
+  <!-- 封面 -->
+  <section class="cover">
+    <div class="hero" data-reveal>
+      <img src="{{cover.photo}}" alt="{{groom.name}}与{{bride.name}}" data-lightbox>
+    </div>
+    <div class="cover-kicker">
+      <div class="cover-big" data-reveal>{{cover.kicker}}</div>
+      {{#if cover.verticalText}}
+      <div class="vertical" data-reveal>{{cover.verticalText}}</div>
+      {{/if}}
+    </div>
+    <div class="names" data-reveal>
+      <div class="name">{{groom.name}}</div>
+      <div class="amp">&amp;</div>
+      <div class="name">{{bride.name}}</div>
+    </div>
+    {{#if groom.enName}}
+    <div class="names-en" data-reveal>{{groom.enName}} · {{bride.enName}}</div>
+    {{/if}}
+    <div class="cover-date" data-reveal>
+      <span class="ln"></span><span class="d">{{dateText}}</span><span class="ln"></span>
+    </div>
+    {{#if cover.whisper}}<p class="whisper" data-reveal>{{cover.whisper}}</p>{{/if}}
+    <div class="scroll-hint">向 下 滑 动</div>
+  </section>
+
+  <!-- 01 邀请 -->
+  <section class="letter">
+    <div class="sec-head" data-reveal>
+      <span class="sec-no"></span><span class="sec-title">邀请</span>
+      <span class="label sec-en">The Invitation</span>
+    </div>
+    <p class="letter-to" data-reveal>致 {{invitation.to}}：</p>
+    <div class="letter-body" data-reveal>{{invitation.body|br}}</div>
+    {{#if quote}}
+    <blockquote class="quote" data-reveal>{{quote|br}}</blockquote>
+    {{/if}}
+    {{#if quoteTranslation}}
+    <details class="translation" data-reveal>
+      <summary>读中文译意</summary>
+      <p>{{quoteTranslation|br}}</p>
+    </details>
+    {{/if}}
+  </section>
+
+  <!-- 02 主角 -->
+  <section class="couple">
+    <div class="sec-head" data-reveal>
+      <span class="sec-no"></span><span class="sec-title">主角</span>
+      <span class="label sec-en">The Couple</span>
+    </div>
+    <div class="person" data-reveal>
+      {{#if groom.photo}}<img src="{{groom.photo}}" alt="{{groom.name}}" data-lightbox>{{/if}}
+      <div class="role">新 郎</div>
+      <h3>{{groom.name}}</h3>
+      {{#if groom.enName}}<div class="en">{{groom.enName}}</div>{{/if}}
+      {{#if groom.tags}}<ul class="tags">{{#each groom.tags}}<li>{{this}}</li>{{/each}}</ul>{{/if}}
+    </div>
+    <div class="person" data-reveal>
+      {{#if bride.photo}}<img src="{{bride.photo}}" alt="{{bride.name}}" data-lightbox>{{/if}}
+      <div class="role">新 娘</div>
+      <h3>{{bride.name}}</h3>
+      {{#if bride.enName}}<div class="en">{{bride.enName}}</div>{{/if}}
+      {{#if bride.tags}}<ul class="tags">{{#each bride.tags}}<li>{{this}}</li>{{/each}}</ul>{{/if}}
+    </div>
+  </section>
+
+  <!-- 03 故事 -->
+  {{#unless derived.hidden.story}}
+  {{#if story}}
+  <section data-sec="story" class="story">
+    <div class="sec-head" data-reveal>
+      <span class="sec-no"></span><span class="sec-title">相遇</span>
+      <span class="label sec-en">Our Story</span>
+    </div>
+    {{#each story}}
+    <article class="chapter" data-reveal>
+      <div class="ch-no">{{chapter}}</div>
+      <h3>{{title}}</h3>
+      {{#if subtitle}}<div class="ch-sub">{{subtitle}}</div>{{/if}}
+      {{#if photo}}<img src="{{photo}}" alt="{{title}}" data-lightbox>{{/if}}
+      <p>{{body|br}}</p>
+    </article>
+    {{/each}}
+  </section>
+  {{/if}}
+  {{/unless}}
+
+  <!-- 04 良辰 -->
+  <section class="date">
+    <div class="sec-head" data-reveal>
+      <span class="sec-no"></span><span class="sec-title">良辰</span>
+      <span class="label sec-en">Save the Date</span>
+    </div>
+    <div class="date-big" data-reveal>
+      <span class="y">{{derived.year}}</span>
+      <span class="sep">/</span>
+      <span class="m">{{derived.month}}</span>
+      <span class="sep">/</span>
+      <span class="d">{{derived.day}}</span>
+    </div>
+    <div class="date-sub" data-reveal>{{derived.weekday}}{{#if lunarText}} · {{lunarText}}{{/if}}</div>
+    <div class="date-time" data-reveal>{{time}} · 恭候光临</div>
+  </section>
+
+  <!-- 05 此地 -->
+  <section class="venue">
+    <div class="sec-head" data-reveal>
+      <span class="sec-no"></span><span class="sec-title">此地</span>
+      <span class="label sec-en">The Venue</span>
+    </div>
+    <h3 class="venue-name" data-reveal>{{venue.name}}</h3>
+    {{#if venue.hall}}<div class="venue-hall" data-reveal>{{venue.hall}}</div>{{/if}}
+    <p class="venue-addr" data-reveal>{{venue.address}}</p>
+    <div class="venue-actions" data-reveal>
+      <button type="button" class="btn" data-copy="{{venue.address}}">复制地址</button>
+      {{#if venue.mapUrl}}<a class="btn" href="{{venue.mapUrl}}" target="_blank" rel="noopener">导航</a>{{/if}}
+    </div>
+    {{#if venue.shuttle}}
+    <div class="shuttle" data-reveal>
+      {{#each venue.shuttle}}
+      <div class="shuttle-row">
+        <span class="k">{{label}}</span><span class="v">{{time}}</span>
+        {{#if note}}<span class="n">{{note}}</span>{{/if}}
+      </div>
+      {{/each}}
+    </div>
+    {{/if}}
+  </section>
+
+  <!-- 影像 -->
+  {{#unless derived.hidden.gallery}}
+  {{#if films}}
+  <section data-sec="gallery" class="films">
+    <div class="sec-head" data-reveal>
+      <span class="sec-no"></span><span class="sec-title">影像</span>
+      <span class="label sec-en">Original Sound</span>
+    </div>
+    {{#each films}}
+    <figure class="film" data-film data-reveal>
+      <video data-film-video src="{{src}}" preload="metadata" playsinline></video>
+      <button type="button" data-film-play aria-label="播放影像">
+        <span class="play-ico">▶</span>
+        <span class="play-t">{{title}}</span>
+        {{#if duration}}<span class="play-d">{{duration}}</span>{{/if}}
+      </button>
+      {{#if note}}<figcaption>{{note}}</figcaption>{{/if}}
+    </figure>
+    {{/each}}
+  </section>
+  {{/if}}
+
+  <!-- 相册 -->
+  {{#if gallery}}
+  <section class="gallery">
+    <div class="sec-head" data-reveal>
+      <span class="sec-no"></span><span class="sec-title">我们</span>
+      <span class="label sec-en">Moments</span>
+    </div>
+    <div class="g-grid">
+      {{#each gallery}}
+      <figure class="g-item{{#if @first}} is-wide{{/if}}" data-reveal>
+        <img src="{{src}}" alt="{{alt}}" data-lightbox>
+        {{#if caption}}<figcaption>{{caption}}</figcaption>{{/if}}
+      </figure>
+      {{/each}}
+    </div>
+  </section>
+  {{/if}}
+  {{/unless}}
+
+  <!-- 倒数 -->
+  {{#unless derived.hidden.countdown}}
+  {{#if countdown.enabled}}
+  <section data-sec="countdown" class="countdown">
+    <div class="sec-head" data-reveal>
+      <span class="sec-no"></span>
+      <span class="sec-title">倒数</span>
+      <span class="label sec-en">Counting Down</span>
+    </div>
+    <div class="cd-grid" data-countdown="{{derived.targetISO}}" data-reveal>
+      <div class="cd-cell"><span class="cd-num" data-cd="d">0</span><span class="cd-unit">天</span></div>
+      <div class="cd-cell"><span class="cd-num" data-cd="h">00</span><span class="cd-unit">时</span></div>
+      <div class="cd-cell"><span class="cd-num" data-cd="m">00</span><span class="cd-unit">分</span></div>
+      <div class="cd-cell"><span class="cd-num" data-cd="s">00</span><span class="cd-unit">秒</span></div>
+    </div>
+  </section>
+  {{/if}}
+
+  <!-- 温馨提示 -->
+  {{#if notes}}
+  <section class="notes">
+    <div class="sec-head" data-reveal>
+      <span class="sec-no is-mark">＊</span><span class="sec-title">温馨提示</span>
+      <span class="label sec-en">Kindly Note</span>
+    </div>
+    <ol data-reveal>
+      {{#each notes}}<li>{{this}}</li>{{/each}}
+    </ol>
+  </section>
+  {{/if}}
+
+  <!-- 彩蛋 -->
+  {{#if secret.text}}
+  <section class="secret">
+    <details data-reveal>
+      <summary>{{#if secret.title}}{{secret.title}}{{else}}有一句悄悄话{{/if}}</summary>
+      <p>{{secret.text|br}}</p>
+    </details>
+  </section>
+  {{/if}}
+  {{/unless}}
+
+  <!-- 自己加的区块 -->
+  {{#each customSections}}
+  <section data-block="{{@index}}" class="custom">
+    <div class="sec-head" data-reveal>
+      <span class="sec-no"></span><span class="sec-title">{{title}}</span>
+      {{#if kicker}}<span class="label sec-en">{{kicker}}</span>{{/if}}
+    </div>
+    {{#if image}}<figure class="g-item" data-reveal><img src="{{image}}" alt="{{imageAlt}}" data-lightbox></figure>{{/if}}
+    {{#if body}}<p class="letter-body" data-reveal>{{body|br}}</p>{{/if}}
+    {{#if images}}<div class="g-grid">{{#each images}}<figure class="g-item" data-reveal><img src="{{this}}" alt="" data-lightbox></figure>{{/each}}</div>{{/if}}
+    {{#if buttonUrl}}<div class="venue-actions" data-reveal><a class="btn" href="{{buttonUrl}}" target="_blank" rel="noopener">{{#if buttonLabel}}{{buttonLabel}}{{else}}查看详情{{/if}}</a></div>{{/if}}
+  </section>
+  {{/each}}
+
+  <footer class="foot">
+    <div class="foot-sign">{{groom.name}} · {{bride.name}} 敬邀</div>
+    {{#if footer.text}}<div class="foot-text">{{footer.text}}</div>{{/if}}
+    <div class="foot-date">{{dateText}} · {{venue.name}}</div>
+  </footer>
+
+</div></div>
+
+<button type="button" class="to-top" data-top aria-label="返回顶部">↑</button>
+<script src="assets/runtime.js"></script>
+</body>
+</html>

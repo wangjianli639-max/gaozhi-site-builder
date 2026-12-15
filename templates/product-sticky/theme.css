@@ -1,0 +1,118 @@
+/* 贴边规格 —— 左边一栏吸住价格与参数，右边一路往下滚图和卖点；窄屏时价格条贴底 */
+:root{
+  --paper:#f7f7f5; --paper-2:#eceee9; --ink:#12140f; --ink-soft:#4a5148;
+  --grey:#828a7d; --line:#dcdfd7; --accent:#3d6b4a;
+  --sans:-apple-system,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",Inter,sans-serif;
+  --serif:"Songti SC","Noto Serif CJK SC",Georgia,serif;
+  --mono:ui-monospace,"SF Mono","Cascadia Mono",Consolas,monospace;
+}
+
+body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.75;
+  -webkit-font-smoothing:antialiased}
+.wrap{max-width:1240px;margin:0 auto;padding:0 40px 90px}
+
+.strip{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:20px 0;
+  border-bottom:1px solid var(--line);font-size:13px}
+.brand{letter-spacing:.14em;text-transform:uppercase;color:var(--grey)}
+.mini-buy{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--accent);padding-bottom:2px}
+.mini-buy:hover{color:var(--accent)}
+
+/* ── 两栏：左 340px 吸附，右自适应 ── */
+.split{display:grid;grid-template-columns:340px minmax(0,1fr);gap:56px;align-items:start}
+.side{position:sticky;top:0;padding-top:44px}
+.side-in{padding-right:4px}
+.tag{margin:0 0 10px;font-size:12.5px;letter-spacing:.1em;color:var(--accent)}
+.side h1{margin:0;font-family:var(--serif);font-size:clamp(28px,3vw,38px);font-weight:400;
+  line-height:1.25;letter-spacing:.01em}
+.price{margin:16px 0 0;font-family:var(--mono);font-size:24px;color:var(--ink);display:flex;flex-wrap:wrap;align-items:baseline;gap:10px}
+.pnote{font-family:var(--sans);font-size:12px;color:var(--grey)}
+.buy{display:flex;align-items:center;justify-content:center;min-height:50px;margin-top:18px;
+  background:var(--ink);color:var(--paper);font-size:14.5px;text-decoration:none;letter-spacing:.04em}
+.buy:hover{background:var(--accent)}
+
+/* 参数表：像产品说明书，键左值右，行间只有一条极浅的线 */
+.specs{margin:30px 0 0;border-top:1px solid var(--line)}
+.spec{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-bottom:1px solid var(--line);
+  font-size:13px}
+.spec dt{color:var(--grey);white-space:nowrap}
+.spec dd{margin:0;text-align:right;color:var(--ink-soft)}
+.help{margin:16px 0 0;font-size:12.5px;color:var(--grey)}
+.help a{color:var(--ink-soft);text-decoration:none;border-bottom:1px solid var(--line)}
+.help a:hover{color:var(--accent)}
+
+/* ── 右侧内容流 ── */
+.flow{padding-top:44px;min-width:0}
+.hero{margin:0 0 48px}
+.hero img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;background:var(--paper-2)}
+
+.points{display:flex;flex-direction:column;gap:0}
+.pt{display:grid;grid-template-columns:56px minmax(0,1fr);gap:16px;padding:24px 0;
+  border-top:1px solid var(--line)}
+.pt:first-child{border-top:0;padding-top:0}
+.pno{font-family:var(--mono);font-size:12px;color:var(--accent);padding-top:8px}
+.pt h2{margin:0;font-size:clamp(19px,2.2vw,23px);font-weight:500;letter-spacing:-.015em;line-height:1.35}
+.pt p{grid-column:2;margin:8px 0 0;font-size:14.5px;color:var(--ink-soft);line-height:1.9;max-width:58ch}
+
+/* 图集：三列不等高，最后一张跨两列 */
+.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:44px 0 0}
+.shot{margin:0}
+.shot:nth-child(1){grid-column:span 2}
+.shot img{display:block;width:100%;height:100%;aspect-ratio:4/3;object-fit:cover;background:var(--paper-2)}
+.shot:nth-child(1) img{aspect-ratio:16/10}
+
+/* 场景：图在上文字在下，两列 */
+.scenes{margin-top:56px}
+.lab{display:flex;align-items:center;gap:14px;margin:0 0 20px;font-size:11.5px;letter-spacing:.18em;
+  color:var(--grey);text-transform:uppercase}
+.lab::after{content:"";flex:1;height:1px;background:var(--line)}
+.scene{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:26px;align-items:center;
+  padding:22px 0;border-bottom:1px solid var(--line)}
+.scene figure{margin:0}
+.scene img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;background:var(--paper-2)}
+.sc-t h3{margin:0;font-family:var(--serif);font-size:20px;font-weight:400;letter-spacing:.01em}
+.sc-t p{margin:8px 0 0;font-size:14px;color:var(--ink-soft);line-height:1.9}
+
+/* FAQ */
+.faq{margin-top:56px}
+.qa{border-top:1px solid var(--line);padding:2px 0}
+.qa summary{cursor:pointer;padding:14px 26px 14px 0;font-size:14.5px;list-style:none;position:relative}
+.qa summary::-webkit-details-marker{display:none}
+.qa summary::after{content:"+";position:absolute;right:2px;top:11px;color:var(--accent);font-size:18px}
+.qa[open] summary::after{content:"–"}
+.qa p{margin:0 0 16px;font-size:13.5px;color:var(--ink-soft);line-height:1.9;max-width:62ch}
+
+/* 自定义区块 */
+.custom{margin-top:52px}
+.kick{margin:0 0 8px;font-size:13px;color:var(--accent)}
+.cbody{font-size:14.5px;color:var(--ink-soft);line-height:1.9;max-width:64ch}
+.cfig{margin:16px 0 0}
+.cfig img{display:block;width:100%;background:var(--paper-2)}
+.cstrip{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:8px;margin-top:16px}
+.cstrip img{width:100%;aspect-ratio:1/1;object-fit:cover;display:block;background:var(--paper-2)}
+.btn{display:inline-block;margin-top:16px;padding:10px 22px;border:1px solid var(--ink);color:var(--ink);
+  font-size:13px;text-decoration:none}
+.btn:hover{background:var(--ink);color:var(--paper)}
+
+.foot{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;margin-top:60px;
+  padding-top:18px;border-top:1px solid var(--line);font-size:12px;color:var(--grey)}
+.sign{color:var(--ink)}
+
+/* 窄屏才出现的底部购买条 */
+.buybar{display:none}
+
+@media(max-width:960px){
+  .wrap{padding:0 20px 88px}
+  .split{grid-template-columns:1fr;gap:0}
+  .side{position:static;padding-top:30px}
+  .buy{display:none}
+  .flow{padding-top:30px}
+  .hero{margin-bottom:36px}
+  .scene{grid-template-columns:1fr;gap:14px}
+  .shots{grid-template-columns:1fr 1fr}
+  .shot:nth-child(1){grid-column:span 2}
+  .buybar{display:flex;align-items:center;gap:14px;position:fixed;left:0;right:0;bottom:0;z-index:20;
+    padding:10px 18px;background:var(--paper);border-top:1px solid var(--line)}
+  .bb-name{font-size:14px;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .bb-price{font-family:var(--mono);font-size:15px;color:var(--ink)}
+  .bb-btn{padding:9px 20px;background:var(--ink);color:var(--paper);font-size:13.5px;text-decoration:none}
+}

@@ -1,0 +1,126 @@
+{
+  "lang": "zh-CN",
+  "siteTitle": "邵一凡｜外贸业务",
+  "siteDescription": "英语专业八级，两年家居用品出口业务，能独立跟进从询盘到出货。",
+  "theme": {
+    "palette": "slate"
+  },
+  "share": {
+    "image": "media/resume-avatar.jpg"
+  },
+  "footer": {
+    "text": "可即时到岗",
+    "sign": "邵一凡"
+  },
+  "name": "邵一凡",
+  "enName": "SHAO YIFAN",
+  "photo": "media/resume-avatar.jpg",
+  "jobTitle": "外贸业务员 / 跨境运营",
+  "contact": {
+    "phone": "135-0000-0000",
+    "email": "shaoyifan@example.com",
+    "city": "宁波",
+    "wechat": "syf_trade"
+  },
+  "links": [
+    {
+      "label": "产品详情页样例",
+      "url": "https://example.com/listing-sample"
+    }
+  ],
+  "summary": "英语专业八级，两年家居用品出口业务经验。\n独立跟进询盘、报价、打样、验货与出货，熟悉阿里国际站与展会获客；能看懂信用证与报关单证，也做得来产品图与详情页。",
+  "education": [
+    {
+      "school": "某某外国语大学",
+      "degree": "本科",
+      "major": "英语（国际贸易方向）",
+      "start": "2019.09",
+      "end": "2023.06",
+      "note": "专业八级；选修国际贸易实务、外贸函电"
+    }
+  ],
+  "experience": [
+    {
+      "company": "某家居用品出口公司",
+      "role": "外贸业务员",
+      "start": "2024.03",
+      "end": "至今",
+      "bullets": [
+        "负责北美与中东 4 个客户，年出货额约 260 万美元",
+        "把报价模板与打样流程标准化，平均回复时间从 26 小时压到 6 小时",
+        "独立完成 3 次展会接待，现场成交 2 个新客户"
+      ]
+    },
+    {
+      "company": "某跨境电商品类组",
+      "role": "运营助理",
+      "start": "2023.07",
+      "end": "2024.02",
+      "bullets": [
+        "维护 Amazon 两个店铺的 Listing，月均优化 40 条",
+        "整理差评关键词，推动 5 款产品改包装"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "中东客户定制项目",
+      "role": "业务负责人",
+      "start": "2025.05",
+      "end": "2025.11",
+      "bullets": [
+        "从打样到首批出货共 4 个月，客户追加两柜订单",
+        "协调工厂、验货与货代三方，交期未延误"
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "group": "外贸",
+      "items": [
+        "询盘跟进",
+        "报价核算",
+        "信用证",
+        "报关单证"
+      ]
+    },
+    {
+      "group": "平台",
+      "items": [
+        "阿里国际站",
+        "Amazon 后台",
+        "展会接待"
+      ]
+    },
+    {
+      "group": "工具",
+      "items": [
+        "Excel（透视/函数）",
+        "Photoshop 基础",
+        "英语函电"
+      ]
+    }
+  ],
+  "awards": [
+    {
+      "title": "英语专业八级（TEM-8）",
+      "year": "2023",
+      "issuer": "高等学校外语专业教学指导委员会"
+    },
+    {
+      "title": "年度新客户开发奖",
+      "year": "2025",
+      "issuer": "某家居用品出口公司"
+    }
+  ],
+  "languages": [
+    {
+      "name": "英语",
+      "level": "专业八级，可独立谈判"
+    },
+    {
+      "name": "普通话",
+      "level": "二级甲等"
+    }
+  ]
+}

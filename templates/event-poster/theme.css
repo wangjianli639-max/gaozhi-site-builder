@@ -1,0 +1,106 @@
+/* 活动海报页 —— 令牌由 palette 注入，这里只写兜底值 */
+:root{
+  --paper:#f7f6f1; --paper-2:#ecebe2; --ink:#161a16; --ink-soft:#4e554c;
+  --grey:#868d82; --line:#dcdacd; --accent:#b08432;
+  --band:#12241c; --band-ink:#f3f1e8;
+  --sans:-apple-system,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;
+  --serif:"Songti SC","STSong","Noto Serif CJK SC","SimSun",serif;
+  --mono:ui-monospace,"SF Mono","Cascadia Mono",Consolas,monospace;
+}
+
+body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:15px;line-height:1.7}
+.page{counter-reset:sec;max-width:900px;margin:0 auto;padding:0 24px 104px}
+.label{font-family:var(--mono);font-size:11px;letter-spacing:.22em;color:var(--grey);text-transform:uppercase}
+
+/* ── 海报 ── */
+.poster{position:relative;display:flex;align-items:flex-end;min-height:78vh;overflow:hidden;background:var(--band);color:var(--band-ink)}
+.poster-fig{position:absolute;inset:0;margin:0}
+.poster-fig img{width:100%;height:100%;object-fit:cover;cursor:zoom-in}
+.poster-fig::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.15),rgba(0,0,0,.72))}
+.poster-text{position:relative;z-index:1;width:100%;max-width:900px;margin:0 auto;padding:0 24px 56px}
+.kicker{margin:0;font-family:var(--mono);font-size:14px;letter-spacing:.3em;opacity:.85}
+.poster h1{margin:14px 0 0;font-family:var(--serif);font-size:44px;line-height:1.15;letter-spacing:.02em}
+.poster .sub{margin:16px 0 0;max-width:30em;font-size:18px;line-height:1.6;opacity:.9}
+.poster .org{margin:10px 0 0;font-size:13px;opacity:.7}
+.btn{display:inline-flex;align-items:center;min-height:48px;margin-top:24px;padding:0 28px;
+  border:1px solid var(--accent);border-radius:999px;background:var(--accent);color:#fff;font-size:15px;text-decoration:none}
+.btn:hover{filter:brightness(1.08)}
+
+/* ── 时间地点 ── */
+.when{margin-top:56px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.col{display:flex;flex-direction:column;gap:6px;padding:22px;border:1px solid var(--line);border-radius:14px;background:var(--paper-2)}
+.col strong{font-size:19px;line-height:1.4}
+.col .sm{color:var(--ink-soft);font-size:14px}
+.acts{display:flex;gap:14px;margin-top:6px}
+.link{border:0;background:none;padding:0;color:var(--accent);font-size:13px;cursor:pointer;text-decoration:none}
+.link:hover{text-decoration:underline}
+.shuttle{list-style:none;margin:16px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+.shuttle li{display:flex;gap:8px;padding:8px 14px;border:1px solid var(--line);border-radius:999px;font-size:13px}
+.shuttle .k{color:var(--grey)}
+.shuttle .n{color:var(--grey)}
+
+/* ── 章节 ── */
+section{margin-top:64px}
+.sec-head{display:flex;align-items:baseline;gap:12px;margin-bottom:22px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.sec-no{font-family:var(--mono);font-size:12px;letter-spacing:.18em;color:var(--accent)}
+.sec-no:not(.is-mark){counter-increment:sec}
+.sec-no:not(.is-mark)::before{content:counter(sec,decimal-leading-zero)}
+.sec-title{font-size:18px;font-weight:600;letter-spacing:.06em}
+.sec-en{margin-left:auto}
+
+/* ── 亮点与票务 ── */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.hl,.tk{padding:22px;border:1px solid var(--line);border-radius:14px;background:#fff}
+.hl .no{font-family:var(--mono);font-size:13px;color:var(--accent)}
+.hl h3,.tk h3{margin:8px 0 0;font-size:17px;font-weight:600}
+.hl p,.tk p{margin:8px 0 0;color:var(--ink-soft);font-size:14px}
+.tk .price{margin-top:10px;font-family:var(--mono);font-size:24px;color:var(--accent)}
+
+/* ── 日程 ── */
+.tl{list-style:none;margin:0;padding:0}
+.tl li{display:flex;gap:20px;padding:16px 0;border-bottom:1px solid var(--line)}
+.tl li:first-child{border-top:1px solid var(--line)}
+.tl .time{flex:none;width:64px;font-family:var(--mono);font-size:14px;color:var(--accent)}
+.tl .what{flex:1;min-width:0;display:flex;flex-direction:column;gap:4px}
+.tl b{font-size:16px;font-weight:600}
+.tl i{font-style:normal;color:var(--grey);font-size:13px}
+
+/* ── 嘉宾 ── */
+.members{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:26px 18px}
+.member{text-align:center}
+.member img{width:112px;height:112px;margin:0 auto 12px;border-radius:50%;object-fit:cover;cursor:zoom-in}
+.member h3{margin:0;font-size:16px;font-weight:600}
+.member p{margin:4px 0 0;color:var(--grey);font-size:13px}
+
+/* ── 常见问题 ── */
+.qa{border-bottom:1px solid var(--line)}
+.qa summary{padding:16px 0;cursor:pointer;font-size:16px;font-weight:500;list-style:none}
+.qa summary::-webkit-details-marker{display:none}
+.qa summary::before{content:"＋";margin-right:10px;color:var(--accent);font-family:var(--mono)}
+.qa[open] summary::before{content:"－"}
+.qa p{margin:0 0 18px;padding-left:26px;color:var(--ink-soft);font-size:14px}
+
+/* ── 自定义区块 ── */
+.custom .fig{margin:0 0 16px}
+.custom .fig img{width:100%;border-radius:12px;object-fit:cover}
+.custom .body{color:var(--ink-soft);font-size:15px}
+.shots{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:12px;margin-top:16px}
+.shots img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:10px;cursor:zoom-in}
+
+/* ── 页脚 ── */
+.foot{margin-top:72px;padding-top:30px;border-top:1px solid var(--line);text-align:center;color:var(--grey);font-size:13px}
+.foot .btn{margin:0 0 22px}
+.foot-sign{color:var(--ink-soft);font-size:14px}
+.foot-text{margin-top:6px}
+
+.to-top{border-color:var(--line);color:var(--ink)}
+
+@media(max-width:760px){
+  .page{padding:0 16px 88px}
+  .poster{min-height:70vh}
+  .poster-text{padding:0 16px 40px}
+  .poster h1{font-size:32px}
+  .two{grid-template-columns:1fr}
+  .tl .time{width:52px}
+}

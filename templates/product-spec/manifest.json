@@ -1,0 +1,32 @@
+{
+  "id": "product-spec",
+  "name": "规格书",
+  "category": "product",
+  "version": "1.0.0",
+  "description": "像一页工程图纸：四角十字标记的主图、十行以上参数表、包装与售后折叠，适合参数多、需要被逐条核对的硬件",
+  "thumb": "thumb.svg",
+  "schema": "../../schema/product.schema.json",
+  "engine": "1.0",
+  "sections": [
+    { "id": "header", "name": "产品与价格", "required": true, "fields": ["siteTitle", "siteDescription", "theme.palette", "share.image", "productName", "tagline", "heroImage", "price.amount", "price.note", "buyUrl"] },
+    { "id": "sellingPoints", "name": "要点", "required": true, "fields": ["sellingPoints"] },
+    { "id": "specs", "name": "参数表", "required": true, "fields": ["specs"] },
+    { "id": "gallery", "name": "其他视角", "required": false, "fields": ["gallery"] },
+    { "id": "scenarios", "name": "使用场景", "required": false, "fields": ["scenarios"] },
+    { "id": "faq", "name": "包装与售后", "required": false, "fields": ["faq"] },
+    { "id": "custom", "name": "自定义区块", "required": false, "fields": ["customSections"] },
+    { "id": "contact", "name": "联系", "required": false, "fields": ["contact"] },
+    { "id": "footer", "name": "页脚", "required": false, "fields": ["footer.text", "footer.sign"] }
+  ],
+  "features": ["reveal", "lightbox", "copy"],
+  "palettes": [
+    { "id": "paper", "name": "图纸灰", "values": { "--paper": "#f4f4f2", "--paper-2": "#eaeae6", "--ink": "#14151a", "--ink-soft": "#4b4d54", "--grey": "#86898f", "--line": "#d7d8d4", "--accent": "#0f766e" } },
+    { "id": "night", "name": "夜稿", "values": { "--paper": "#0f1013", "--paper-2": "#17191d", "--ink": "#eceef2", "--ink-soft": "#a8adb6", "--grey": "#747a83", "--line": "#282b31", "--accent": "#5eead4" } }
+  ],
+  "slots": {
+    "heroImage": { "ratio": "4:5", "minWidth": 1100, "note": "主图，竖版，会被四角标记框住" },
+    "gallery[].src": { "ratio": "4:3", "minWidth": 1000, "note": "其他视角，横版" },
+    "scenarios[].image": { "ratio": "4:3", "minWidth": 1000, "note": "使用场景图" },
+    "share.image": { "ratio": "1.91:1", "minWidth": 1200, "note": "分享缩略图" }
+  }
+}

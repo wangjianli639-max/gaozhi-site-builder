@@ -1,0 +1,68 @@
+/* 时间线简历：左边年份、右边内容，扫一眼就知道你做过什么 */
+:root{
+  --paper:#f5f6f8; --paper-2:#ffffff; --ink:#14181f; --ink-soft:#4a5261;
+  --grey:#8b93a1; --line:#dfe3ea; --accent:#2f5d8c;
+  --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;
+}
+body{background:var(--paper);color:var(--ink);font-family:var(--sans);line-height:1.75;font-size:15px}
+.page{max-width:760px;margin:0 auto;padding:44px 22px calc(48px + env(safe-area-inset-bottom))}
+img{width:100%;object-fit:cover}
+
+.head{position:relative;padding-bottom:22px;border-bottom:2px solid var(--ink)}
+.avatar{position:absolute;right:0;top:0;width:92px;height:92px;border-radius:50%;object-fit:cover}
+h1{margin:0;font-size:clamp(26px,6vw,34px);font-weight:600;letter-spacing:.04em}
+h1 .en{display:block;margin-top:2px;font-size:12px;font-weight:400;letter-spacing:.3em;color:var(--grey);text-transform:uppercase}
+.role{margin:8px 0 0;font-size:15px;color:var(--accent)}
+.reach{list-style:none;display:flex;flex-wrap:wrap;gap:6px 18px;margin:14px 0 0;padding:0;font-size:13px;color:var(--ink-soft)}
+.reach button,.reach a{border:0;background:none;padding:0;font-size:13px;color:var(--ink-soft);cursor:pointer;text-decoration:none;border-bottom:1px solid transparent}
+.reach button:hover,.reach a:hover{color:var(--accent);border-bottom-color:var(--accent)}
+
+section{margin-top:40px}
+h2{margin:0 0 18px;font-size:12px;font-weight:600;letter-spacing:.3em;color:var(--accent);text-transform:uppercase}
+
+.summary p{margin:0;padding:18px 20px;background:var(--paper-2);border-left:3px solid var(--accent);border-radius:0 6px 6px 0;color:var(--ink-soft)}
+
+.tl article{display:grid;grid-template-columns:118px 1fr;gap:20px;padding:0 0 26px;position:relative}
+.tl article::before{content:"";position:absolute;left:118px;top:8px;bottom:0;width:1px;background:var(--line)}
+.tl article:last-child::before{display:none}
+.tl .when{display:flex;flex-direction:column;align-items:flex-end;gap:2px;padding-top:2px;font-size:12px;color:var(--grey);letter-spacing:.04em}
+.tl .when i{font-style:normal;opacity:.5}
+.tl .what{padding-left:20px;position:relative}
+.tl .what::before{content:"";position:absolute;left:-5px;top:7px;width:9px;height:9px;border-radius:50%;background:var(--accent)}
+.tl h3{margin:0;font-size:16px;font-weight:600}
+.tl .sub{margin:2px 0 0;font-size:13px;color:var(--accent)}
+.tl .note{margin:6px 0 0;font-size:13px;color:var(--ink-soft)}
+.tl ul{margin:8px 0 0;padding-left:18px;color:var(--ink-soft);font-size:14px}
+.tl li{margin:3px 0}
+.more{display:inline-block;margin-top:8px;font-size:13px;color:var(--accent);text-decoration:none;border-bottom:1px solid currentColor}
+
+.skills .group{display:flex;gap:14px;align-items:baseline;padding:10px 0;border-bottom:1px solid var(--line)}
+.skills .k{flex:none;width:92px;font-size:13px;color:var(--ink-soft)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips i{font-style:normal;font-size:12px;padding:3px 10px;border:1px solid var(--line);border-radius:999px;background:var(--paper-2);color:var(--ink-soft)}
+
+.plain ul{list-style:none;margin:0;padding:0}
+.plain li{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid var(--line);font-size:14px}
+.plain .time{flex:none;color:var(--grey);font-size:13px}
+
+.custom .sub{margin:-12px 0 14px;font-size:12px;letter-spacing:.2em;color:var(--grey)}
+.custom .fig{margin:0 0 14px}
+.custom .body{color:var(--ink-soft);font-size:14px}
+.custom .shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:8px;margin:12px 0}
+.custom .shots img{aspect-ratio:1/1}
+
+.foot{margin-top:48px;padding-top:18px;border-top:1px solid var(--line);font-size:12px;color:var(--grey);text-align:center}
+.foot .sign{margin-top:4px;letter-spacing:.2em}
+
+@media(max-width:520px){
+  .tl article{grid-template-columns:1fr;gap:4px}
+  .tl article::before{display:none}
+  .tl .when{flex-direction:row;align-items:center;gap:6px;justify-content:flex-start}
+  .tl .what{padding-left:16px}
+  .avatar{position:static;margin-bottom:14px}
+}
+@media print{
+  body{background:#fff}
+  [data-top]{display:none}
+  section{margin-top:24px}
+}

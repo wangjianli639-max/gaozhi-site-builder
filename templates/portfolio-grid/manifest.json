@@ -1,0 +1,55 @@
+{
+  "id": "portfolio-grid",
+  "name": "作品网格",
+  "category": "portfolio",
+  "version": "1.1.0",
+  "description": "作品网格 + 服务报价 + 联系方式：适合摄影师、设计师、插画师、手艺人",
+  "thumb": "thumb.svg",
+  "schema": "../../schema/portfolio.schema.json",
+  "engine": "1.0",
+  "sections": [
+    {
+      "id": "header", "name": "我是谁", "required": true,
+      "fields": ["siteTitle", "siteDescription", "name", "role", "avatar", "bio", "theme.palette", "share.image"]
+    },
+    { "id": "works", "name": "作品", "required": true, "fields": ["works"] },
+    { "id": "services", "name": "服务与报价", "required": false, "fields": ["services"] },
+    { "id": "clients", "name": "合作过", "required": false, "fields": ["clients"] },
+    { "id": "contact", "name": "联系", "required": true, "fields": ["contact", "social"] },
+    { "id": "footer", "name": "页脚", "required": false, "fields": ["footer.text", "footer.sign"] }
+  ],
+  "features": ["reveal", "lightbox", "copy", "top"],
+  "palettes": [
+    {
+      "id": "paper",
+      "name": "暖白",
+      "values": {
+        "--paper": "#fbfaf7",
+        "--paper-2": "#f2efe8",
+        "--ink": "#191816",
+        "--ink-soft": "#55514a",
+        "--grey": "#8b867d",
+        "--line": "#e2ddd2",
+        "--accent": "#1f6f5c"
+      }
+    },
+    {
+      "id": "ink",
+      "name": "炭黑",
+      "values": {
+        "--paper": "#141414",
+        "--paper-2": "#1d1d1d",
+        "--ink": "#f2f0ec",
+        "--ink-soft": "#bdb8b0",
+        "--grey": "#8a857d",
+        "--line": "#2e2e2e",
+        "--accent": "#d8a24a"
+      }
+    }
+  ],
+  "slots": {
+    "avatar": { "ratio": "1:1", "minWidth": 720, "note": "头像" },
+    "works[].cover": { "ratio": "4:3", "minWidth": 1200, "note": "作品封面，横图效果最好" },
+    "share.image": { "ratio": "1:1", "minWidth": 600, "note": "分享缩略图" }
+  }
+}

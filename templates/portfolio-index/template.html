@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="{{lang}}">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>{{siteTitle}}</title>
+<meta name="description" content="{{siteDescription}}">
+<meta name="theme-color" content="#fdfdfb">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{{siteTitle}}">
+<meta property="og:description" content="{{siteDescription}}">
+<meta property="og:image" content="{{share.image}}">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="assets/runtime.css">
+<link rel="stylesheet" href="assets/theme.css">
+</head>
+<body>
+
+<div class="catalog">
+
+  <header class="side">
+    <div class="side-in">
+      {{#if avatar}}<img class="av" src="{{avatar}}" alt="{{name}}">{{/if}}
+      <h1>{{name}}</h1>
+      <p class="role">{{role}}</p>
+      {{#if bio}}<p class="bio">{{bio|br}}</p>{{/if}}
+      <ul class="reach">
+        {{#if contact.email}}<li><a href="mailto:{{contact.email}}">{{contact.email}}</a></li>{{/if}}
+        {{#if contact.phone}}<li><button type="button" data-copy="{{contact.phone}}">{{contact.phone}}</button></li>{{/if}}
+        {{#if contact.city}}<li>{{contact.city}}</li>{{/if}}
+      </ul>
+      {{#if social}}
+      <ul class="soc">{{#each social}}<li><a href="{{url}}" target="_blank" rel="noopener">{{label}}</a></li>{{/each}}</ul>
+      {{/if}}
+    </div>
+  </header>
+
+  <main class="list">
+    <div class="list-h">
+      <span class="lh-l">作品目录</span>
+      <span class="lh-r">按年份排列</span>
+    </div>
+
+    {{#unless derived.hidden.works}}
+    {{#each works}}
+    <article data-sec="works" class="row" data-reveal>
+      <span class="no">{{@number}}</span>
+      <figure class="th"><img src="{{cover}}" alt="{{title}}" data-lightbox></figure>
+      <div class="row-t">
+        <h2>{{#if link}}<a href="{{link}}" target="_blank" rel="noopener">{{title}}</a>{{else}}{{title}}{{/if}}</h2>
+        {{#if summary}}<p class="sm">{{summary}}</p>{{/if}}
+        {{#if detail}}<p class="dt">{{#each detail}}<span>{{this}}</span>{{/each}}</p>{{/if}}
+      </div>
+      <div class="row-m">
+        {{#if year}}<span class="yr">{{year}}</span>{{/if}}
+        {{#if tags}}<span class="tg">{{#each tags}}<i>{{this}}</i>{{/each}}</span>{{/if}}
+      </div>
+    </article>
+    {{/each}}
+    {{/unless}}
+
+    {{#unless derived.hidden.services}}
+    {{#if services}}
+    <section data-sec="services" class="svc" data-reveal>
+      <p class="list-h sm-h"><span class="lh-l">服务</span></p>
+      {{#each services}}
+      <div class="svc-i">
+        <span class="svc-n">{{title}}</span>
+        <span class="svc-d">{{desc}}</span>
+        {{#if price}}<span class="svc-p">{{price}}</span>{{/if}}
+      </div>
+      {{/each}}
+    </section>
+    {{/if}}
+    {{/unless}}
+
+    {{#if clients}}
+    <section class="cl" data-reveal>
+      <p class="list-h sm-h"><span class="lh-l">合作过</span></p>
+      <p class="cl-l">{{#each clients}}<span>{{this}}</span>{{/each}}</p>
+    </section>
+    {{/if}}
+
+    {{#each customSections}}
+    <section data-block="{{@index}}" class="cu" data-reveal>
+      <p class="list-h sm-h"><span class="lh-l">{{title}}</span></p>
+      {{#if kicker}}<p class="kick">{{kicker}}</p>{{/if}}
+      {{#if image}}<figure class="cfig"><img src="{{image}}" alt="{{imageAlt}}" data-lightbox></figure>{{/if}}
+      {{#if body}}<div class="cbody">{{body|br}}</div>{{/if}}
+      {{#if images}}<div class="cstrip">{{#each images}}<img src="{{this}}" alt="" data-lightbox>{{/each}}</div>{{/if}}
+      {{#if buttonUrl}}<a class="btn" href="{{buttonUrl}}" target="_blank" rel="noopener">{{#if buttonLabel}}{{buttonLabel}}{{else}}查看详情{{/if}}</a>{{/if}}
+    </section>
+    {{/each}}
+
+    <footer class="foot">
+      <span>{{#if footer.sign}}{{footer.sign}}{{else}}{{name}}{{/if}}</span>
+      <span>{{#if footer.text}}{{footer.text}}{{else}}{{derived.year}}{{/if}}</span>
+    </footer>
+  </main>
+</div>
+
+<script src="assets/runtime.js"></script>
+</body>
+</html>

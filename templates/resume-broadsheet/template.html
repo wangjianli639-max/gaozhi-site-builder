@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="{{lang}}">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>{{siteTitle}}</title>
+<meta name="description" content="{{siteDescription}}">
+<meta name="theme-color" content="#f4f5f2">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="{{siteTitle}}">
+<meta property="og:description" content="{{siteDescription}}">
+<meta property="og:image" content="{{share.image}}">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="assets/runtime.css">
+<link rel="stylesheet" href="assets/theme.css">
+</head>
+<body>
+
+<div class="sheet">
+
+  <header class="top">
+    <div class="top-l">
+      <h1 class="name">{{name}}</h1>
+      {{#if enName}}<p class="en">{{enName}}</p>{{/if}}
+      <p class="role">{{jobTitle}}</p>
+    </div>
+    <div class="top-r">
+      {{#if photo}}<img class="photo" src="{{photo}}" alt="{{name}}">{{/if}}
+      <ul class="meta">
+        {{#if contact.phone}}<li><button type="button" data-copy="{{contact.phone}}">{{contact.phone}}</button></li>{{/if}}
+        {{#if contact.email}}<li><button type="button" data-copy="{{contact.email}}">{{contact.email}}</button></li>{{/if}}
+        {{#if contact.city}}<li><span>{{contact.city}}</span></li>{{/if}}
+        {{#if contact.wechat}}<li><span>微信 {{contact.wechat}}</span></li>{{/if}}
+      </ul>
+    </div>
+  </header>
+
+  {{#if summary}}
+  <p class="lead" data-reveal>{{summary|br}}</p>
+  {{/if}}
+
+  <div class="cols">
+    <aside class="side">
+      {{#unless derived.hidden.skills}}
+      {{#if skills}}
+      <section data-sec="skills" class="blk" data-reveal>
+        <h2 class="lab">技能</h2>
+        {{#each skills}}
+        <div class="skill">
+          <p class="skill-g">{{group}}</p>
+          <p class="skill-i">{{#each items}}<span>{{this}}</span>{{/each}}</p>
+        </div>
+        {{/each}}
+      </section>
+      {{/if}}
+      {{/unless}}
+
+      {{#unless derived.hidden.awards}}
+      {{#if awards}}
+      <section data-sec="awards" class="blk" data-reveal>
+        <h2 class="lab">证书与荣誉</h2>
+        <ul class="awards">
+          {{#each awards}}
+          <li><span class="aw-t">{{title}}</span><span class="aw-m">{{#if year}}{{year}}{{/if}}{{#if issuer}} · {{issuer}}{{/if}}</span></li>
+          {{/each}}
+        </ul>
+      </section>
+      {{/if}}
+      {{/unless}}
+
+      {{#unless derived.hidden.languages}}
+      {{#if languages}}
+      <section data-sec="languages" class="blk" data-reveal>
+        <h2 class="lab">语言</h2>
+        <ul class="langs">
+          {{#each languages}}<li><span class="lg-n">{{name}}</span><span class="lg-l">{{level}}</span></li>{{/each}}
+        </ul>
+      </section>
+      {{/if}}
+      {{/unless}}
+
+      {{#if links}}
+      <section class="blk" data-reveal>
+        <h2 class="lab">链接</h2>
+        <ul class="links">{{#each links}}<li><a href="{{url}}" target="_blank" rel="noopener">{{label}}</a></li>{{/each}}</ul>
+      </section>
+      {{/if}}
+    </aside>
+
+    <main class="main">
+      {{#unless derived.hidden.education}}
+      {{#if education}}
+      <section data-sec="education" class="blk" data-reveal>
+        <h2 class="lab">教育</h2>
+        {{#each education}}
+        <div class="edu">
+          <div class="edu-h">
+            <h3>{{school}}</h3>
+            <span class="date">{{#if start}}{{start}}{{/if}}{{#if end}} — {{end}}{{/if}}</span>
+          </div>
+          <p class="edu-d">{{degree}}{{#if major}} · {{major}}{{/if}}</p>
+          {{#if note}}<p class="edu-n">{{note}}</p>{{/if}}
+        </div>
+        {{/each}}
+      </section>
+      {{/if}}
+      {{/unless}}
+
+      {{#unless derived.hidden.experience}}
+      {{#if experience}}
+      <section data-sec="experience" class="blk" data-reveal>
+        <h2 class="lab">经历</h2>
+        {{#each experience}}
+        <div class="job">
+          <div class="job-h">
+            <h3>{{role}}</h3>
+            <span class="date">{{#if start}}{{start}}{{/if}}{{#if end}} — {{end}}{{/if}}</span>
+          </div>
+          <p class="job-c">{{company}}</p>
+          {{#if bullets}}<ul class="pts">{{#each bullets}}<li>{{this}}</li>{{/each}}</ul>{{/if}}
+        </div>
+        {{/each}}
+      </section>
+      {{/if}}
+      {{/unless}}
+
+      {{#unless derived.hidden.projects}}
+      {{#if projects}}
+      <section data-sec="projects" class="blk" data-reveal>
+        <h2 class="lab">项目</h2>
+        {{#each projects}}
+        <div class="job">
+          <div class="job-h">
+            <h3>{{#if link}}<a href="{{link}}" target="_blank" rel="noopener">{{name}}</a>{{else}}{{name}}{{/if}}</h3>
+            <span class="date">{{#if start}}{{start}}{{/if}}{{#if end}} — {{end}}{{/if}}</span>
+          </div>
+          {{#if role}}<p class="job-c">{{role}}</p>{{/if}}
+          {{#if bullets}}<ul class="pts">{{#each bullets}}<li>{{this}}</li>{{/each}}</ul>{{/if}}
+        </div>
+        {{/each}}
+      </section>
+      {{/if}}
+      {{/unless}}
+
+      {{#each customSections}}
+      <section data-block="{{@index}}" class="blk custom" data-reveal>
+        <h2 class="lab">{{title}}</h2>
+        {{#if kicker}}<p class="kick">{{kicker}}</p>{{/if}}
+        {{#if image}}<figure class="fig"><img src="{{image}}" alt="{{imageAlt}}" data-lightbox></figure>{{/if}}
+        {{#if body}}<div class="body">{{body|br}}</div>{{/if}}
+        {{#if images}}<div class="strip">{{#each images}}<img src="{{this}}" alt="" data-lightbox>{{/each}}</div>{{/if}}
+        {{#if buttonUrl}}<a class="btn" href="{{buttonUrl}}" target="_blank" rel="noopener">{{#if buttonLabel}}{{buttonLabel}}{{else}}查看详情{{/if}}</a>{{/if}}
+      </section>
+      {{/each}}
+    </main>
+  </div>
+
+  <footer class="foot">
+    {{#if footer.sign}}<span class="sign">{{footer.sign}}</span>{{/if}}
+    {{#if footer.text}}<span>{{footer.text}}</span>{{/if}}
+    <span class="built">{{derived.year}}</span>
+  </footer>
+</div>
+
+<script src="assets/runtime.js"></script>
+</body>
+</html>

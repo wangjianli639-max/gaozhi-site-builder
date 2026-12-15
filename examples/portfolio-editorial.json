@@ -1,0 +1,100 @@
+{
+  "lang": "zh-CN",
+  "siteTitle": "何嘉｜时装造型",
+  "siteDescription": "拍摄企划与造型，和杂志、品牌、独立设计师合作。",
+  "theme": {
+    "palette": "paper"
+  },
+  "share": {
+    "image": "media/portfolio-work-1.jpg"
+  },
+  "footer": {
+    "text": "拍摄前一周定稿，不接受当天改主题",
+    "sign": "何嘉"
+  },
+  "name": "何嘉",
+  "role": "时装造型师 · 拍摄企划",
+  "avatar": "media/portfolio-avatar.jpg",
+  "bio": "做造型七年，先读文字再选衣服，习惯自己跑面料市场和旧衣仓库。\n一次拍摄通常带 12–18 套备选，最后上镜 6 套。",
+  "works": [
+    {
+      "title": "《白衬衫的十二种穿法》",
+      "cover": "media/portfolio-work-1.jpg",
+      "summary": "一组只用白衬衫的时装大片，12 个造型，三小时内拍完。",
+      "tags": [
+        "大片",
+        "极简"
+      ],
+      "year": "2026",
+      "link": "https://example.com/works/shirt",
+      "detail": [
+        "12 套造型，全部来自同一件衬衫",
+        "登某杂志 8 月刊封面故事"
+      ]
+    },
+    {
+      "title": "独立设计师联名拍摄",
+      "cover": "media/portfolio-work-2.jpg",
+      "summary": "为三位独立设计师做联合拍摄，一套衣服一种光。",
+      "tags": [
+        "品牌",
+        "联名"
+      ],
+      "year": "2025",
+      "link": "https://example.com/works/indie",
+      "detail": [
+        "三天拍完，含 30 张成片",
+        "布景全部可回收材料"
+      ]
+    },
+    {
+      "title": "旧衣改造特辑",
+      "cover": "media/portfolio-work-3.jpg",
+      "summary": "把六件旧衣改成新的穿法，配文讲每件衣服的来处。",
+      "tags": [
+        "可持续",
+        "专题"
+      ],
+      "year": "2024",
+      "link": "https://example.com/works/remake",
+      "detail": [
+        "与二手平台合作",
+        "改造过程拍了短片"
+      ]
+    }
+  ],
+  "services": [
+    {
+      "title": "单次拍摄造型",
+      "desc": "含方案、借衣、现场跟拍",
+      "price": "¥6,000 / 天"
+    },
+    {
+      "title": "整季品牌企划",
+      "desc": "从主题到成片，跨 3–5 次拍摄",
+      "price": "¥45,000 起"
+    },
+    {
+      "title": "衣橱整理",
+      "desc": "上门 4 小时，含搭配清单",
+      "price": "¥1,800"
+    }
+  ],
+  "clients": [
+    "某某杂志",
+    "某某独立品牌",
+    "某某二手平台"
+  ],
+  "contact": {
+    "phone": "139-0000-0000",
+    "email": "hejia@example.com",
+    "city": "上海",
+    "wechat": "hejia_styling"
+  },
+  "social": [
+    {
+      "label": "Instagram",
+      "url": "https://example.com/ig"
+    }
+  ]
+}

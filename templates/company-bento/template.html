@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="{{lang}}">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>{{siteTitle}}</title>
+<meta name="description" content="{{siteDescription}}">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{{siteTitle}}">
+<meta property="og:description" content="{{siteDescription}}">
+<meta property="og:image" content="{{share.image}}">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="assets/runtime.css">
+<link rel="stylesheet" href="assets/theme.css">
+</head>
+<body>
+
+<div class="frame">
+
+  <header class="bar">
+    <a class="brand" href="#top">
+      {{#if logo}}<img src="{{logo}}" alt="{{companyName}}">{{else}}<span class="mark">{{companyName}}</span>{{/if}}
+      <span class="brand-t">{{companyName}}</span>
+    </a>
+    <nav class="nav">
+      {{#if businesses}}<a href="#biz">业务</a>{{/if}}
+      {{#if milestones}}<a href="#story">历程</a>{{/if}}
+      {{#if team}}<a href="#team">团队</a>{{/if}}
+      <a href="#contact">联系</a>
+    </nav>
+  </header>
+
+  <section class="grid" id="top">
+
+    <div class="cell hero" data-reveal>
+      {{#if enName}}<p class="kicker">{{enName}}{{#if foundedYear}} · 成立于 {{foundedYear}}{{/if}}</p>{{/if}}
+      <h1>{{slogan}}</h1>
+      {{#if intro}}<p class="intro">{{intro|br}}</p>{{/if}}
+    </div>
+
+    {{#if stats}}
+    <div class="cell stats" data-reveal>
+      {{#each stats}}
+      <div class="stat">
+        <span class="sv">{{value}}</span>
+        <span class="sl">{{label}}</span>
+      </div>
+      {{/each}}
+    </div>
+    {{/if}}
+
+    {{#unless derived.hidden.businesses}}
+    {{#if businesses}}
+    <div data-sec="businesses" class="cell biz-wrap" id="biz">
+      <p class="cell-lab">业务</p>
+      <div class="biz-grid">
+        {{#each businesses}}
+        <article class="biz" data-reveal>
+          {{#if image}}<figure><img src="{{image}}" alt="{{title}}" data-lightbox></figure>{{/if}}
+          <h3>{{title}}</h3>
+          {{#if desc}}<p>{{desc}}</p>{{/if}}
+        </article>
+        {{/each}}
+      </div>
+    </div>
+    {{/if}}
+    {{/unless}}
+
+    {{#unless derived.hidden.milestones}}
+    {{#if milestones}}
+    <div data-sec="milestones" class="cell story" id="story" data-reveal>
+      <p class="cell-lab">历程</p>
+      <ol class="miles">
+        {{#each milestones}}
+        <li><span class="my">{{year}}</span><span class="mt">{{text}}</span></li>
+        {{/each}}
+      </ol>
+    </div>
+    {{/if}}
+    {{/unless}}
+
+    {{#unless derived.hidden.team}}
+    {{#if team}}
+    <div data-sec="team" class="cell team-wrap" id="team">
+      <p class="cell-lab">团队</p>
+      <div class="team">
+        {{#each team}}
+        <figure class="person" data-reveal>
+          {{#if photo}}<img src="{{photo}}" alt="{{name}}">{{/if}}
+          <figcaption><span class="pn">{{name}}</span><span class="pr">{{role}}</span></figcaption>
+        </figure>
+        {{/each}}
+      </div>
+    </div>
+    {{/if}}
+    {{/unless}}
+
+    {{#unless derived.hidden.contact}}
+    <div data-sec="contact" class="cell contact" id="contact" data-reveal>
+      <p class="cell-lab">联系</p>
+      {{#if contact.email}}<a class="cmail" href="mailto:{{contact.email}}">{{contact.email}}</a>{{/if}}
+      <ul class="cmeta">
+        {{#if contact.phone}}<li><button type="button" data-copy="{{contact.phone}}">{{contact.phone}}</button></li>{{/if}}
+        {{#if contact.address}}<li><span>{{contact.address}}</span></li>{{/if}}
+        {{#if contact.wechat}}<li><span>微信 {{contact.wechat}}</span></li>{{/if}}
+      </ul>
+    </div>
+    {{/unless}}
+
+    {{#each customSections}}
+    <div data-block="{{@index}}" class="cell custom" data-reveal>
+      <p class="cell-lab">{{title}}</p>
+      {{#if kicker}}<p class="kick">{{kicker}}</p>{{/if}}
+      {{#if image}}<figure class="cfig"><img src="{{image}}" alt="{{imageAlt}}" data-lightbox></figure>{{/if}}
+      {{#if body}}<div class="cbody">{{body|br}}</div>{{/if}}
+      {{#if images}}<div class="cstrip">{{#each images}}<img src="{{this}}" alt="" data-lightbox>{{/each}}</div>{{/if}}
+      {{#if buttonUrl}}<a class="btn" href="{{buttonUrl}}" target="_blank" rel="noopener">{{#if buttonLabel}}{{buttonLabel}}{{else}}查看详情{{/if}}</a>{{/if}}
+    </div>
+    {{/each}}
+
+  </section>
+
+  <footer class="foot">
+    {{#if footer.sign}}<span class="sign">{{footer.sign}}</span>{{/if}}
+    {{#if footer.text}}<span>{{footer.text}}</span>{{/if}}
+    <span class="yr">{{derived.year}}</span>
+  </footer>
+</div>
+
+<script src="assets/runtime.js"></script>
+</body>
+</html>

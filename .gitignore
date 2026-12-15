@@ -1,0 +1,25 @@
+# 打包产物（用 tools/build-release.js 重新生成）
+release/
+
+# 构建出来的预览站点（用 build.js 重新生成）
+dist/
+
+# 依赖
+node_modules/
+
+# 本机配置：AI 密钥等（不随仓库分发）
+ai.json
+**/ai.json
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# 日志与临时文件
+*.log
+*.tmp
+*.bak
+*.swp

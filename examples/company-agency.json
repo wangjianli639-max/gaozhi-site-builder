@@ -1,0 +1,85 @@
+{
+  "lang": "zh-CN",
+  "siteTitle": "琥珀设计｜品牌识别与包装",
+  "siteDescription": "六个人的品牌设计工作室，先想清楚，再做漂亮。",
+  "theme": {
+    "palette": "sand"
+  },
+  "share": {
+    "image": "media/company-biz-1.jpg"
+  },
+  "footer": {
+    "text": "每月接两单，排期见邮件回复",
+    "sign": "琥珀设计"
+  },
+  "companyName": "琥珀设计",
+  "enName": "AMBER STUDIO",
+  "logo": "media/logo.svg",
+  "slogan": "先想清楚，\n再做漂亮。",
+  "intro": "我们做品牌识别、包装和官网，客户多是刚开第一家店的餐饮、买手店和小工厂。\n一个识别系统通常要六到十周，报价从八万起，含字体、色卡与落地手册。",
+  "foundedYear": "2021",
+  "stats": [
+    {
+      "value": "6 人",
+      "label": "设计师"
+    },
+    {
+      "value": "38",
+      "label": "交付品牌"
+    },
+    {
+      "value": "4 年",
+      "label": "工作室年数"
+    }
+  ],
+  "businesses": [
+    {
+      "title": "品牌识别",
+      "desc": "名字、标志、字体、色卡、版式规则，最后交付一本 40 页的手册。",
+      "image": "media/gen-poster-wall.jpg"
+    },
+    {
+      "title": "包装与物料",
+      "desc": "从打样到印厂对接，纸、膜、烫金都算过成本才定稿。",
+      "image": "media/gen-type-sheet.jpg"
+    },
+    {
+      "title": "官网与小程序",
+      "desc": "静态站为主，图片压到能 3 秒打开，后续自己改字不用找我们。",
+      "image": "media/gen-designer.jpg"
+    }
+  ],
+  "milestones": [
+    {
+      "year": "2021",
+      "text": "两个人接的第一单，是一家面包店的招牌和纸袋。"
+    },
+    {
+      "year": "2022",
+      "text": "第一本品牌手册交付，开始有客户拿着它去找印厂。"
+    },
+    {
+      "year": "2024",
+      "text": "搬到现在的楼里，多了一间可以打样的房间。"
+    }
+  ],
+  "team": [
+    {
+      "name": "何岸",
+      "role": "创意总监",
+      "photo": "media/gen-designer.jpg"
+    },
+    {
+      "name": "周棠",
+      "role": "包装与印前",
+      "photo": "media/gen-illustrator.jpg"
+    }
+  ],
+  "contact": {
+    "address": "上海市某某区某某路 88 号 5 层",
+    "phone": "021-0000-0000",
+    "email": "studio@amber.example.com",
+    "hours": "周一至周五 10:00–19:00",
+    "mapUrl": "https://uri.amap.com/search?keyword=%E8%AE%BE%E8%AE%A1%E5%B7%A5%E4%BD%9C%E5%AE%A4"
+  }
+}

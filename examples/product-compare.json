@@ -1,0 +1,104 @@
+{
+  "lang": "zh-CN",
+  "siteTitle": "南岭陶社｜三种容量",
+  "siteDescription": "同一款杯型，200 / 320 / 450ml 三种容量，按喝什么选。",
+  "theme": {
+    "palette": "navy"
+  },
+  "share": {
+    "image": "media/product-hero.jpg"
+  },
+  "footer": {
+    "text": "发货前逐只称重比对",
+    "sign": "南岭陶社"
+  },
+  "productName": "南岭 直口杯",
+  "tagline": "同一款型，三种容量，先想清楚你喝什么",
+  "heroImage": "media/gen-cup-trio.jpg",
+  "gallery": [
+    {
+      "src": "media/gen-cup-trio.jpg",
+      "alt": "三种容量并排"
+    },
+    {
+      "src": "media/gen-pottery-2.jpg",
+      "alt": "320ml 款"
+    },
+    {
+      "src": "media/gen-handmade-cup.jpg",
+      "alt": "450ml 款"
+    },
+    {
+      "src": "media/product-scene-3.jpg",
+      "alt": "200ml 款"
+    }
+  ],
+  "sellingPoints": [
+    {
+      "title": "200ml：浓缩与茶",
+      "desc": "一杯意式或一泡岩茶刚好，凉得慢，不用赶着喝完。"
+    },
+    {
+      "title": "320ml：日常主力",
+      "desc": "手冲、牛奶、白水都够，是卖得最多的一只。"
+    },
+    {
+      "title": "450ml：一次到位",
+      "desc": "开会、开车、看片，装满能撑两小时不用起身。"
+    }
+  ],
+  "specs": [
+    {
+      "label": "200ml",
+      "value": "口径 68 × 高 62mm / 175g"
+    },
+    {
+      "label": "320ml",
+      "value": "口径 82 × 高 88mm / 275g"
+    },
+    {
+      "label": "450ml",
+      "value": "口径 90 × 高 105mm / 350g"
+    },
+    {
+      "label": "材质",
+      "value": "高温白瓷，内壁全釉"
+    },
+    {
+      "label": "适用",
+      "value": "微波炉 / 洗碗机"
+    }
+  ],
+  "scenarios": [
+    {
+      "title": "一个人住",
+      "desc": "买 320ml 一只就够；喝浓缩再加一只 200ml。",
+      "image": "media/gen-cup-trio.jpg"
+    },
+    {
+      "title": "两个人",
+      "desc": "320 + 450 各一只，谁喝得多谁用大的。",
+      "image": "media/product-scene-4.jpg"
+    }
+  ],
+  "price": {
+    "amount": "¥76 起",
+    "note": "200ml ¥76 / 320ml ¥92 / 450ml ¥108"
+  },
+  "buyUrl": "https://example.com/buy/nanling",
+  "faq": [
+    {
+      "q": "哪个容量最不容易闲置？",
+      "a": "320ml。买大了喝不完，买小了要续杯。"
+    },
+    {
+      "q": "三只一起买有折扣吗？",
+      "a": "有，一套 ¥248，含一个木托盘。"
+    }
+  ],
+  "contact": {
+    "phone": "400-000-0000",
+    "email": "hi@nanling-pottery.example.com",
+    "hours": "每天 10:00–20:00"
+  }
+}

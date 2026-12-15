@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="{{lang}}">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>{{siteTitle}}</title>
+<meta name="description" content="{{siteDescription}}">
+<meta name="theme-color" content="#f7f7f5">
+<meta property="og:type" content="product">
+<meta property="og:title" content="{{siteTitle}}">
+<meta property="og:description" content="{{siteDescription}}">
+<meta property="og:image" content="{{share.image}}">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="assets/runtime.css">
+<link rel="stylesheet" href="assets/theme.css">
+</head>
+<body>
+
+<div class="wrap">
+
+  <header class="strip">
+    <span class="brand">{{siteTitle}}</span>
+    {{#if buyUrl}}<a class="mini-buy" href="{{buyUrl}}" target="_blank" rel="noopener">购买 · {{price.amount}}</a>{{/if}}
+  </header>
+
+  <main class="split">
+
+    <aside class="side">
+      <div class="side-in">
+        <p class="tag">{{tagline}}</p>
+        <h1>{{productName}}</h1>
+        {{#if price}}<p class="price">{{price.amount}}{{#if price.note}}<span class="pnote">{{price.note}}</span>{{/if}}</p>{{/if}}
+        {{#if buyUrl}}<a class="buy" href="{{buyUrl}}" target="_blank" rel="noopener">立即购买</a>{{/if}}
+
+        {{#unless derived.hidden.specs}}
+        {{#if specs}}
+        <dl data-sec="specs" class="specs">
+          {{#each specs}}
+          <div class="spec"><dt>{{label}}</dt><dd>{{value}}</dd></div>
+          {{/each}}
+        </dl>
+        {{/if}}
+        {{/unless}}
+
+        {{#if contact.email}}
+        <p class="help">有疑问？<a href="mailto:{{contact.email}}">{{contact.email}}</a></p>
+        {{/if}}
+        {{#if contact.wechat}}<p class="help">微信 {{contact.wechat}}</p>{{/if}}
+      </div>
+    </aside>
+
+    <div class="flow">
+
+      {{#if heroImage}}
+      <figure class="hero" data-reveal>
+        <img src="{{heroImage}}" alt="{{productName}}">
+      </figure>
+      {{/if}}
+
+      {{#unless derived.hidden.sellingPoints}}
+      {{#if sellingPoints}}
+      <section data-sec="sellingPoints" class="points">
+        {{#each sellingPoints}}
+        <article class="pt" data-reveal>
+          <span class="pno">{{@number}}</span>
+          <h2>{{title}}</h2>
+          {{#if desc}}<p>{{desc}}</p>{{/if}}
+        </article>
+        {{/each}}
+      </section>
+      {{/if}}
+      {{/unless}}
+
+      {{#unless derived.hidden.gallery}}
+      {{#if gallery}}
+      <section data-sec="gallery" class="shots" data-reveal>
+        {{#each gallery}}
+        <figure class="shot"><img src="{{src}}" alt="{{alt}}" data-lightbox></figure>
+        {{/each}}
+      </section>
+      {{/if}}
+      {{/unless}}
+
+      {{#unless derived.hidden.scenarios}}
+      {{#if scenarios}}
+      <section data-sec="scenarios" class="scenes">
+        <p class="lab">用在哪</p>
+        {{#each scenarios}}
+        <article class="scene" data-reveal>
+          {{#if image}}<figure><img src="{{image}}" alt="{{title}}" data-lightbox></figure>{{/if}}
+          <div class="sc-t">
+            <h3>{{title}}</h3>
+            {{#if desc}}<p>{{desc}}</p>{{/if}}
+          </div>
+        </article>
+        {{/each}}
+      </section>
+      {{/if}}
+      {{/unless}}
+
+      {{#unless derived.hidden.faq}}
+      {{#if faq}}
+      <section data-sec="faq" class="faq">
+        <p class="lab">常见问题</p>
+        {{#each faq}}
+        <details class="qa">
+          <summary>{{q}}</summary>
+          <p>{{a}}</p>
+        </details>
+        {{/each}}
+      </section>
+      {{/if}}
+      {{/unless}}
+
+      {{#each customSections}}
+      <section data-block="{{@index}}" class="custom" data-reveal>
+        <p class="lab">{{title}}</p>
+        {{#if kicker}}<p class="kick">{{kicker}}</p>{{/if}}
+        {{#if image}}<figure class="cfig"><img src="{{image}}" alt="{{imageAlt}}" data-lightbox></figure>{{/if}}
+        {{#if body}}<div class="cbody">{{body|br}}</div>{{/if}}
+        {{#if images}}<div class="cstrip">{{#each images}}<img src="{{this}}" alt="" data-lightbox>{{/each}}</div>{{/if}}
+        {{#if buttonUrl}}<a class="btn" href="{{buttonUrl}}" target="_blank" rel="noopener">{{#if buttonLabel}}{{buttonLabel}}{{else}}查看详情{{/if}}</a>{{/if}}
+      </section>
+      {{/each}}
+
+      <footer class="foot">
+        {{#if footer.sign}}<span class="sign">{{footer.sign}}</span>{{/if}}
+        {{#if footer.text}}<span>{{footer.text}}</span>{{/if}}
+      </footer>
+    </div>
+  </main>
+</div>
+
+{{#if buyUrl}}
+<div class="buybar">
+  <span class="bb-name">{{productName}}</span>
+  <span class="bb-price">{{price.amount}}</span>
+  <a class="bb-btn" href="{{buyUrl}}" target="_blank" rel="noopener">去买</a>
+</div>
+{{/if}}
+
+<script src="assets/runtime.js"></script>
+</body>
+</html>

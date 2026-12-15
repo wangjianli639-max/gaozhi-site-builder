@@ -1,0 +1,152 @@
+{
+  "id": "event-schedule",
+  "name": "会议日程",
+  "category": "event",
+  "version": "1.1.0",
+  "description": "锚点导航 + 紧凑首屏 + 倒计时 + 时间线日程 + 票务档：适合培训、沙龙、会议、招生说明会",
+  "thumb": "thumb.svg",
+  "schema": "../../schema/event.schema.json",
+  "engine": "1.0",
+  "sections": [
+    {
+      "id": "header",
+      "name": "首屏",
+      "required": true,
+      "fields": [
+        "siteTitle",
+        "siteDescription",
+        "theme.palette",
+        "share.image",
+        "eventName",
+        "subtitle",
+        "organizer",
+        "date",
+        "time",
+        "poster",
+        "registerUrl",
+        "venue.name",
+        "venue.hall"
+      ]
+    },
+    {
+      "id": "countdown",
+      "name": "倒计时",
+      "required": false,
+      "fields": [
+        "date",
+        "time"
+      ]
+    },
+    {
+      "id": "highlights",
+      "name": "亮点",
+      "required": false,
+      "fields": [
+        "highlights"
+      ]
+    },
+    {
+      "id": "agenda",
+      "name": "日程",
+      "required": false,
+      "fields": [
+        "agenda"
+      ]
+    },
+    {
+      "id": "speakers",
+      "name": "讲者",
+      "required": false,
+      "fields": [
+        "speakers"
+      ]
+    },
+    {
+      "id": "tickets",
+      "name": "票务",
+      "required": false,
+      "fields": [
+        "tickets"
+      ]
+    },
+    {
+      "id": "faq",
+      "name": "常见问题",
+      "required": false,
+      "fields": [
+        "faq"
+      ]
+    },
+    {
+      "id": "venue",
+      "name": "怎么到",
+      "required": true,
+      "fields": [
+        "venue"
+      ]
+    },
+    {
+      "id": "footer",
+      "name": "页脚",
+      "required": false,
+      "fields": [
+        "footer.text",
+        "footer.sign"
+      ]
+    }
+  ],
+  "features": [
+    "reveal",
+    "lightbox",
+    "copy",
+    "countdown",
+    "top"
+  ],
+  "palettes": [
+    {
+      "id": "paper",
+      "name": "会议青",
+      "values": {
+        "--paper": "#fbfaf7",
+        "--paper-2": "#f0f1ee",
+        "--ink": "#14181d",
+        "--ink-soft": "#4a515a",
+        "--grey": "#848a92",
+        "--line": "#dde1dc",
+        "--accent": "#0f5f6b",
+        "--accent-ink": "#ffffff"
+      }
+    },
+    {
+      "id": "night",
+      "name": "夜场",
+      "values": {
+        "--paper": "#12151a",
+        "--paper-2": "#191d24",
+        "--ink": "#f2f1ee",
+        "--ink-soft": "#b8bcc4",
+        "--grey": "#848a92",
+        "--line": "#2a2f38",
+        "--accent": "#4fb3bf",
+        "--accent-ink": "#06181b"
+      }
+    }
+  ],
+  "slots": {
+    "poster": {
+      "ratio": "3:4",
+      "minWidth": 1200,
+      "note": "活动海报，竖版"
+    },
+    "speakers[].photo": {
+      "ratio": "1:1",
+      "minWidth": 600,
+      "note": "讲者头像"
+    },
+    "share.image": {
+      "ratio": "1:1",
+      "minWidth": 600,
+      "note": "分享缩略图"
+    }
+  }
+}

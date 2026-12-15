@@ -1,0 +1,104 @@
+{
+  "lang": "zh-CN",
+  "siteTitle": "山径｜露营搪瓷杯",
+  "siteDescription": "400ml 搪瓷杯，能直接上明火，摔了不掉瓷。",
+  "theme": {
+    "palette": "night"
+  },
+  "share": {
+    "image": "media/product-hero.jpg"
+  },
+  "footer": {
+    "text": "发货前逐只检查口沿",
+    "sign": "山径"
+  },
+  "productName": "山径 搪瓷杯",
+  "tagline": "烧黑了也还是好看",
+  "heroImage": "media/gen-enamel-cup.jpg",
+  "gallery": [
+    {
+      "src": "media/gen-enamel-cup.jpg",
+      "alt": "户外用的搪瓷杯"
+    },
+    {
+      "src": "media/gen-dock.jpg",
+      "alt": "搪瓷杯特写"
+    },
+    {
+      "src": "media/product-scene-4.jpg",
+      "alt": "两只搪瓷杯叠放"
+    },
+    {
+      "src": "media/product-scene-3.jpg",
+      "alt": "搪瓷杯与火"
+    }
+  ],
+  "sellingPoints": [
+    {
+      "title": "能上明火",
+      "desc": "杯底 1.2mm 钢板，直接架在气炉上烧水，不用另带锅。"
+    },
+    {
+      "title": "摔了不掉瓷",
+      "desc": "双层搪瓷，磕出小口也不起皮，继续用不会锈穿。"
+    },
+    {
+      "title": "手柄能挂",
+      "desc": "手柄开口 22mm，可以挂在背包扣上，省一点包内空间。"
+    }
+  ],
+  "specs": [
+    {
+      "label": "容量",
+      "value": "400ml"
+    },
+    {
+      "label": "材质",
+      "value": "搪瓷钢板"
+    },
+    {
+      "label": "重量",
+      "value": "210g"
+    },
+    {
+      "label": "尺寸",
+      "value": "口径 88 × 高 90mm"
+    },
+    {
+      "label": "适用",
+      "value": "明火 / 电磁炉不可用"
+    }
+  ],
+  "scenarios": [
+    {
+      "title": "营地烧水",
+      "desc": "一杯水烧开约 3 分钟，煮完直接端着喝。",
+      "image": "media/gen-enamel-cup.jpg"
+    },
+    {
+      "title": "办公室备用",
+      "desc": "轻，塞进包里不占地方，出差也能用。",
+      "image": "media/product-scene-3.jpg"
+    }
+  ],
+  "price": {
+    "amount": "¥89",
+    "note": "两只 ¥158，含收纳袋"
+  },
+  "buyUrl": "https://example.com/buy/shanjing",
+  "faq": [
+    {
+      "q": "掉瓷了还能用吗？",
+      "a": "能，只是那一小块不防锈，用完擦干即可。"
+    },
+    {
+      "q": "可以进洗碗机吗？",
+      "a": "不建议，手洗更好。"
+    }
+  ],
+  "contact": {
+    "phone": "400-000-0000",
+    "email": "hi@shanjing.example.com",
+    "hours": "周二至周六 10:00–18:00"
+  }
+}

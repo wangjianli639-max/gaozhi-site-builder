@@ -1,0 +1,132 @@
+{
+  "id": "resume-broadsheet",
+  "name": "对开",
+  "category": "resume",
+  "version": "1.0.0",
+  "description": "姓名放到最大、左窄右宽的对开版式，发丝线分区：内容多也能一眼扫完的简历",
+  "thumb": "thumb.svg",
+  "schema": "../../schema/resume.schema.json",
+  "engine": "1.0",
+  "sections": [
+    {
+      "id": "header",
+      "name": "姓名与简介",
+      "required": true,
+      "fields": [
+        "siteTitle",
+        "siteDescription",
+        "theme.palette",
+        "share.image",
+        "name",
+        "enName",
+        "jobTitle",
+        "photo",
+        "contact",
+        "summary"
+      ]
+    },
+    {
+      "id": "skills",
+      "name": "技能",
+      "required": false,
+      "fields": [
+        "skills"
+      ]
+    },
+    {
+      "id": "awards",
+      "name": "证书与荣誉",
+      "required": false,
+      "fields": [
+        "awards"
+      ]
+    },
+    {
+      "id": "languages",
+      "name": "语言",
+      "required": false,
+      "fields": [
+        "languages"
+      ]
+    },
+    {
+      "id": "education",
+      "name": "教育",
+      "required": true,
+      "fields": [
+        "education"
+      ]
+    },
+    {
+      "id": "experience",
+      "name": "经历",
+      "required": false,
+      "fields": [
+        "experience"
+      ]
+    },
+    {
+      "id": "projects",
+      "name": "项目",
+      "required": false,
+      "fields": [
+        "projects"
+      ]
+    },
+    {
+      "id": "footer",
+      "name": "页脚",
+      "required": false,
+      "fields": [
+        "footer.text",
+        "footer.sign"
+      ]
+    }
+  ],
+  "features": [
+    "reveal",
+    "lightbox",
+    "copy",
+    "top"
+  ],
+  "palettes": [
+    {
+      "id": "slate",
+      "name": "冷灰绿",
+      "values": {
+        "--paper": "#f4f5f2",
+        "--paper-2": "#e9ebe6",
+        "--ink": "#14181a",
+        "--ink-soft": "#4b5450",
+        "--grey": "#7f8a86",
+        "--line": "#d5d9d2",
+        "--accent": "#00463c"
+      }
+    },
+    {
+      "id": "ink",
+      "name": "夜班",
+      "values": {
+        "--paper": "#14171a",
+        "--paper-2": "#1c2124",
+        "--ink": "#eef1ee",
+        "--ink-soft": "#b3bdb8",
+        "--grey": "#7d8a85",
+        "--line": "#2b3234",
+        "--accent": "#7fd6b0"
+      }
+    }
+  ],
+  "slots": {
+    "photo": {
+      "ratio": "3:4",
+      "minWidth": 600,
+      "note": "证件照或半身像，竖版"
+    },
+    "share.image": {
+      "ratio": "1.91:1",
+      "minWidth": 1200,
+      "note": "分享缩略图"
+    }
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "lang": "zh-CN",
+  "siteTitle": "陈安然｜心理健康教育 · 简历",
+  "siteDescription": "心理健康教育硕士在读，方向为青少年学业心理与团体辅导。",
+  "theme": { "palette": "slate" },
+  "share": {
+    "image": "media/resume-avatar.jpg"
+  },
+  "footer": {
+    "text": "期待与您进一步沟通",
+    "sign": "陈安然"
+  },
+
+  "name": "陈安然",
+  "enName": "Anran Chen",
+  "photo": "media/resume-avatar.jpg",
+  "jobTitle": "心理健康教育 · 专职教师 / 心理辅导岗",
+
+  "contact": {
+    "phone": "138-0000-0000",
+    "email": "anran.chen@example.com",
+    "city": "上海",
+    "wechat": "anran_psy"
+  },
+  "links": [
+    { "label": "个人作品集", "url": "https://example.com/portfolio" }
+  ],
+
+  "summary": "心理健康教育专业硕士在读，本科为英语师范。\n具备中学心理辅导与团体辅导实践经验，熟练使用 SPSS、Excel 进行问卷数据分析，\n擅长与青少年建立信任关系，沟通耐心细致。",
+
+  "education": [
+    {
+      "school": "上海师范大学",
+      "degree": "硕士在读",
+      "major": "心理健康教育",
+      "start": "2025.09",
+      "end": "2027.06",
+      "note": "研究方向：初中生学业求助行为与学业社会比较"
+    },
+    {
+      "school": "某某师范大学",
+      "degree": "本科",
+      "major": "英语（师范）",
+      "start": "2021.09",
+      "end": "2025.06",
+      "note": "专业排名靠前，持有英语专业八级证书"
+    }
+  ],
+
+  "experience": [
+    {
+      "company": "某中学心理辅导中心",
+      "role": "实习心理教师",
+      "start": "2026.03",
+      "end": "2026.07",
+      "bullets": [
+        "协助开展初中生团体心理辅导 8 次，覆盖学生约 120 人",
+        "负责问卷收发与数据清洗，使用 SPSS 完成描述统计与信效度检验",
+        "参与个体咨询记录整理与督导讨论"
+      ]
+    }
+  ],
+
+  "projects": [
+    {
+      "name": "初中生学业求助行为研究",
+      "role": "数据处理与论文撰写",
+      "start": "2026.09",
+      "end": "至今",
+      "bullets": [
+        "完成问卷回收与批量数据清洗，样本量 400+",
+        "使用 SPSS 与 Excel 进行批量分组统计与结果解读"
+      ]
+    },
+    {
+      "name": "校园心理团辅游戏设计",
+      "role": "独立设计",
+      "start": "2026.05",
+      "end": "2026.06",
+      "bullets": ["设计 6 个主题活动方案，含流程、话术与物料清单"]
+    }
+  ],
+
+  "skills": [
+    { "group": "数据分析", "items": ["SPSS", "Excel", "Python 基础"] },
+    { "group": "心理专业", "items": ["团体辅导", "问卷编制", "个案记录"] },
+    { "group": "教学", "items": ["教案设计", "课堂控场", "英语授课"] }
+  ],
+
+  "awards": [
+    { "title": "校级奖学金", "year": "2024", "issuer": "某某师范大学" },
+    { "title": "英语专业八级", "year": "2025", "issuer": "全国外语专业教学指导委员会" }
+  ],
+
+  "languages": [
+    { "name": "英语", "level": "专业八级，可作为工作语言" },
+    { "name": "普通话", "level": "二级甲等" }
+  ]
+}

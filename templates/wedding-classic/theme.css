@@ -1,0 +1,139 @@
+/* 婚礼模板皮肤：颜色全部走变量，切换 palette 即换肤 */
+:root{
+  --paper:#f6f3ec; --paper-2:#efeade; --ink:#1b1813; --ink-soft:#57503f;
+  --grey:#8d8574; --line:#d9d1bf; --accent:#a33f27;
+  --serif:"Songti SC","STSong","Noto Serif CJK SC","Source Han Serif SC",serif;
+}
+body{background:var(--paper-2);color:var(--ink);font-family:var(--serif);font-weight:300;line-height:1.9}
+.page{max-width:480px;margin:0 auto;background:var(--paper);overflow:hidden;position:relative}
+.inner{position:relative;z-index:2}
+section{padding:64px 34px 0}
+img{width:100%;object-fit:cover}
+
+.label{font-size:11px;letter-spacing:.42em;text-transform:uppercase;color:var(--grey)}
+.masthead{display:flex;justify-content:space-between;align-items:center;padding:20px 26px;border-bottom:1px solid var(--line)}
+
+/* 封面 */
+.cover{padding-top:34px}
+.hero{aspect-ratio:3/4;overflow:hidden}
+.hero img{height:100%;filter:saturate(.9) contrast(1.02)}
+.cover-kicker{display:flex;justify-content:space-between;align-items:flex-start;margin-top:22px}
+.cover-big{font-size:clamp(34px,10vw,52px);line-height:1;font-style:italic;font-weight:300}
+.vertical{writing-mode:vertical-rl;letter-spacing:.5em;font-size:13px;color:var(--ink-soft);line-height:1}
+.names{margin-top:34px;text-align:center}
+.names .name{font-size:clamp(26px,7.4vw,36px);letter-spacing:.2em}
+.names .amp{font-size:22px;color:var(--accent);margin:4px 0}
+.names-en{margin-top:10px;text-align:center;font-size:11px;letter-spacing:.3em;color:var(--grey)}
+.cover-date{display:flex;align-items:center;justify-content:center;gap:14px;margin-top:26px}
+.cover-date .ln{width:34px;height:1px;background:var(--accent)}
+.cover-date .d{font-size:15px;letter-spacing:.3em}
+.whisper{margin-top:22px;text-align:center;font-size:13px;letter-spacing:.2em;color:var(--ink-soft)}
+.scroll-hint{margin:38px 0 6px;text-align:center;font-size:11px;letter-spacing:.6em;color:var(--grey)}
+
+/* 章节头 */
+.sec-head{display:flex;align-items:baseline;gap:14px;margin-bottom:30px}
+.sec-no{font-size:13px;letter-spacing:.2em;color:var(--accent)}
+/* 章节号用 CSS 计数器自动排：可选区块留空时不会跳号（模板里不必写死数字） */
+.page{counter-reset:sec}
+.sec-no:not(.is-mark){counter-increment:sec}
+.sec-no:not(.is-mark)::before{content:counter(sec,decimal-leading-zero)}
+.sec-title{font-size:15px;letter-spacing:.34em}
+.sec-en{margin-left:auto;font-size:10px}
+
+/* 邀请 */
+.letter-to{font-size:15px;letter-spacing:.14em;margin:0 0 14px}
+.letter-body{font-size:14px;letter-spacing:.1em;color:var(--ink-soft)}
+.quote{margin:26px 0 0;padding:18px 20px;border-left:2px solid var(--accent);background:var(--paper-2);font-size:13px;letter-spacing:.08em;color:var(--ink-soft)}
+.translation{margin-top:14px;font-size:13px;color:var(--ink-soft)}
+.translation summary{cursor:pointer;letter-spacing:.2em;color:var(--grey)}
+.translation p{margin:10px 0 0}
+
+/* 主角 */
+.person{text-align:center;margin-bottom:44px}
+.person img{aspect-ratio:1/1;width:72%;margin:0 auto 18px}
+.person .role{font-size:11px;letter-spacing:.5em;color:var(--accent)}
+.person h3{margin:8px 0 2px;font-size:22px;font-weight:400;letter-spacing:.24em}
+.person .en{font-size:11px;letter-spacing:.3em;color:var(--grey)}
+.tags{list-style:none;margin:14px 0 0;padding:0;font-size:12px;color:var(--ink-soft);letter-spacing:.1em}
+.tags li{margin:2px 0}
+
+/* 故事 */
+.chapter{border:1px solid var(--ink);background:var(--paper-2);padding:24px 22px;margin-bottom:18px}
+.ch-no{font-size:10px;letter-spacing:.24em;color:var(--accent);margin-bottom:8px}
+.chapter h3{margin:0 0 4px;font-size:17px;font-weight:400;letter-spacing:.14em}
+.ch-sub{font-size:12px;color:var(--grey);letter-spacing:.1em;margin-bottom:12px}
+.chapter img{margin:12px 0;aspect-ratio:3/4}
+.chapter p{margin:0;font-size:13px;letter-spacing:.06em;color:var(--ink-soft)}
+
+/* 良辰 */
+.date{text-align:center}
+.date-big{display:flex;justify-content:center;align-items:baseline;gap:8px;font-size:clamp(40px,12vw,60px);line-height:1}
+.date-big .sep{font-size:22px;color:var(--accent)}
+.date-sub{margin-top:14px;font-size:13px;letter-spacing:.3em;color:var(--ink-soft)}
+.date-time{margin-top:8px;font-size:13px;letter-spacing:.3em;color:var(--grey)}
+
+/* 此地 */
+.venue{text-align:center}
+.venue-name{margin:0;font-size:22px;font-weight:400;letter-spacing:.2em}
+.venue-hall{margin-top:8px;font-size:13px;letter-spacing:.5em;color:var(--accent)}
+.venue-addr{margin:14px 0 0;font-size:13px;color:var(--ink-soft);letter-spacing:.06em}
+.venue-actions{display:flex;justify-content:center;gap:12px;margin-top:20px}
+.btn{display:inline-block;min-height:44px;padding:10px 22px;border:1px solid var(--ink);background:none;
+  font-size:12px;letter-spacing:.3em;cursor:pointer;text-decoration:none;color:var(--ink);line-height:22px}
+.btn:active{background:var(--ink);color:var(--paper)}
+.shuttle{margin-top:24px;border-top:1px solid var(--line);padding-top:16px;font-size:12px;color:var(--ink-soft)}
+.shuttle-row{display:flex;justify-content:center;gap:12px;margin:4px 0}
+.shuttle-row .k{color:var(--accent);letter-spacing:.2em}
+.shuttle-row .n{color:var(--grey)}
+
+/* 影像 */
+.film{margin:0 0 26px;aspect-ratio:9/16}
+.film figcaption{margin-top:10px;font-size:12px;letter-spacing:.1em;color:var(--grey);text-align:center}
+.play-ico{font-size:30px}
+.play-t{font-size:13px;letter-spacing:.2em}
+.play-d{font-size:11px;letter-spacing:.2em;opacity:.7}
+
+/* 相册 */
+.g-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.g-item{margin:0}
+.g-item.is-wide{grid-column:span 2}
+.g-item img{aspect-ratio:3/4}
+.g-item.is-wide img{aspect-ratio:3/2}
+.g-item figcaption{margin-top:6px;font-size:11px;letter-spacing:.2em;color:var(--grey)}
+
+/* 倒数 */
+.countdown{text-align:center}
+.cd-grid{display:flex;justify-content:center;margin-top:10px}
+.cd-cell{flex:1;position:relative;padding:6px 0}
+.cd-cell+.cd-cell::before{content:"";position:absolute;left:0;top:8px;bottom:8px;width:1px;background:var(--line)}
+.cd-num{display:block;font-size:clamp(30px,9vw,44px);line-height:1.1}
+.cd-unit{display:block;font-size:11px;letter-spacing:.4em;color:var(--grey)}
+
+/* 提示与彩蛋 */
+.notes ol{margin:0;padding-left:20px;font-size:13px;color:var(--ink-soft);letter-spacing:.06em}
+.notes li{margin:6px 0}
+.secret details{border:1px dashed var(--line);padding:16px 20px;text-align:center}
+.secret summary{cursor:pointer;font-size:13px;letter-spacing:.3em;color:var(--accent)}
+.secret p{margin:12px 0 0;font-size:13px;color:var(--ink-soft)}
+
+.foot{margin-top:64px;padding:34px 34px calc(34px + env(safe-area-inset-bottom));text-align:center;border-top:1px solid var(--line)}
+.foot-sign{font-size:15px;letter-spacing:.3em}
+.foot-text{margin-top:8px;font-size:12px;color:var(--ink-soft)}
+.foot-date{margin-top:14px;font-size:11px;letter-spacing:.24em;color:var(--grey)}
+
+/* 音乐开关放左下角：放右上角会压住刊头右侧的名字 */
+.music{position:fixed;z-index:700;left:16px;bottom:calc(16px + env(safe-area-inset-bottom));display:inline-flex;align-items:center;gap:8px;
+  min-height:44px;padding:0 16px;border:1px solid var(--line);border-radius:999px;background:rgba(255,255,255,.8);
+  backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);
+  font-size:11px;letter-spacing:.2em;color:var(--ink-soft)}
+.music.is-playing{color:var(--accent);border-color:var(--accent)}
+.to-top{color:var(--ink)}
+
+@media(max-width:360px){
+  section{padding:52px 24px 0}
+  .person img{width:82%}
+  .g-grid{gap:8px}
+}
+@media(prefers-reduced-motion:reduce){
+  .hero img{filter:none}
+}

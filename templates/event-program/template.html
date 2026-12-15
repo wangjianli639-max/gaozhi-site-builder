@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="{{lang}}">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>{{siteTitle}}</title>
+<meta name="description" content="{{siteDescription}}">
+<meta name="theme-color" content="#f5f2ea">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{{siteTitle}}">
+<meta property="og:description" content="{{siteDescription}}">
+<meta property="og:image" content="{{share.image}}">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="assets/runtime.css">
+<link rel="stylesheet" href="assets/theme.css">
+</head>
+<body>
+
+<div class="book" id="top">
+
+  <header class="head">
+    <div class="head-top">
+      <span class="pgm">节目册 / PROGRAM</span>
+      <span class="head-date">{{derived.year}}.{{derived.month}}.{{derived.day}} · {{derived.weekday}}</span>
+    </div>
+    <h1>{{eventName}}</h1>
+    {{#if subtitle}}<p class="sub">{{subtitle}}</p>{{/if}}
+    <ul class="meta">
+      {{#if time}}<li><span>开场</span>{{time}}</li>{{/if}}
+      {{#if venue.name}}<li><span>场地</span>{{venue.name}}{{#if venue.hall}} · {{venue.hall}}{{/if}}</li>{{/if}}
+      {{#if organizer}}<li><span>主办</span>{{organizer}}</li>{{/if}}
+    </ul>
+  </header>
+
+  {{#unless derived.hidden.agenda}}
+  {{#if agenda}}
+  <section data-sec="agenda" class="sec" id="program" data-reveal>
+    <h2 class="sh"><span>01</span>节目顺序</h2>
+    <ol class="run">
+      {{#each agenda}}
+      <li class="run-i">
+        <span class="rt">{{time}}</span>
+        <div class="rb">
+          <h3>{{title}}</h3>
+          {{#if speaker}}<p class="who">{{speaker}}</p>{{/if}}
+        </div>
+      </li>
+      {{/each}}
+    </ol>
+  </section>
+  {{/if}}
+  {{/unless}}
+
+  {{#if highlights}}
+  <section class="sec" id="notes" data-reveal>
+    <h2 class="sh"><span>02</span>说明</h2>
+    <ul class="notes">
+      {{#each highlights}}
+      <li>
+        <span class="nt">{{@number}}</span>
+        <h3>{{title}}</h3>
+        {{#if desc}}<p>{{desc}}</p>{{/if}}
+      </li>
+      {{/each}}
+    </ul>
+  </section>
+  {{/if}}
+
+  {{#unless derived.hidden.tickets}}
+  {{#if tickets}}
+  <section data-sec="tickets" class="sec" id="tickets" data-reveal>
+    <h2 class="sh"><span>03</span>票</h2>
+    <div class="stubs">
+      {{#each tickets}}
+      <div class="stub">
+        <div class="stub-l">
+          <span class="stub-name">{{name}}</span>
+          {{#if note}}<span class="stub-note">{{note}}</span>{{/if}}
+        </div>
+        <div class="stub-r">{{price}}</div>
+      </div>
+      {{/each}}
+    </div>
+    {{#if registerUrl}}<a class="reg" href="{{registerUrl}}" target="_blank" rel="noopener">去订票 →</a>{{/if}}
+  </section>
+  {{/if}}
+  {{/unless}}
+
+  {{#if speakers}}
+  <section class="sec" id="people" data-reveal>
+    <h2 class="sh"><span>04</span>在场的人</h2>
+    <ul class="people">
+      {{#each speakers}}
+      <li>
+        {{#if photo}}<img src="{{photo}}" alt="{{name}}">{{/if}}
+        <span class="pn">{{name}}</span>
+        <span class="pr">{{role}}</span>
+      </li>
+      {{/each}}
+    </ul>
+  </section>
+  {{/if}}
+
+  {{#if faq}}
+  <section class="sec" id="faq" data-reveal>
+    <h2 class="sh"><span>05</span>问答</h2>
+    <div class="qa">
+      {{#each faq}}
+      <details>
+        <summary>{{q}}</summary>
+        <p>{{a}}</p>
+      </details>
+      {{/each}}
+    </div>
+  </section>
+  {{/if}}
+
+  {{#unless derived.hidden.venue}}
+  {{#if venue.address}}
+  <section data-sec="venue" class="sec" id="where" data-reveal>
+    <h2 class="sh"><span>06</span>怎么到</h2>
+    <p class="addr">{{venue.name}}{{#if venue.hall}} · {{venue.hall}}{{/if}}<br>{{venue.address}}</p>
+    {{#if venue.mapUrl}}<a class="maplink" href="{{venue.mapUrl}}" target="_blank" rel="noopener">在地图上打开</a>{{/if}}
+  </section>
+  {{/if}}
+  {{/unless}}
+
+  {{#each customSections}}
+  <section data-block="{{@index}}" class="sec" data-reveal>
+    <h2 class="sh">{{title}}</h2>
+    {{#if kicker}}<p class="kick">{{kicker}}</p>{{/if}}
+    {{#if image}}<figure class="cfig"><img src="{{image}}" alt="{{imageAlt}}" data-lightbox></figure>{{/if}}
+    {{#if body}}<p class="body">{{body|br}}</p>{{/if}}
+  </section>
+  {{/each}}
+
+  <footer class="foot">
+    <span class="fs">{{#if footer.sign}}{{footer.sign}}{{/if}}</span>
+    <span class="ft">{{#if footer.text}}{{footer.text}}{{/if}}</span>
+    <span class="fp">— {{derived.month}}/{{derived.day}} —</span>
+  </footer>
+
+</div>
+
+<script src="assets/runtime.js"></script>
+</body>
+</html>

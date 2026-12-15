@@ -1,0 +1,117 @@
+{
+  "id": "wedding-quote",
+  "name": "一言",
+  "category": "wedding",
+  "version": "1.0.0",
+  "description": "整页只有一句引文，其余信息压成四行小字：一张能当海报转发的婚礼邀请",
+  "thumb": "thumb.svg",
+  "schema": "../../schema/wedding.schema.json",
+  "engine": "1.0",
+  "sections": [
+    {
+      "id": "header",
+      "name": "新人、日期与地点",
+      "required": true,
+      "fields": [
+        "siteTitle",
+        "siteDescription",
+        "theme.palette",
+        "share.image",
+        "groom",
+        "bride",
+        "date",
+        "dateText",
+        "lunarText",
+        "time",
+        "venue"
+      ]
+    },
+    {
+      "id": "quote",
+      "name": "那句引文",
+      "required": false,
+      "fields": [
+        "quote",
+        "quoteTranslation"
+      ]
+    },
+    {
+      "id": "cover",
+      "name": "一张照片",
+      "required": false,
+      "fields": [
+        "cover"
+      ]
+    },
+    {
+      "id": "invitation",
+      "name": "邀请正文",
+      "required": false,
+      "fields": [
+        "invitation"
+      ]
+    },
+    {
+      "id": "secret",
+      "name": "悄悄话",
+      "required": false,
+      "fields": [
+        "secret"
+      ]
+    },
+    {
+      "id": "footer",
+      "name": "页脚",
+      "required": false,
+      "fields": [
+        "footer.text",
+        "footer.sign"
+      ]
+    }
+  ],
+  "features": [
+    "reveal",
+    "lightbox",
+    "top"
+  ],
+  "palettes": [
+    {
+      "id": "paper",
+      "name": "米白绛红",
+      "values": {
+        "--paper": "#f7f4ee",
+        "--paper-2": "#ece7dc",
+        "--ink": "#1b1a16",
+        "--ink-soft": "#55504a",
+        "--grey": "#8b8377",
+        "--line": "#ded8cc",
+        "--accent": "#8a2b1d"
+      }
+    },
+    {
+      "id": "slate",
+      "name": "墨夜金",
+      "values": {
+        "--paper": "#16130f",
+        "--paper-2": "#221d17",
+        "--ink": "#f4efe4",
+        "--ink-soft": "#c4b7a2",
+        "--grey": "#8c8171",
+        "--line": "#332b22",
+        "--accent": "#d8a24a"
+      }
+    }
+  ],
+  "slots": {
+    "cover.photo": {
+      "ratio": "3:2",
+      "minWidth": 1400,
+      "note": "横版氛围照，留白多的更好看"
+    },
+    "share.image": {
+      "ratio": "1.91:1",
+      "minWidth": 1200,
+      "note": "分享缩略图"
+    }
+  }
+}

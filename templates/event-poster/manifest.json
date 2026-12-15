@@ -1,0 +1,142 @@
+{
+  "id": "event-poster",
+  "name": "活动海报页",
+  "category": "event",
+  "version": "1.1.0",
+  "description": "整屏海报 + 时间地点 + 日程 + 票务 + 报名：适合讲座、沙龙、展会、演出",
+  "thumb": "thumb.svg",
+  "schema": "../../schema/event.schema.json",
+  "engine": "1.0",
+  "sections": [
+    {
+      "id": "poster",
+      "name": "海报",
+      "required": true,
+      "fields": [
+        "siteTitle",
+        "siteDescription",
+        "eventName",
+        "subtitle",
+        "poster",
+        "organizer",
+        "theme.palette",
+        "share.image"
+      ]
+    },
+    {
+      "id": "when",
+      "name": "时间地点",
+      "required": true,
+      "fields": [
+        "date",
+        "time",
+        "venue"
+      ]
+    },
+    {
+      "id": "highlights",
+      "name": "亮点",
+      "required": false,
+      "fields": [
+        "highlights"
+      ]
+    },
+    {
+      "id": "agenda",
+      "name": "日程",
+      "required": true,
+      "fields": [
+        "agenda"
+      ]
+    },
+    {
+      "id": "speakers",
+      "name": "嘉宾",
+      "required": false,
+      "fields": [
+        "speakers"
+      ]
+    },
+    {
+      "id": "tickets",
+      "name": "票务与报名",
+      "required": false,
+      "fields": [
+        "tickets",
+        "registerUrl"
+      ]
+    },
+    {
+      "id": "faq",
+      "name": "常见问题",
+      "required": false,
+      "fields": [
+        "faq"
+      ]
+    },
+    {
+      "id": "footer",
+      "name": "页脚",
+      "required": false,
+      "fields": [
+        "footer.text",
+        "footer.sign"
+      ]
+    }
+  ],
+  "features": [
+    "reveal",
+    "lightbox",
+    "copy",
+    "top"
+  ],
+  "palettes": [
+    {
+      "id": "paper",
+      "name": "墨绿鎏金",
+      "values": {
+        "--paper": "#f7f6f1",
+        "--paper-2": "#ecebe2",
+        "--ink": "#161a16",
+        "--ink-soft": "#4e554c",
+        "--grey": "#868d82",
+        "--line": "#dcdacd",
+        "--accent": "#b08432",
+        "--band": "#12241c",
+        "--band-ink": "#f3f1e8"
+      }
+    },
+    {
+      "id": "night",
+      "name": "午夜蓝",
+      "values": {
+        "--paper": "#f5f6f9",
+        "--paper-2": "#e9ecf2",
+        "--ink": "#141821",
+        "--ink-soft": "#4c5464",
+        "--grey": "#848c9c",
+        "--line": "#d8dde6",
+        "--accent": "#3b6fd4",
+        "--band": "#101a2c",
+        "--band-ink": "#eef1f7"
+      }
+    }
+  ],
+  "slots": {
+    "poster": {
+      "ratio": "3:4",
+      "minWidth": 1080,
+      "note": "海报主图，竖图效果最好"
+    },
+    "speakers[].photo": {
+      "ratio": "1:1",
+      "minWidth": 720,
+      "note": "嘉宾头像"
+    },
+    "share.image": {
+      "ratio": "1:1",
+      "minWidth": 600,
+      "note": "分享缩略图"
+    }
+  }
+}

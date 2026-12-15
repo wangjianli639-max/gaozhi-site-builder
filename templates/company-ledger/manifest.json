@@ -1,0 +1,116 @@
+{
+  "id": "company-ledger",
+  "name": "年报",
+  "category": "company",
+  "version": "1.0.0",
+  "description": "年度报告式版式：左侧竖排页码栏、衬线大标题、编号业务行与细线表格，适合要把数字和资历摊开写的公司",
+  "thumb": "thumb.svg",
+  "schema": "../../schema/company.schema.json",
+  "engine": "1.0",
+  "sections": [
+    {
+      "id": "header",
+      "name": "品牌与口号",
+      "required": true,
+      "fields": [
+        "siteTitle",
+        "siteDescription",
+        "theme.palette",
+        "share.image",
+        "companyName",
+        "enName",
+        "logo",
+        "foundedYear",
+        "slogan",
+        "intro"
+      ]
+    },
+    {
+      "id": "stats",
+      "name": "关键数字",
+      "required": false,
+      "fields": ["stats"]
+    },
+    {
+      "id": "businesses",
+      "name": "业务",
+      "required": true,
+      "fields": ["businesses"]
+    },
+    {
+      "id": "milestones",
+      "name": "大事记",
+      "required": false,
+      "fields": ["milestones"]
+    },
+    {
+      "id": "team",
+      "name": "人员",
+      "required": false,
+      "fields": ["team"]
+    },
+    {
+      "id": "contact",
+      "name": "联系",
+      "required": true,
+      "fields": ["contact"]
+    },
+    {
+      "id": "footer",
+      "name": "页脚",
+      "required": false,
+      "fields": ["footer.text", "footer.sign"]
+    }
+  ],
+  "features": ["reveal", "lightbox", "copy"],
+  "palettes": [
+    {
+      "id": "paper",
+      "name": "纸本墨线",
+      "values": {
+        "--paper": "#f7f5f0",
+        "--paper-2": "#efebe2",
+        "--ink": "#1a1a18",
+        "--ink-soft": "#4a4a45",
+        "--grey": "#8b8a82",
+        "--line": "#dcd7cb",
+        "--accent": "#9a3412"
+      }
+    },
+    {
+      "id": "ink",
+      "name": "夜校样",
+      "values": {
+        "--paper": "#14140f",
+        "--paper-2": "#1d1d17",
+        "--ink": "#f2eee3",
+        "--ink-soft": "#b7b3a5",
+        "--grey": "#807d72",
+        "--line": "#302f27",
+        "--accent": "#e0a33c"
+      }
+    }
+  ],
+  "slots": {
+    "logo": {
+      "ratio": "1:1",
+      "minWidth": 200,
+      "note": "品牌标志，方图或透明底 PNG"
+    },
+    "businesses[].image": {
+      "ratio": "4:3",
+      "minWidth": 1200,
+      "note": "业务配图，横版"
+    },
+    "team[].photo": {
+      "ratio": "1:1",
+      "minWidth": 600,
+      "note": "人员照片，方图，会做黑白处理"
+    },
+    "share.image": {
+      "ratio": "1.91:1",
+      "minWidth": 1200,
+      "note": "分享缩略图"
+    }
+  }
+}

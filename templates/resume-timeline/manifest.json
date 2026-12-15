@@ -1,0 +1,98 @@
+{
+  "id": "resume-timeline",
+  "name": "时间线简历",
+  "category": "resume",
+  "version": "1.1.0",
+  "description": "左侧年份、右侧内容的时间线简历：经历按时间倒着读，适合换工作、投实习、申请学校",
+  "thumb": "thumb.svg",
+  "schema": "../../schema/resume.schema.json",
+  "engine": "1.0",
+  "sections": [
+    {
+      "id": "header",
+      "name": "基本信息",
+      "required": true,
+      "fields": [
+        "siteTitle",
+        "siteDescription",
+        "name",
+        "enName",
+        "photo",
+        "jobTitle",
+        "contact",
+        "links",
+        "theme.palette",
+        "share.image"
+      ]
+    },
+    {
+      "id": "summary",
+      "name": "个人优势",
+      "required": true,
+      "fields": ["summary"]
+    },
+    {
+      "id": "education",
+      "name": "教育经历",
+      "required": false,
+      "fields": ["education"]
+    },
+    {
+      "id": "experience",
+      "name": "工作经历",
+      "required": false,
+      "fields": ["experience"]
+    },
+    {
+      "id": "projects",
+      "name": "项目经历",
+      "required": false,
+      "fields": ["projects"]
+    },
+    {
+      "id": "skills",
+      "name": "技能与语言",
+      "required": false,
+      "fields": ["skills", "languages"]
+    },
+    {
+      "id": "awards",
+      "name": "获奖与页脚",
+      "required": false,
+      "fields": ["awards", "footer.text", "footer.sign"]
+    }
+  ],
+  "features": ["reveal", "lightbox", "copy", "top"],
+  "palettes": [
+    {
+      "id": "slate",
+      "name": "石板蓝",
+      "values": {
+        "--paper": "#f5f6f8",
+        "--paper-2": "#ffffff",
+        "--ink": "#14181f",
+        "--ink-soft": "#4a5261",
+        "--grey": "#8b93a1",
+        "--line": "#dfe3ea",
+        "--accent": "#2f5d8c"
+      }
+    },
+    {
+      "id": "forest",
+      "name": "墨绿",
+      "values": {
+        "--paper": "#f4f6f4",
+        "--paper-2": "#ffffff",
+        "--ink": "#141b17",
+        "--ink-soft": "#49554d",
+        "--grey": "#88938a",
+        "--line": "#dde3dd",
+        "--accent": "#2f6b4f"
+      }
+    }
+  ],
+  "slots": {
+    "photo": { "ratio": "1:1", "minWidth": 600, "note": "头像，方形" },
+    "share.image": { "ratio": "1:1", "minWidth": 600, "note": "分享缩略图" }
+  }
+}

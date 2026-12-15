@@ -1,0 +1,132 @@
+{
+  "id": "resume-dossier",
+  "name": "档案",
+  "category": "resume",
+  "version": "1.0.0",
+  "description": "顶部一条黑标签、两栏密排、方括号小标题：信息密度最高的一套，打印出来也像份正经档案",
+  "thumb": "thumb.svg",
+  "schema": "../../schema/resume.schema.json",
+  "engine": "1.0",
+  "sections": [
+    {
+      "id": "header",
+      "name": "姓名与概述",
+      "required": true,
+      "fields": [
+        "siteTitle",
+        "siteDescription",
+        "theme.palette",
+        "share.image",
+        "name",
+        "enName",
+        "jobTitle",
+        "photo",
+        "contact",
+        "summary"
+      ]
+    },
+    {
+      "id": "education",
+      "name": "教育",
+      "required": true,
+      "fields": [
+        "education"
+      ]
+    },
+    {
+      "id": "skills",
+      "name": "技能",
+      "required": false,
+      "fields": [
+        "skills"
+      ]
+    },
+    {
+      "id": "languages",
+      "name": "语言",
+      "required": false,
+      "fields": [
+        "languages"
+      ]
+    },
+    {
+      "id": "awards",
+      "name": "荣誉",
+      "required": false,
+      "fields": [
+        "awards"
+      ]
+    },
+    {
+      "id": "experience",
+      "name": "经历",
+      "required": false,
+      "fields": [
+        "experience"
+      ]
+    },
+    {
+      "id": "projects",
+      "name": "项目",
+      "required": false,
+      "fields": [
+        "projects"
+      ]
+    },
+    {
+      "id": "footer",
+      "name": "页脚",
+      "required": false,
+      "fields": [
+        "footer.text",
+        "footer.sign"
+      ]
+    }
+  ],
+  "features": [
+    "reveal",
+    "lightbox",
+    "copy",
+    "top"
+  ],
+  "palettes": [
+    {
+      "id": "slate",
+      "name": "档案灰蓝",
+      "values": {
+        "--paper": "#f6f5f2",
+        "--paper-2": "#eceae4",
+        "--ink": "#17181a",
+        "--ink-soft": "#4c4f53",
+        "--grey": "#81868b",
+        "--line": "#d9d8d2",
+        "--accent": "#2f4858"
+      }
+    },
+    {
+      "id": "ink",
+      "name": "深色档案",
+      "values": {
+        "--paper": "#16181a",
+        "--paper-2": "#1f2225",
+        "--ink": "#eef0ee",
+        "--ink-soft": "#b0b5b2",
+        "--grey": "#7d8481",
+        "--line": "#2b3033",
+        "--accent": "#9dbdcb"
+      }
+    }
+  ],
+  "slots": {
+    "photo": {
+      "ratio": "3:4",
+      "minWidth": 600,
+      "note": "证件照，不放也行"
+    },
+    "share.image": {
+      "ratio": "1.91:1",
+      "minWidth": 1200,
+      "note": "分享缩略图"
+    }
+  }
+}

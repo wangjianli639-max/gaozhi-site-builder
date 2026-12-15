@@ -1,0 +1,100 @@
+{
+  "lang": "zh-CN",
+  "siteTitle": "陆屿｜字体设计",
+  "siteDescription": "做正文宋体和标题字，一套字通常要磨三到六年。",
+  "theme": {
+    "palette": "night"
+  },
+  "share": {
+    "image": "media/portfolio-work-1.jpg"
+  },
+  "footer": {
+    "text": "定制标题字排期约三个月",
+    "sign": "陆屿"
+  },
+  "name": "陆屿",
+  "role": "字体设计师 · 字库工程",
+  "avatar": "media/portfolio-avatar.jpg",
+  "bio": "做字十三年，一套正文宋体做到第六年才敢上线。\n喜欢从旧书和老招牌里找出笔画习惯，再决定要不要保留那个毛病。",
+  "works": [
+    {
+      "title": "「屿宋」正文宋体",
+      "cover": "media/gen-type-sheet.jpg",
+      "summary": "七个字重，覆盖 GB18030，正文 9–12pt 做了专门优化。",
+      "tags": [
+        "字库",
+        "宋体"
+      ],
+      "year": "2026",
+      "link": "https://example.com/works/yusong",
+      "detail": [
+        "6763 字 + 扩展集",
+        "做字六年，改了四轮"
+      ]
+    },
+    {
+      "title": "「窄巷」标题字",
+      "cover": "media/gen-poster-wall.jpg",
+      "summary": "为街区导视做的窄体标题，横细竖粗，转角留一点毛边。",
+      "tags": [
+        "标题",
+        "导视"
+      ],
+      "year": "2025",
+      "link": "https://example.com/works/narrow",
+      "detail": [
+        "用于 47 块街区导视牌",
+        "配套做了数字与标点"
+      ]
+    },
+    {
+      "title": "老招牌复刻计划",
+      "cover": "media/gen-bookstore.jpg",
+      "summary": "扫描并重绘 30 块即将拆除的店铺招牌字，开源给研究者。",
+      "tags": [
+        "复刻",
+        "档案"
+      ],
+      "year": "2024",
+      "link": "https://example.com/works/signs",
+      "detail": [
+        "30 块招牌，共 214 个字",
+        "以开放许可发布"
+      ]
+    }
+  ],
+  "services": [
+    {
+      "title": "定制标题字",
+      "desc": "单个词组或品牌名，含 3 版方向",
+      "price": "¥20,000 起"
+    },
+    {
+      "title": "字库授权",
+      "desc": "按终端数与媒介计价",
+      "price": "面议"
+    },
+    {
+      "title": "字体工程",
+      "desc": "hinting、字符集扩展、排版测试",
+      "price": "¥2,500 / 天"
+    }
+  ],
+  "clients": [
+    "某某字库",
+    "某某街区更新项目",
+    "某某出版社"
+  ],
+  "contact": {
+    "phone": "136-0000-0000",
+    "email": "luyu@example.com",
+    "city": "上海",
+    "wechat": "luyu_type"
+  },
+  "social": [
+    {
+      "label": "TypeDrawers",
+      "url": "https://example.com/type"
+    }
+  ]
+}

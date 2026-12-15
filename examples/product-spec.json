@@ -1,0 +1,124 @@
+{
+  "lang": "zh-CN",
+  "siteTitle": "拾贰 T1｜75% 机械键盘",
+  "siteDescription": "75% 配列、铝外壳、旋钮调音量，三模连接，35 小时续航。",
+  "theme": {
+    "palette": "paper"
+  },
+  "share": {
+    "image": "media/product-hero.jpg"
+  },
+  "footer": {
+    "text": "顺丰包邮，七天无理由",
+    "sign": "拾贰"
+  },
+  "productName": "拾贰 T1 机械键盘",
+  "tagline": "少一排 F 区，多一个旋钮",
+  "heroImage": "media/gen-keyboard-hero.jpg",
+  "gallery": [
+    {
+      "src": "media/gen-keyboard-side.jpg",
+      "alt": "侧面的倒角与键帽高度"
+    }
+  ],
+  "sellingPoints": [
+    {
+      "title": "75% 配列，方向键不挤",
+      "desc": "82 键，方向键单独成区，右侧留 4 个功能键；比 60% 少按 Fn，比 87 键省 8 厘米桌面。"
+    },
+    {
+      "title": "旋钮调音量",
+      "desc": "右上角铝旋钮，顺时针增、按下静音；不装驱动也能用。"
+    },
+    {
+      "title": "三模 + 35 小时",
+      "desc": "蓝牙 5.2、2.4G、有线都能用，4000mAh 电池开灯可用 35 小时。"
+    }
+  ],
+  "specs": [
+    {
+      "label": "配列",
+      "value": "82 键 / 75%"
+    },
+    {
+      "label": "轴体",
+      "value": "线性轴（可选段落）"
+    },
+    {
+      "label": "触发行程",
+      "value": "2.0mm / 总 4.0mm"
+    },
+    {
+      "label": "触发力度",
+      "value": "45gf"
+    },
+    {
+      "label": "键帽",
+      "value": "PBT 双色，原厂高度"
+    },
+    {
+      "label": "结构",
+      "value": "Gasket 垫棉 + 铝外壳"
+    },
+    {
+      "label": "连接",
+      "value": "蓝牙 5.2 / 2.4G / USB-C"
+    },
+    {
+      "label": "电池",
+      "value": "4000mAh，开灯约 35 小时"
+    },
+    {
+      "label": "回报率",
+      "value": "1000Hz（有线 / 2.4G）"
+    },
+    {
+      "label": "尺寸",
+      "value": "327 × 138 × 32mm"
+    },
+    {
+      "label": "重量",
+      "value": "约 1.35kg"
+    },
+    {
+      "label": "兼容",
+      "value": "Win / macOS / iOS / Android"
+    }
+  ],
+  "scenarios": [
+    {
+      "title": "办公室",
+      "desc": "线性轴加垫棉，隔壁工位听不见；蓝牙切三台设备，按一下换。",
+      "image": "media/gen-keyboard-side.jpg"
+    },
+    {
+      "title": "带出门",
+      "desc": "1.35kg 不轻，但能塞进 14 寸电脑包的外袋。",
+      "image": "media/gen-keyboard-hero.jpg"
+    }
+  ],
+  "price": {
+    "amount": "¥899",
+    "note": "含拔键器、备用轴 4 颗、编织线 1.5m"
+  },
+  "buyUrl": "https://example.com/buy/t1",
+  "faq": [
+    {
+      "q": "能换轴吗？",
+      "a": "支持热插拔（5 脚），不用焊接，附赠拔键器与 4 颗备用轴。"
+    },
+    {
+      "q": "mac 的键位对吗？",
+      "a": "拨到 mac 模式后 Cmd/Option 位置正确，F 区功能键可直接用。"
+    },
+    {
+      "q": "保修多久？",
+      "a": "整机两年，电池一年；非人为损坏直接换新。"
+    }
+  ],
+  "contact": {
+    "phone": "400-000-0000",
+    "email": "hi@shier.example.com",
+    "hours": "周一至周五 10:00–18:00"
+  }
+}

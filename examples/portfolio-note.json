@@ -1,0 +1,103 @@
+{
+  "lang": "zh-CN",
+  "siteTitle": "林见｜摄影书编辑",
+  "siteDescription": "编摄影书、写展评，也拍一点自己的照片。",
+  "theme": {
+    "palette": "paper"
+  },
+  "share": {
+    "image": "media/portfolio-work-1.jpg"
+  },
+  "footer": {
+    "text": "约稿请附上项目时间与体量",
+    "sign": "林见"
+  },
+  "name": "林见",
+  "role": "编辑 · 写作者",
+  "avatar": "media/portfolio-avatar.jpg",
+  "bio": "做摄影书编辑七年，编过十几本画册，也写展评。\n喜欢把照片放进纸里，看它和文字怎么互相让位。",
+  "works": [
+    {
+      "title": "《暗房笔记》画册编辑",
+      "cover": "media/gen-bookstore.jpg",
+      "summary": "一本 168 页的摄影集，作者拍了十二年暗房。难点在于：照片都一样灰，怎么让读者不困。最后的办法是每 20 页插一张手写便条。",
+      "detail": [
+        "负责结构、图注与印前调色",
+        "首印 1,200 册，三个月售罄"
+      ],
+      "tags": [
+        "画册",
+        "编辑"
+      ],
+      "year": "2026",
+      "link": "https://example.com/books/darkroom"
+    },
+    {
+      "title": "《器物志》展览文本",
+      "cover": "media/gen-type-sheet.jpg",
+      "summary": "为一场陶艺展写展签与前言。跟作者聊了四个下午，最后把「釉」写成了一个人。",
+      "detail": [
+        "展签 62 条，前 3,000 字",
+        "展览持续两个月"
+      ],
+      "tags": [
+        "展评",
+        "文本"
+      ],
+      "year": "2025"
+    },
+    {
+      "title": "《速写本》独立刊物",
+      "cover": "media/gen-poster-wall.jpg",
+      "summary": "自己做的第一本小册子：36 页，骑缝钉，印了 200 本，在书展上换出去了大半。",
+      "detail": [
+        "自写、自编、自校",
+        "Risograph 双色印刷"
+      ],
+      "tags": [
+        "独立出版",
+        "zine"
+      ],
+      "year": "2024"
+    }
+  ],
+  "services": [
+    {
+      "title": "画册编辑",
+      "desc": "结构梳理、图注、印前跟进",
+      "price": "¥8,000 起"
+    },
+    {
+      "title": "展览文本",
+      "desc": "前言、展签、导览手册",
+      "price": "¥3,000 起"
+    },
+    {
+      "title": "稿件打磨",
+      "desc": "按篇计，含两次修改",
+      "price": "¥600 / 千字"
+    }
+  ],
+  "clients": [
+    "某某出版社",
+    "西岸某画廊",
+    "独立书展",
+    "某某摄影节"
+  ],
+  "contact": {
+    "phone": "138-0000-0000",
+    "email": "linjian@example.com",
+    "city": "上海",
+    "wechat": "zhouye_photo"
+  },
+  "social": [
+    {
+      "label": "小红书",
+      "url": "https://example.com/xhs"
+    },
+    {
+      "label": "Instagram",
+      "url": "https://example.com/ig"
+    }
+  ]
+}

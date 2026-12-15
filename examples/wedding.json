@@ -1,0 +1,101 @@
+{
+  "lang": "zh-CN",
+  "siteTitle": "李明 & 王悦｜婚礼邀请函",
+  "siteDescription": "谨订于 2027.05.20，期待与你相见。",
+  "theme": { "palette": "paper" },
+  "share": {
+    "image": "media/wedding-cover.jpg"
+  },
+  "footer": {
+    "text": "With love",
+    "sign": "李明 · 王悦"
+  },
+
+  "groom": {
+    "name": "李明",
+    "enName": "LI MING",
+    "photo": "media/wedding-groom.jpg",
+    "tags": ["厨房首席试吃官", "周末徒步爱好者", "修图到凌晨的人"]
+  },
+  "bride": {
+    "name": "王悦",
+    "enName": "WANG YUE",
+    "photo": "media/wedding-bride.jpg",
+    "tags": ["咖啡续命选手", "旅行攻略作者", "笑起来很大声"]
+  },
+
+  "date": "2027-05-20",
+  "time": "17:08",
+  "dateText": "2027 . 05 . 20",
+  "lunarText": "农历四月十五",
+
+  "venue": {
+    "name": "云栖花园酒店",
+    "hall": "桂 雨 厅",
+    "address": "杭州市西湖区留和路 139 号",
+    "mapUrl": "https://uri.amap.com/search?keyword=%E4%BA%91%E6%A0%96%E8%8A%B1%E5%9B%AD%E9%85%92%E5%BA%97&city=%E6%9D%AD%E5%B7%9E",
+    "shuttle": [
+      { "label": "接驳", "time": "15:30 — 18:00", "note": "地铁口 ⇄ 会场" },
+      { "label": "送客", "time": "20:00 — 21:30", "note": "会场 ⇄ 地铁口" }
+    ]
+  },
+
+  "cover": {
+    "photo": "media/wedding-cover.jpg",
+    "kicker": "Forever, always.",
+    "verticalText": "好久不见，婚礼见",
+    "whisper": "从此以后，人生每一帧，都有你。"
+  },
+
+  "invitation": {
+    "to": "亲爱的你",
+    "body": "收到这封邀请函的你，\n是我们人生中很重要的人。\n诚挚邀请你携家人参加我们的婚礼，\n见证我们的爱情。"
+  },
+
+  "quote": "浮世万千，吾爱有三。\n日、月与卿。\n日为朝，月为暮，\n卿为朝朝暮暮。",
+  "quoteTranslation": "这世上我爱的只有三样：太阳、月亮和你。\n太阳是清晨，月亮是夜晚，而你是永远。",
+
+  "story": [
+    {
+      "chapter": "CHAPTER 01",
+      "title": "第一节课",
+      "subtitle": "我们是怎么认识的",
+      "body": "第一次见面是在朋友的生日局上。\n我本来坐在角落刷手机，\n她过来借充电宝，\n然后就再也没走开。",
+      "photo": "media/wedding-story-1.jpg"
+    },
+    {
+      "chapter": "CHAPTER 02",
+      "title": "从朋友，到日常",
+      "subtitle": "把喜欢过成小事",
+      "body": "后来我们开始一起吃晚饭，\n一起赶末班地铁，\n一起把周末过成固定节目。\n没有特别纪念的瞬间，\n现在想起来都在发光。",
+      "photo": "media/wedding-story-2.jpg"
+    }
+  ],
+
+  "gallery": [
+    { "src": "media/wedding-g1.jpg", "alt": "婚礼餐桌布置", "caption": "Fig. 01" },
+    { "src": "media/wedding-g2.jpg", "alt": "新娘手捧花", "caption": "Fig. 02" },
+    { "src": "media/wedding-g3.jpg", "alt": "宾客举杯庆祝", "caption": "Fig. 03" },
+    { "src": "media/wedding-g4.jpg", "alt": "婚礼甜品台", "caption": "Fig. 04" },
+    { "src": "media/wedding-g5.jpg", "alt": "夜晚的婚礼长桌", "caption": "Fig. 05" }
+  ],
+
+  "music": {
+    "src": "media/bgm.wav",
+    "title": "示例静音音频（正式使用请换成 mp3）",
+    "artist": "占位素材"
+  },
+
+  "countdown": { "enabled": true },
+
+  "notes": [
+    "婚礼当天事务繁忙，若招待不周，请多包涵。",
+    "如果拍到了新娘的照片，请帮她美图一下。",
+    "剩下的，就请大家玩得开心。"
+  ],
+
+  "secret": {
+    "title": "有一句悄悄话",
+    "text": "我们能想到最开心的事，\n就是人生这个重要的镜头里，\n有你一直在场。\n不必盛装赶场，带着好心情来就好。"
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "id": "product-story",
+  "name": "故事型产品页",
+  "category": "product",
+  "version": "1.1.0",
+  "description": "先讲为什么，再讲怎么用：卖点编号排开、场景图文交替、最后规格与常见问题",
+  "thumb": "thumb.svg",
+  "schema": "../../schema/product.schema.json",
+  "engine": "1.0",
+  "sections": [
+    {
+      "id": "hero",
+      "name": "首屏",
+      "required": true,
+      "fields": ["siteTitle", "siteDescription", "productName", "tagline", "heroImage", "price", "buyUrl", "theme.palette", "share.image"]
+    },
+    {
+      "id": "sellingPoints",
+      "name": "卖点",
+      "required": true,
+      "fields": ["sellingPoints"]
+    },
+    {
+      "id": "scenarios",
+      "name": "使用场景",
+      "required": false,
+      "fields": ["scenarios"]
+    },
+    {
+      "id": "specs",
+      "name": "规格",
+      "required": false,
+      "fields": ["specs"]
+    },
+    {
+      "id": "faq",
+      "name": "常见问题",
+      "required": false,
+      "fields": ["faq"]
+    },
+    {
+      "id": "contact",
+      "name": "联系与页脚",
+      "required": false,
+      "fields": ["contact", "footer.text", "footer.sign"]
+    }
+  ],
+  "features": ["reveal", "lightbox", "copy", "top"],
+  "palettes": [
+    {
+      "id": "paper",
+      "name": "米白陶土",
+      "values": {
+        "--paper": "#f8f6f1",
+        "--paper-2": "#ffffff",
+        "--ink": "#1d1a16",
+        "--ink-soft": "#5b544b",
+        "--grey": "#938a7e",
+        "--line": "#e6e1d6",
+        "--accent": "#a4552d"
+      }
+    },
+    {
+      "id": "pine",
+      "name": "松绿",
+      "values": {
+        "--paper": "#f5f7f5",
+        "--paper-2": "#ffffff",
+        "--ink": "#161d19",
+        "--ink-soft": "#4d5a52",
+        "--grey": "#879389",
+        "--line": "#dde4dd",
+        "--accent": "#2f6b4f"
+      }
+    }
+  ],
+  "slots": {
+    "heroImage": { "ratio": "4:3", "minWidth": 1440, "note": "产品主图" },
+    "scenarios[].image": { "ratio": "4:3", "minWidth": 1080, "note": "场景图，可留空" },
+    "share.image": { "ratio": "1:1", "minWidth": 600, "note": "分享缩略图" }
+  }
+}

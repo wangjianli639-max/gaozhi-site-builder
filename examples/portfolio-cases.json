@@ -1,0 +1,95 @@
+{
+  "lang": "zh-CN",
+  "siteTitle": "周野｜独立摄影师作品集",
+  "siteDescription": "独立摄影师，专注人像与纪实，现居上海。",
+  "theme": {
+    "palette": "paper"
+  },
+  "share": {
+    "image": "media/portfolio-work-1.jpg"
+  },
+  "footer": {
+    "text": "约片请提前两周联系",
+    "sign": "周野 Studio"
+  },
+  "name": "周野",
+  "role": "独立摄影师",
+  "avatar": "media/portfolio-avatar.jpg",
+  "bio": "做了七年人像与纪实摄影。\n喜欢自然光，也喜欢不摆拍的那一瞬间。\n合作过杂志、乐队与十几个独立品牌。",
+  "works": [
+    {
+      "title": "《器物》",
+      "cover": "media/gen-pottery-1.jpg",
+      "summary": "为一个手作陶瓷品牌拍摄的产品影像，用自然光呈现釉面与手作痕迹。",
+      "tags": [
+        "产品",
+        "自然光"
+      ],
+      "year": "2026",
+      "link": "https://example.com/works/objects",
+      "detail": [
+        "使用 120 胶片拍摄，共 40 张",
+        "已在品牌官网与线下门店使用"
+      ]
+    },
+    {
+      "title": "《冲印之间》",
+      "cover": "media/gen-type-sheet.jpg",
+      "summary": "记录暗房冲印的过程与等待，冲印本身就是作品的一部分。",
+      "tags": [
+        "胶片",
+        "暗房"
+      ],
+      "year": "2025",
+      "link": "https://example.com/works/darkroom"
+    },
+    {
+      "title": "《旅途速写》",
+      "cover": "media/gen-bookstore.jpg",
+      "summary": "旅行途中用速写本记录的画面，和照片一起构成一本旅行笔记。",
+      "tags": [
+        "速写",
+        "旅行"
+      ],
+      "year": "2025"
+    }
+  ],
+  "services": [
+    {
+      "title": "个人肖像",
+      "desc": "半天拍摄，含 15 张精修",
+      "price": "¥1,200 起"
+    },
+    {
+      "title": "活动纪实",
+      "desc": "全天跟拍，48 小时内交付",
+      "price": "¥2,600 起"
+    },
+    {
+      "title": "品牌视觉",
+      "desc": "按项目报价，含前期策划",
+      "price": "面议"
+    }
+  ],
+  "clients": [
+    "某某杂志",
+    "某某乐队",
+    "某某咖啡品牌"
+  ],
+  "contact": {
+    "phone": "139-0000-0000",
+    "email": "zhouye@example.com",
+    "city": "上海",
+    "wechat": "zhouye_photo"
+  },
+  "social": [
+    {
+      "label": "小红书",
+      "url": "https://example.com/xhs"
+    },
+    {
+      "label": "Instagram",
+      "url": "https://example.com/ig"
+    }
+  ]
+}

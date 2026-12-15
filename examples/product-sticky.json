@@ -1,0 +1,105 @@
+{
+  "lang": "zh-CN",
+  "siteTitle": "白屿｜日用陶瓷",
+  "siteDescription": "一只不带任何装饰的白杯，做了 14 版才定型。",
+  "theme": {
+    "palette": "paper"
+  },
+  "share": {
+    "image": "media/product-hero.jpg"
+  },
+  "footer": {
+    "text": "景德镇发货，48 小时内寄出",
+    "sign": "白屿"
+  },
+  "productName": "白屿 盖杯",
+  "tagline": "没有把手，握起来刚好",
+  "heroImage": "media/product-hero.jpg",
+  "gallery": [
+    {
+      "src": "media/product-scene-1.jpg",
+      "alt": "办公桌上的盖杯"
+    },
+    {
+      "src": "media/product-scene-3.jpg",
+      "alt": "窗边的盖杯"
+    },
+    {
+      "src": "media/product-scene-2.jpg",
+      "alt": "野餐时的盖杯"
+    },
+    {
+      "src": "media/product-scene-4.jpg",
+      "alt": "礼盒装"
+    }
+  ],
+  "sellingPoints": [
+    {
+      "title": "一只手能握住",
+      "desc": "杯身直径 82mm，中指和无名指刚好扣住，烫手时也不用找把手。"
+    },
+    {
+      "title": "盖子能当托",
+      "desc": "翻过来就是一只小碟，放茶包、放糖都行，桌面不会留一圈水印。"
+    },
+    {
+      "title": "釉面不咬色",
+      "desc": "高温白釉，咖啡和茶渍一冲就掉，用三年也不会发黄。"
+    }
+  ],
+  "specs": [
+    {
+      "label": "容量",
+      "value": "320ml"
+    },
+    {
+      "label": "材质",
+      "value": "高白瓷"
+    },
+    {
+      "label": "重量",
+      "value": "310g"
+    },
+    {
+      "label": "尺寸",
+      "value": "口径 82 × 高 95mm"
+    },
+    {
+      "label": "适用",
+      "value": "微波炉 / 洗碗机"
+    }
+  ],
+  "scenarios": [
+    {
+      "title": "工位上",
+      "desc": "盖着盖子不怕落灰，开会回来还是温的。",
+      "image": "media/product-scene-1.jpg"
+    },
+    {
+      "title": "窗边读一会儿",
+      "desc": "杯口薄，喝到最后一口也不烫嘴。",
+      "image": "media/product-scene-3.jpg"
+    }
+  ],
+  "price": {
+    "amount": "¥168",
+    "note": "含杯身与陶瓷盖"
+  },
+  "buyUrl": "https://example.com/buy",
+  "faq": [
+    {
+      "q": "盖子会漏吗？",
+      "a": "不密封，是防尘盖；端着走请托住杯底。"
+    },
+    {
+      "q": "可以刻字吗？",
+      "a": "可以，单只加 ¥30，五个字以内。"
+    }
+  ],
+  "contact": {
+    "phone": "400-000-0000",
+    "email": "hi@baiyu.example.com",
+    "hours": "周一至周日 9:00 — 21:00",
+    "wechat": "baiyu_ceramics"
+  }
+}

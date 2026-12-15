@@ -1,0 +1,65 @@
+/* 简历模板皮肤：偏文字、无衬线，适合打印 */
+:root{
+  --paper:#ffffff; --paper-2:#f5f6f7; --ink:#1c2026; --ink-soft:#4a525d;
+  --grey:#8a929c; --line:#e2e5e8; --accent:#2f5d8c;
+  --sans:-apple-system,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;
+}
+body{background:var(--paper-2);color:var(--ink);font-family:var(--sans);line-height:1.75;font-size:15px}
+.page{max-width:760px;margin:0 auto;background:var(--paper);padding:44px 34px calc(44px + env(safe-area-inset-bottom))}
+img{width:100%;object-fit:cover}
+
+.head{display:flex;gap:22px;align-items:flex-start;padding-bottom:26px;border-bottom:2px solid var(--ink)}
+.avatar{width:104px;height:104px;aspect-ratio:1/1;border-radius:50%;flex:none}
+.head-main{flex:1;min-width:0}
+h1{margin:0;font-size:28px;font-weight:600;letter-spacing:.06em}
+h1 .en{margin-left:10px;font-size:14px;font-weight:400;color:var(--grey);letter-spacing:.08em}
+.job{margin-top:4px;font-size:15px;color:var(--accent);letter-spacing:.06em}
+.contact,.links{list-style:none;margin:12px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:var(--ink-soft)}
+.contact button{border:0;background:none;padding:0;cursor:pointer;color:inherit;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px}
+.contact .plain{color:var(--ink-soft)}
+.links a{color:var(--accent)}
+
+section{margin-top:34px}
+h2{margin:0 0 14px;font-size:15px;font-weight:600;letter-spacing:.2em;color:var(--accent);
+  padding-bottom:8px;border-bottom:1px solid var(--line)}
+.summary{margin:0;color:var(--ink-soft)}
+
+.item{margin-bottom:18px}
+.item-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.item-head .t{font-weight:600}
+.time{font-size:12px;color:var(--grey);white-space:nowrap}
+.sub{font-size:13px;color:var(--ink-soft)}
+.note{margin:4px 0 0;font-size:13px;color:var(--ink-soft)}
+.bullets{margin:6px 0 0;padding-left:18px;font-size:14px;color:var(--ink-soft)}
+.bullets li{margin:2px 0}
+.more{display:inline-block;margin-top:6px;font-size:13px;color:var(--accent)}
+
+.skill-row{display:flex;gap:14px;font-size:14px;margin:6px 0}
+.skill-row .k{flex:none;width:86px;color:var(--grey)}
+.skill-row .v{color:var(--ink-soft)}
+
+.plain-list{list-style:none;margin:0;padding:0;font-size:14px}
+.plain-list li{display:flex;justify-content:space-between;gap:12px;padding:4px 0;border-bottom:1px dashed var(--line)}
+
+/* 自己加的区块 */
+.custom-img{margin:0 0 10px;border-radius:4px}
+.custom-shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:8px;margin-top:10px}
+.custom-shots img{border-radius:4px}
+
+.foot{margin-top:40px;padding-top:18px;border-top:1px solid var(--line);font-size:12px;color:var(--grey);text-align:center}
+.foot .sign{margin-top:4px;letter-spacing:.2em}
+.to-top{color:var(--ink)}
+
+@media(max-width:520px){
+  .page{padding:32px 20px}
+  .head{gap:16px}
+  .avatar{width:76px;height:76px}
+  h1{font-size:22px}
+  .skill-row{flex-direction:column;gap:2px}
+  .skill-row .k{width:auto}
+}
+@media print{
+  body{background:#fff}
+  .page{max-width:none;padding:0}
+  [data-top]{display:none}
+}

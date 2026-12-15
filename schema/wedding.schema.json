@@ -1,0 +1,110 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "wedding.schema.json",
+  "title": "婚礼请柬",
+  "type": "object",
+  "properties": {
+    "lang": { "type": "string" },
+    "siteTitle": { "type": "string", "maxLength": 40 },
+    "siteDescription": { "type": "string", "maxLength": 80 },
+    "theme": { "$ref": "common.schema.json#/$defs/theme" },
+    "share": { "$ref": "common.schema.json#/$defs/share" },
+    "footer": { "$ref": "common.schema.json#/$defs/footer" },
+    "hiddenSections": { "$ref": "common.schema.json#/$defs/hiddenSections" },
+    "customSections": { "$ref": "common.schema.json#/$defs/customSections" },
+
+    "groom": { "$ref": "common.schema.json#/$defs/person" },
+    "bride": { "$ref": "common.schema.json#/$defs/person" },
+    "date": { "$ref": "common.schema.json#/$defs/date" },
+    "time": { "$ref": "common.schema.json#/$defs/time" },
+    "dateText": { "type": "string", "maxLength": 30 },
+    "lunarText": { "type": "string", "maxLength": 20 },
+    "venue": { "$ref": "common.schema.json#/$defs/venue" },
+
+    "cover": {
+      "type": "object",
+      "properties": {
+        "photo": { "$ref": "common.schema.json#/$defs/image" },
+        "kicker": { "type": "string", "maxLength": 30 },
+        "verticalText": { "type": "string", "maxLength": 20 },
+        "whisper": { "type": "string", "maxLength": 40 }
+      },
+      "required": ["photo"]
+    },
+    "invitation": {
+      "type": "object",
+      "properties": {
+        "to": { "type": "string", "maxLength": 20 },
+        "body": { "$ref": "common.schema.json#/$defs/text" }
+      },
+      "required": ["body"]
+    },
+    "quote": { "$ref": "common.schema.json#/$defs/text" },
+    "quoteTranslation": { "$ref": "common.schema.json#/$defs/text" },
+
+    "story": {
+      "type": "array",
+      "maxItems": 8,
+      "items": {
+        "type": "object",
+        "properties": {
+          "chapter": { "type": "string", "maxLength": 20 },
+          "title": { "type": "string", "maxLength": 24 },
+          "subtitle": { "type": "string", "maxLength": 40 },
+          "body": { "$ref": "common.schema.json#/$defs/text" },
+          "photo": { "$ref": "common.schema.json#/$defs/image" }
+        },
+        "required": ["title", "body"]
+      }
+    },
+    "gallery": {
+      "type": "array",
+      "maxItems": 24,
+      "items": {
+        "type": "object",
+        "properties": {
+          "src": { "$ref": "common.schema.json#/$defs/image" },
+          "alt": { "type": "string", "maxLength": 40 },
+          "caption": { "type": "string", "maxLength": 30 }
+        },
+        "required": ["src"]
+      }
+    },
+    "films": {
+      "type": "array",
+      "maxItems": 4,
+      "items": {
+        "type": "object",
+        "properties": {
+          "src": { "$ref": "common.schema.json#/$defs/video" },
+          "title": { "type": "string", "maxLength": 30 },
+          "duration": { "type": "string", "maxLength": 10 },
+          "note": { "type": "string", "maxLength": 40 }
+        },
+        "required": ["src"]
+      }
+    },
+    "music": {
+      "type": "object",
+      "properties": {
+        "src": { "$ref": "common.schema.json#/$defs/audio" },
+        "title": { "type": "string", "maxLength": 40 },
+        "artist": { "type": "string", "maxLength": 30 }
+      },
+      "required": ["src"]
+    },
+    "countdown": {
+      "type": "object",
+      "properties": { "enabled": { "type": "boolean", "default": true } }
+    },
+    "notes": { "type": "array", "items": { "type": "string", "maxLength": 60 }, "maxItems": 6 },
+    "secret": {
+      "type": "object",
+      "properties": {
+        "title": { "type": "string", "maxLength": 30 },
+        "text": { "$ref": "common.schema.json#/$defs/text" }
+      }
+    }
+  },
+  "required": ["siteTitle", "siteDescription", "groom", "bride", "date", "time", "venue", "cover", "invitation"]
+}

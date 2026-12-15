@@ -1,0 +1,127 @@
+{
+  "lang": "zh-CN",
+  "siteTitle": "张以宁｜用户运营",
+  "siteDescription": "三年社区与用户运营，做过从 0 到 20 万的冷启动。",
+  "theme": {
+    "palette": "slate"
+  },
+  "share": {
+    "image": "media/resume-avatar.jpg"
+  },
+  "footer": {
+    "text": "简历更新于 2026.12",
+    "sign": "张以宁"
+  },
+  "name": "张以宁",
+  "enName": "ZHANG YINING",
+  "photo": "media/person-lin.jpg",
+  "jobTitle": "用户运营 · 社区增长",
+  "contact": {
+    "phone": "136-0000-0000",
+    "email": "zhangyining@example.com",
+    "city": "上海",
+    "wechat": "zyn_ops"
+  },
+  "links": [
+    {
+      "label": "运营案例库",
+      "url": "https://example.com/ops-cases"
+    }
+  ],
+  "summary": "三年互联网用户运营，做过两个社区从 0 到 20 万的冷启动。\n擅长把「用户分层—内容供给—活动节奏」串成一套可复用的打法，也能自己写文案、剪素材、跑数据。",
+  "education": [
+    {
+      "school": "上海财经大学",
+      "degree": "本科",
+      "major": "市场营销",
+      "start": "2018.09",
+      "end": "2022.06",
+      "note": "辅修数据科学；毕业论文做社区活跃度归因"
+    }
+  ],
+  "experience": [
+    {
+      "company": "某内容社区",
+      "role": "用户运营（社区方向）",
+      "start": "2023.04",
+      "end": "至今",
+      "bullets": [
+        "负责 3 个垂类板块的日常运营，月活从 42 万做到 71 万",
+        "搭了一套新人 7 日留存任务流，次周留存提升 9.4 个百分点",
+        "每季度策划一次主题征集，单次带来 UGC 投稿 1,800+ 条"
+      ]
+    },
+    {
+      "company": "某消费品牌",
+      "role": "社群运营专员",
+      "start": "2022.07",
+      "end": "2023.03",
+      "bullets": [
+        "从 0 搭建 12 个城市社群，累计 2.3 万人",
+        "设计「开箱晒单返券」机制，复购率提升 6.1 个百分点"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "新人引导改版",
+      "role": "项目负责人",
+      "start": "2025.03",
+      "end": "2025.08",
+      "bullets": [
+        "把 11 步引导压到 4 步，注册转化率从 38% 提到 52%",
+        "与设计、研发共 6 人协作，两周一次灰度复盘"
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "group": "运营",
+      "items": [
+        "用户分层",
+        "活动策划",
+        "内容供给",
+        "社群 SOP"
+      ]
+    },
+    {
+      "group": "数据",
+      "items": [
+        "SQL",
+        "Excel",
+        "漏斗分析",
+        "A/B 测试"
+      ]
+    },
+    {
+      "group": "内容",
+      "items": [
+        "文案",
+        "短视频脚本",
+        "剪辑（剪映）"
+      ]
+    }
+  ],
+  "awards": [
+    {
+      "title": "年度优秀项目",
+      "year": "2025",
+      "issuer": "某内容社区"
+    },
+    {
+      "title": "增长案例一等奖",
+      "year": "2024",
+      "issuer": "行业增长大会"
+    }
+  ],
+  "languages": [
+    {
+      "name": "英语",
+      "level": "CET-6，可读写工作文档"
+    },
+    {
+      "name": "普通话",
+      "level": "二级甲等"
+    }
+  ]
+}

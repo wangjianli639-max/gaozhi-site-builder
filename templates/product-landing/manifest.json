@@ -1,0 +1,141 @@
+{
+  "id": "product-landing",
+  "name": "产品落地页",
+  "category": "product",
+  "version": "1.1.0",
+  "description": "一个承诺 + 三个理由 + 规格 + 常见问题：适合单品介绍、小众品牌、众筹预热",
+  "thumb": "thumb.svg",
+  "schema": "../../schema/product.schema.json",
+  "engine": "1.0",
+  "sections": [
+    {
+      "id": "hero",
+      "name": "首屏",
+      "required": true,
+      "fields": [
+        "siteTitle",
+        "siteDescription",
+        "productName",
+        "tagline",
+        "heroImage",
+        "price",
+        "buyUrl",
+        "theme.palette",
+        "share.image"
+      ]
+    },
+    {
+      "id": "sellingPoints",
+      "name": "卖点",
+      "required": true,
+      "fields": [
+        "sellingPoints"
+      ]
+    },
+    {
+      "id": "gallery",
+      "name": "图集",
+      "required": false,
+      "fields": [
+        "gallery"
+      ]
+    },
+    {
+      "id": "scenarios",
+      "name": "使用场景",
+      "required": false,
+      "fields": [
+        "scenarios"
+      ]
+    },
+    {
+      "id": "specs",
+      "name": "规格",
+      "required": false,
+      "fields": [
+        "specs"
+      ]
+    },
+    {
+      "id": "faq",
+      "name": "常见问题",
+      "required": false,
+      "fields": [
+        "faq"
+      ]
+    },
+    {
+      "id": "contact",
+      "name": "联系",
+      "required": false,
+      "fields": [
+        "contact"
+      ]
+    },
+    {
+      "id": "footer",
+      "name": "页脚",
+      "required": false,
+      "fields": [
+        "footer.text",
+        "footer.sign"
+      ]
+    }
+  ],
+  "features": [
+    "reveal",
+    "lightbox",
+    "copy",
+    "top"
+  ],
+  "palettes": [
+    {
+      "id": "paper",
+      "name": "暖米",
+      "values": {
+        "--paper": "#f7f3ec",
+        "--paper-2": "#efe8dc",
+        "--ink": "#1c1915",
+        "--ink-soft": "#5a5348",
+        "--grey": "#8f877a",
+        "--line": "#e2d9c9",
+        "--accent": "#c2410c"
+      }
+    },
+    {
+      "id": "night",
+      "name": "深夜",
+      "values": {
+        "--paper": "#111317",
+        "--paper-2": "#191c22",
+        "--ink": "#eef1f5",
+        "--ink-soft": "#b3bac5",
+        "--grey": "#7b8494",
+        "--line": "#282d36",
+        "--accent": "#f59e0b"
+      }
+    }
+  ],
+  "slots": {
+    "heroImage": {
+      "ratio": "4:3",
+      "minWidth": 1600,
+      "note": "产品主图，横图"
+    },
+    "gallery[].src": {
+      "ratio": "auto",
+      "minWidth": 1200,
+      "note": "图集，长宽不限"
+    },
+    "scenarios[].image": {
+      "ratio": "4:3",
+      "minWidth": 1200,
+      "note": "场景图"
+    },
+    "share.image": {
+      "ratio": "1:1",
+      "minWidth": 600,
+      "note": "分享缩略图"
+    }
+  }
+}

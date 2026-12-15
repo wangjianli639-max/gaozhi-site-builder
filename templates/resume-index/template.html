@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="{{lang}}">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>{{siteTitle}}</title>
+<meta name="description" content="{{siteDescription}}">
+<meta name="theme-color" content="#fbfbf9">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="{{siteTitle}}">
+<meta property="og:description" content="{{siteDescription}}">
+<meta property="og:image" content="{{share.image}}">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="assets/runtime.css">
+<link rel="stylesheet" href="assets/theme.css">
+</head>
+<body>
+
+<div class="page">
+
+  <aside class="rail">
+    <div class="rail-top">
+      <p class="nm">{{name}}</p>
+      <p class="rl">{{jobTitle}}</p>
+    </div>
+
+    <nav class="idx" aria-label="目录">
+      {{#if summary}}<a href="#s1"><span>01</span>概述</a>{{/if}}
+      {{#if education}}<a href="#s2"><span>02</span>教育</a>{{/if}}
+      {{#if experience}}<a href="#s3"><span>03</span>经历</a>{{/if}}
+      {{#if projects}}<a href="#s4"><span>04</span>项目</a>{{/if}}
+      {{#if skills}}<a href="#s5"><span>05</span>技能</a>{{/if}}
+      {{#if awards}}<a href="#s6"><span>06</span>荣誉</a>{{/if}}
+      {{#if languages}}<a href="#s7"><span>07</span>语言</a>{{/if}}
+    </nav>
+
+    <ul class="rail-contact">
+      {{#if contact.email}}<li><a href="mailto:{{contact.email}}">{{contact.email}}</a></li>{{/if}}
+      {{#if contact.phone}}<li>{{contact.phone}}</li>{{/if}}
+      {{#if contact.city}}<li>{{contact.city}}</li>{{/if}}
+      {{#if links}}<li class="lk">{{#each links}}<a href="{{url}}" target="_blank" rel="noopener">{{label}}</a>{{/each}}</li>{{/if}}
+    </ul>
+  </aside>
+
+  <main class="main">
+
+    <header class="head" data-reveal>
+      <h1>{{name}}</h1>
+      {{#if enName}}<p class="en">{{enName}}</p>{{/if}}
+      <p class="job">{{jobTitle}}</p>
+      {{#if photo}}<img class="pf" src="{{photo}}" alt="{{name}}">{{/if}}
+    </header>
+
+    {{#if summary}}
+    <section id="s1" class="sec" data-reveal>
+      <div class="sec-h"><span class="no">01</span><h2>概述</h2></div>
+      <p class="lead">{{summary|br}}</p>
+    </section>
+    {{/if}}
+
+    {{#unless derived.hidden.education}}
+    {{#if education}}
+    <section data-sec="education" id="s2" class="sec" data-reveal>
+      <div class="sec-h"><span class="no">02</span><h2>教育</h2></div>
+      {{#each education}}
+      <div class="item">
+        <div class="item-h">
+          <h3>{{school}}</h3>
+          <span class="date">{{#if start}}{{start}}{{/if}}{{#if end}} — {{end}}{{/if}}</span>
+        </div>
+        <p class="sub">{{degree}}{{#if major}} · {{major}}{{/if}}</p>
+        {{#if note}}<p class="note">{{note}}</p>{{/if}}
+      </div>
+      {{/each}}
+    </section>
+    {{/if}}
+    {{/unless}}
+
+    {{#unless derived.hidden.experience}}
+    {{#if experience}}
+    <section data-sec="experience" id="s3" class="sec" data-reveal>
+      <div class="sec-h"><span class="no">03</span><h2>经历</h2></div>
+      {{#each experience}}
+      <div class="item">
+        <div class="item-h">
+          <h3>{{role}}</h3>
+          <span class="date">{{#if start}}{{start}}{{/if}}{{#if end}} — {{end}}{{/if}}</span>
+        </div>
+        <p class="sub">{{company}}</p>
+        {{#if bullets}}<ul class="pts">{{#each bullets}}<li>{{this}}</li>{{/each}}</ul>{{/if}}
+      </div>
+      {{/each}}
+    </section>
+    {{/if}}
+    {{/unless}}
+
+    {{#unless derived.hidden.projects}}
+    {{#if projects}}
+    <section data-sec="projects" id="s4" class="sec" data-reveal>
+      <div class="sec-h"><span class="no">04</span><h2>项目</h2></div>
+      {{#each projects}}
+      <div class="item">
+        <div class="item-h">
+          <h3>{{#if link}}<a href="{{link}}" target="_blank" rel="noopener">{{name}}</a>{{else}}{{name}}{{/if}}</h3>
+          <span class="date">{{#if start}}{{start}}{{/if}}{{#if end}} — {{end}}{{/if}}</span>
+        </div>
+        {{#if role}}<p class="sub">{{role}}</p>{{/if}}
+        {{#if bullets}}<ul class="pts">{{#each bullets}}<li>{{this}}</li>{{/each}}</ul>{{/if}}
+      </div>
+      {{/each}}
+    </section>
+    {{/if}}
+    {{/unless}}
+
+    {{#unless derived.hidden.skills}}
+    {{#if skills}}
+    <section data-sec="skills" id="s5" class="sec" data-reveal>
+      <div class="sec-h"><span class="no">05</span><h2>技能</h2></div>
+      <div class="sk-grid">
+        {{#each skills}}
+        <div class="sk">
+          <p class="sk-g">{{group}}</p>
+          <p class="sk-i">{{#each items}}<span>{{this}}</span>{{/each}}</p>
+        </div>
+        {{/each}}
+      </div>
+    </section>
+    {{/if}}
+    {{/unless}}
+
+    {{#unless derived.hidden.awards}}
+    {{#if awards}}
+    <section data-sec="awards" id="s6" class="sec" data-reveal>
+      <div class="sec-h"><span class="no">06</span><h2>荣誉</h2></div>
+      <ul class="aw">
+        {{#each awards}}
+        <li><span class="aw-t">{{title}}</span><span class="aw-m">{{year}}{{#if issuer}} · {{issuer}}{{/if}}</span></li>
+        {{/each}}
+      </ul>
+    </section>
+    {{/if}}
+    {{/unless}}
+
+    {{#unless derived.hidden.languages}}
+    {{#if languages}}
+    <section data-sec="languages" id="s7" class="sec" data-reveal>
+      <div class="sec-h"><span class="no">07</span><h2>语言</h2></div>
+      <ul class="lg">{{#each languages}}<li><b>{{name}}</b>{{level}}</li>{{/each}}</ul>
+    </section>
+    {{/if}}
+    {{/unless}}
+
+    {{#each customSections}}
+    <section data-block="{{@index}}" class="sec" data-reveal>
+      <div class="sec-h"><span class="no">·</span><h2>{{title}}</h2></div>
+      {{#if kicker}}<p class="kick">{{kicker}}</p>{{/if}}
+      {{#if image}}<figure class="fig"><img src="{{image}}" alt="{{imageAlt}}" data-lightbox></figure>{{/if}}
+      {{#if body}}<div class="body">{{body|br}}</div>{{/if}}
+      {{#if images}}<div class="strip">{{#each images}}<img src="{{this}}" alt="" data-lightbox>{{/each}}</div>{{/if}}
+      {{#if buttonUrl}}<a class="btn" href="{{buttonUrl}}" target="_blank" rel="noopener">{{#if buttonLabel}}{{buttonLabel}}{{else}}查看详情{{/if}}</a>{{/if}}
+    </section>
+    {{/each}}
+
+    <footer class="foot">
+      <span>{{#if footer.sign}}{{footer.sign}}{{else}}{{name}}{{/if}}</span>
+      <span>{{#if footer.text}}{{footer.text}}{{else}}{{derived.year}}{{/if}}</span>
+    </footer>
+  </main>
+</div>
+
+<script src="assets/runtime.js"></script>
+</body>
+</html>

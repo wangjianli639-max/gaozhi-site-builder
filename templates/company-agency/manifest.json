@@ -1,0 +1,77 @@
+{
+  "id": "company-agency",
+  "name": "机构展示页",
+  "category": "company",
+  "version": "1.1.0",
+  "description": "深色首屏 + 关键数字 + 带图的业务卡片 + 团队头像：适合工作室、咨询机构、社团、NGO",
+  "thumb": "thumb.svg",
+  "schema": "../../schema/company.schema.json",
+  "engine": "1.0",
+  "sections": [
+    {
+      "id": "hero",
+      "name": "首屏",
+      "required": true,
+      "fields": ["siteTitle", "siteDescription", "companyName", "enName", "logo", "slogan", "intro", "foundedYear", "theme.palette", "share.image"]
+    },
+    {
+      "id": "stats",
+      "name": "关键数字",
+      "required": false,
+      "fields": ["stats"]
+    },
+    {
+      "id": "businesses",
+      "name": "业务",
+      "required": true,
+      "fields": ["businesses"]
+    },
+    {
+      "id": "team",
+      "name": "团队",
+      "required": false,
+      "fields": ["team"]
+    },
+    {
+      "id": "contact",
+      "name": "联系与页脚",
+      "required": true,
+      "fields": ["contact", "footer.text", "footer.sign"]
+    }
+  ],
+  "features": ["reveal", "lightbox", "copy", "top"],
+  "palettes": [
+    {
+      "id": "paper",
+      "name": "深墨暖白",
+      "values": {
+        "--paper": "#14171a",
+        "--paper-2": "#1c2024",
+        "--ink": "#eef1f2",
+        "--ink-soft": "#b9c0c6",
+        "--grey": "#838b93",
+        "--line": "#2b3036",
+        "--accent": "#7fb69b"
+      }
+    },
+    {
+      "id": "sand",
+      "name": "沙白",
+      "values": {
+        "--paper": "#f7f5f0",
+        "--paper-2": "#ffffff",
+        "--ink": "#1b1a17",
+        "--ink-soft": "#57534a",
+        "--grey": "#8f8a7e",
+        "--line": "#e4e0d6",
+        "--accent": "#2f6b4f"
+      }
+    }
+  ],
+  "slots": {
+    "logo": { "ratio": "auto", "minWidth": 400, "note": "标识，透明底 PNG 最好" },
+    "businesses[].image": { "ratio": "4:3", "minWidth": 1080, "note": "业务配图，可留空" },
+    "team[].photo": { "ratio": "1:1", "minWidth": 600, "note": "成员头像" },
+    "share.image": { "ratio": "1:1", "minWidth": 600, "note": "分享缩略图" }
+  }
+}

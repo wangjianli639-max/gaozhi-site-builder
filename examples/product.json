@@ -1,0 +1,48 @@
+{
+  "lang": "zh-CN",
+  "siteTitle": "山岚陶瓷杯｜产品介绍",
+  "siteDescription": "一只握着舒服、保温刚好、不烫手的杯子。",
+  "theme": { "palette": "paper" },
+  "share": { "image": "media/product-hero.jpg" },
+  "footer": { "text": "支持 7 天无理由退换", "sign": "山岚器物" },
+
+  "productName": "山岚陶瓷杯",
+  "tagline": "哑光釉面，握着舒服，一杯刚好一上午。",
+  "heroImage": "media/product-hero.jpg",
+  "gallery": [
+    { "src": "media/product-scene-1.jpg", "alt": "办公桌上的杯子" },
+    { "src": "media/product-scene-2.jpg", "alt": "户外野餐场景" }
+  ],
+
+  "sellingPoints": [
+    { "title": "哑光釉面", "desc": "高温烧制的哑光釉，触感温润，不留指纹。" },
+    { "title": "双层隔热", "desc": "杯壁加厚，盛热水也不烫手，握着稳当。" },
+    { "title": "食品级陶瓷", "desc": "无涂层、不串味，咖啡和茶都能放心装。" }
+  ],
+
+  "specs": [
+    { "label": "容量", "value": "350ml" },
+    { "label": "材质", "value": "高温陶瓷" },
+    { "label": "重量", "value": "约 320g" },
+    { "label": "适用", "value": "微波炉、冰箱" }
+  ],
+
+  "scenarios": [
+    { "title": "清晨一杯", "desc": "起床后十分钟，给自己一杯热的。", "image": "media/product-scene-3.jpg" },
+    { "title": "送礼", "desc": "牛皮纸礼盒包装，附手写卡片。", "image": "media/product-scene-4.jpg" }
+  ],
+
+  "price": { "amount": "¥129", "note": "含杯身与杯盖" },
+  "buyUrl": "https://example.com/buy",
+
+  "faq": [
+    { "q": "可以放洗碗机吗？", "a": "建议手洗，避免釉面留下水渍。" },
+    { "q": "有保修吗？", "a": "非人为损坏提供一年保修。" }
+  ],
+
+  "contact": {
+    "phone": "400-000-0000",
+    "email": "service@example.com",
+    "hours": "周一至周日 9:00 — 21:00"
+  }
+}

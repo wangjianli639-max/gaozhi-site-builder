@@ -1,0 +1,62 @@
+{
+  "name": "gaozhi-web",
+  "productName": "稿纸网页",
+  "version": "0.2.0",
+  "description": "稿纸网页 · 填表就能生成静态网页，带责编助手",
+  "main": "main.js",
+  "private": true,
+  "license": "UNLICENSED",
+  "author": "稿纸网页",
+  "scripts": {
+    "start": "electron .",
+    "pack": "electron-packager . 稿纸网页 --platform=win32 --arch=x64 --overwrite --out=../release/desktop",
+    "dist": "electron-builder --win nsis"
+  },
+  "devDependencies": {
+    "electron": "^45.0.0",
+    "@electron/packager": "^18.0.0",
+    "electron-builder": "^26.0.0"
+  },
+  "build": {
+    "appId": "com.gaozhi.web",
+    "productName": "稿纸网页",
+    "copyright": "稿纸网页",
+    "directories": {
+      "output": "../installer",
+      "buildResources": "."
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "ai.js",
+      "index.html",
+      "icon.png",
+      "icon.ico",
+      "package.json"
+    ],
+    "win": {
+      "target": [
+        "nsis"
+      ],
+      "icon": "icon.ico",
+      "executableName": "稿纸网页",
+      "artifactName": "稿纸网页-安装程序-${version}.${ext}",
+      "requestedExecutionLevel": "asInvoker"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "allowElevation": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "稿纸网页",
+      "uninstallDisplayName": "稿纸网页",
+      "installerIcon": "icon.ico",
+      "uninstallerIcon": "icon.ico",
+      "installerHeaderIcon": "icon.ico",
+      "deleteAppDataOnUninstall": false,
+      "displayLanguageSelector": false
+    }
+  }
+}

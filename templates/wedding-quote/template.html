@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="{{lang}}">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>{{siteTitle}}</title>
+<meta name="description" content="{{siteDescription}}">
+<meta name="theme-color" content="#f7f4ee">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{{siteTitle}}">
+<meta property="og:description" content="{{siteDescription}}">
+<meta property="og:image" content="{{share.image}}">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="assets/runtime.css">
+<link rel="stylesheet" href="assets/theme.css">
+</head>
+<body>
+
+<article class="poster">
+
+  <p class="tag">婚礼邀请</p>
+
+  {{#if quote}}
+  <blockquote class="say" data-reveal>{{quote|br}}</blockquote>
+  {{#if quoteTranslation}}<p class="trans">{{quoteTranslation}}</p>{{/if}}
+  {{else}}
+  <h1 class="say is-name">{{groom.name}} &amp; {{bride.name}}</h1>
+  {{/if}}
+
+  <div class="meta" data-reveal>
+    <div class="m-row">
+      <span class="mk">新人</span>
+      <span class="mv">{{groom.name}} · {{bride.name}}</span>
+    </div>
+    <div class="m-row">
+      <span class="mk">日期</span>
+      <span class="mv">{{#if dateText}}{{dateText}}{{else}}{{date}}{{/if}}{{#if lunarText}}（{{lunarText}}）{{/if}}</span>
+    </div>
+    <div class="m-row">
+      <span class="mk">时间</span>
+      <span class="mv">{{time}}</span>
+    </div>
+    <div class="m-row">
+      <span class="mk">地点</span>
+      <span class="mv">{{venue.name}}{{#if venue.hall}} · {{venue.hall}}{{/if}}</span>
+    </div>
+    {{#if venue.mapUrl}}
+    <a class="m-link" href="{{venue.mapUrl}}" target="_blank" rel="noopener">看路线</a>
+    {{/if}}
+  </div>
+
+  {{#if cover.photo}}
+  <figure class="shot" data-reveal>
+    <img src="{{cover.photo}}" alt="{{groom.name}} 与 {{bride.name}}">
+  </figure>
+  {{/if}}
+
+  {{#if invitation.body}}
+  <p class="word" data-reveal>{{invitation.body|br}}</p>
+  {{/if}}
+
+  {{#if secret.text}}
+  <p class="ps" data-reveal>附：{{secret.text}}</p>
+  {{/if}}
+
+    {{#each customSections}}
+  <section data-block="{{@index}}" class="add" data-reveal>
+    {{#if title}}<h2>{{title}}</h2>{{/if}}
+    {{#if body}}<p>{{body|br}}</p>{{/if}}
+    {{#if image}}<figure><img src="{{image}}" alt="{{imageAlt}}" data-lightbox></figure>{{/if}}
+  </section>
+  {{/each}}
+
+  <footer class="foot">
+    <span class="sign">{{#if footer.sign}}{{footer.sign}}{{else}}{{groom.name}} &amp; {{bride.name}}{{/if}}</span>
+    <span class="yr">{{derived.year}}</span>
+  </footer>
+</article>
+
+<script src="assets/runtime.js"></script>
+</body>
+</html>

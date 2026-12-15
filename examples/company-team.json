@@ -1,0 +1,85 @@
+{
+  "lang": "zh-CN",
+  "siteTitle": "南岭制茶｜五个人的茶山",
+  "siteDescription": "在海拔八百米的坡上做茶，一年只做春茶一季。",
+  "theme": {
+    "palette": "ink"
+  },
+  "share": {
+    "image": "media/company-biz-1.jpg"
+  },
+  "footer": {
+    "text": "当季售完即止，不做预售",
+    "sign": "南岭制茶"
+  },
+  "companyName": "南岭制茶",
+  "enName": "NANLING TEA",
+  "logo": "media/logo.svg",
+  "slogan": "一年只做\n一季春茶。",
+  "intro": "茶山在海拔八百米，二十亩老树，五个人的小队。\n三月采，四月做完，全年只卖这一季；卖完就等明年，不做拼配，不加香。",
+  "foundedYear": "2015",
+  "stats": [
+    {
+      "value": "20 亩",
+      "label": "老树茶园"
+    },
+    {
+      "value": "5 人",
+      "label": "采制小队"
+    },
+    {
+      "value": "1 季",
+      "label": "一年只做春茶"
+    }
+  ],
+  "businesses": [
+    {
+      "title": "采与制",
+      "desc": "手工采一芽两叶，当天摊晾，柴火杀青，两天内做完。",
+      "image": "media/gen-teahill.jpg"
+    },
+    {
+      "title": "小批次",
+      "desc": "每批 20 斤，编号、记日期和天气，出问题能追到哪一天。",
+      "image": "media/gen-workshop.jpg"
+    },
+    {
+      "title": "上山看茶",
+      "desc": "四月开放两周，可以来采半天，管一顿饭，住宿自理。",
+      "image": "media/gen-teahill.jpg"
+    }
+  ],
+  "milestones": [
+    {
+      "year": "2015",
+      "text": "接下外公留下的二十亩老树，第一年只做出 60 斤。"
+    },
+    {
+      "year": "2019",
+      "text": "改用柴火小锅杀青，产量降了三成，味道回来了。"
+    },
+    {
+      "year": "2025",
+      "text": "开始编号售卖，每批都能查到采摘那天。"
+    }
+  ],
+  "team": [
+    {
+      "name": "阿岩",
+      "role": "制茶、看火",
+      "photo": "media/gen-engineer.jpg"
+    },
+    {
+      "name": "陈禾",
+      "role": "采茶与分装",
+      "photo": "media/gen-bookseller.jpg"
+    }
+  ],
+  "contact": {
+    "address": "福建省某某县某某村 南岭 12 号",
+    "phone": "0000-0000000",
+    "email": "tea@nanling.example.com",
+    "hours": "全年接单，四月上山需预约",
+    "mapUrl": "https://uri.amap.com/search?keyword=%E8%8C%B6%E5%B1%B1"
+  }
+}

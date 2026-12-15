@@ -1,0 +1,120 @@
+{
+  "id": "portfolio-type",
+  "name": "字墙",
+  "category": "portfolio",
+  "version": "1.0.0",
+  "description": "姓名做成版面本身，作品用大标题排列、鼠标移上去才展开图：适合作品不多、想让名字先被记住的人",
+  "thumb": "thumb.svg",
+  "schema": "../../schema/portfolio.schema.json",
+  "engine": "1.0",
+  "sections": [
+    {
+      "id": "header",
+      "name": "姓名与简介",
+      "required": true,
+      "fields": [
+        "siteTitle",
+        "siteDescription",
+        "theme.palette",
+        "share.image",
+        "name",
+        "role",
+        "avatar",
+        "bio"
+      ]
+    },
+    {
+      "id": "works",
+      "name": "作品",
+      "required": true,
+      "fields": [
+        "works"
+      ]
+    },
+    {
+      "id": "services",
+      "name": "服务与报价",
+      "required": false,
+      "fields": [
+        "services"
+      ]
+    },
+    {
+      "id": "clients",
+      "name": "合作过",
+      "required": false,
+      "fields": [
+        "clients"
+      ]
+    },
+    {
+      "id": "contact",
+      "name": "联系",
+      "required": true,
+      "fields": [
+        "contact",
+        "social"
+      ]
+    },
+    {
+      "id": "footer",
+      "name": "页脚",
+      "required": false,
+      "fields": [
+        "footer.text",
+        "footer.sign"
+      ]
+    }
+  ],
+  "features": [
+    "reveal",
+    "lightbox",
+    "copy",
+    "top"
+  ],
+  "palettes": [
+    {
+      "id": "paper",
+      "name": "白纸电蓝",
+      "values": {
+        "--paper": "#fcfcfa",
+        "--paper-2": "#f0f0ec",
+        "--ink": "#0d0d0f",
+        "--ink-soft": "#4a4a50",
+        "--grey": "#8e8e96",
+        "--line": "#e3e3dd",
+        "--accent": "#1b2cff"
+      }
+    },
+    {
+      "id": "night",
+      "name": "夜墨荧光",
+      "values": {
+        "--paper": "#0d0d0f",
+        "--paper-2": "#17171a",
+        "--ink": "#f4f4f0",
+        "--ink-soft": "#b6b6bc",
+        "--grey": "#82828a",
+        "--line": "#2a2a2f",
+        "--accent": "#d6ff3f"
+      }
+    }
+  ],
+  "slots": {
+    "avatar": {
+      "ratio": "1:1",
+      "minWidth": 600,
+      "note": "头像，放方形裁切最好看"
+    },
+    "works[].cover": {
+      "ratio": "16:10",
+      "minWidth": 1600,
+      "note": "作品图，鼠标移上去才展开，横图最合适"
+    },
+    "share.image": {
+      "ratio": "1:1",
+      "minWidth": 600,
+      "note": "分享缩略图"
+    }
+  }
+}

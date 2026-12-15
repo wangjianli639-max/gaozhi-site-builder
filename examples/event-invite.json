@@ -1,0 +1,107 @@
+{
+  "lang": "zh-CN",
+  "siteTitle": "楼下市集｜换书 · 旧物 · 修东西",
+  "siteDescription": "小区中庭的一日市集：换书、旧物交换，还有一个修东西的摊位。",
+  "theme": {
+    "palette": "wine"
+  },
+  "share": {
+    "image": "media/event-poster.jpg"
+  },
+  "footer": {
+    "text": "5 月 16 日 10:00–17:00，不收门票",
+    "sign": "楼下市集"
+  },
+  "eventName": "楼下市集",
+  "subtitle": "带三本看过的书来，换一个下午",
+  "poster": "media/gen-granary.jpg",
+  "date": "2027-05-16",
+  "time": "10:00",
+  "organizer": "某某小区业委会 × 拾光食堂",
+  "venue": {
+    "name": "小区中庭",
+    "hall": "梧桐树下",
+    "address": "上海市某某区某某路 12 号",
+    "mapUrl": "https://uri.amap.com/search?keyword=%E5%B0%8F%E5%8C%BA"
+  },
+  "highlights": [
+    {
+      "title": "换书不换钱",
+      "desc": "一本书换一本书，同一本书最多换三次，换完进公共书架。"
+    },
+    {
+      "title": "修东西",
+      "desc": "两位师傅带工具来，台灯、风扇、雨伞、裤子拉链，能修就修，不收工钱。"
+    },
+    {
+      "title": "孩子的地盘",
+      "desc": "中庭一侧铺地垫，有旧积木和粉笔，家长可以放手逛半小时。"
+    }
+  ],
+  "agenda": [
+    {
+      "time": "10:00",
+      "title": "摆摊、登记换书",
+      "speaker": "志愿者"
+    },
+    {
+      "time": "11:00",
+      "title": "修东西开摊",
+      "speaker": "王师傅 / 老李"
+    },
+    {
+      "time": "14:00",
+      "title": "小孩讲书（每人 3 分钟）",
+      "speaker": "现场报名"
+    },
+    {
+      "time": "16:00",
+      "title": "剩余旧物统一捐出",
+      "speaker": "业委会"
+    }
+  ],
+  "speakers": [
+    {
+      "name": "王师傅",
+      "role": "修电器 30 年",
+      "photo": "media/person-zhao.jpg"
+    },
+    {
+      "name": "阿岚",
+      "role": "市集协调",
+      "photo": "media/person-lin.jpg"
+    }
+  ],
+  "tickets": [
+    {
+      "name": "免费入场",
+      "price": "¥0",
+      "note": "带一本书或一件旧物即可换摊位号"
+    },
+    {
+      "name": "摊位（1.2m 桌）",
+      "price": "¥20",
+      "note": "限 24 个，含一张桌布"
+    }
+  ],
+  "registerUrl": "https://example.com/market",
+  "faq": [
+    {
+      "q": "没有书能来吗？",
+      "a": "能，逛和修东西都不需要交换。"
+    },
+    {
+      "q": "下雨怎么办？",
+      "a": "移到地下车库入口，日期不变。"
+    }
+  ],
+  "customSections": [
+    {
+      "title": "怎么找到中庭",
+      "kicker": "位置",
+      "body": "12 号楼与 14 号楼之间，从南门进来直走 60 米，看见梧桐树就是。",
+      "image": "media/gen-granary.jpg",
+      "imageAlt": "小区中庭的树"
+    }
+  ]
+}

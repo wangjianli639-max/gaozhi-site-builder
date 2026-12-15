@@ -1,0 +1,59 @@
+/* 机构展示页：深色底、卡片化，靠数字和图片建立信任 */
+:root{
+  --paper:#14171a; --paper-2:#1c2024; --ink:#eef1f2; --ink-soft:#b9c0c6;
+  --grey:#838b93; --line:#2b3036; --accent:#7fb69b;
+  --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;
+}
+body{background:var(--paper);color:var(--ink);font-family:var(--sans);line-height:1.8;font-size:15px}
+.page{max-width:920px;margin:0 auto;padding:64px 24px calc(48px + env(safe-area-inset-bottom))}
+img{width:100%;object-fit:cover}
+
+.hero{text-align:center;padding-bottom:48px}
+.logo{width:auto;max-width:140px;max-height:56px;margin:0 auto 22px}
+h1{margin:0;font-size:clamp(28px,7vw,44px);font-weight:600;letter-spacing:.1em}
+.en{margin:6px 0 0;font-size:11px;letter-spacing:.34em;color:var(--grey);text-transform:uppercase}
+.slogan{margin:22px 0 0;font-size:18px;color:var(--accent);letter-spacing:.08em}
+.intro{margin:14px auto 0;max-width:36em;font-size:14px;color:var(--ink-soft)}
+.since{margin:14px 0 0;font-size:12px;letter-spacing:.3em;color:var(--grey)}
+
+section{margin-top:64px}
+h2{margin:0 0 26px;font-size:12px;font-weight:600;letter-spacing:.34em;color:var(--accent);text-transform:uppercase;text-align:center}
+
+.stats ul{list-style:none;margin:0;padding:26px 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:20px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);text-align:center}
+.stats .v{display:block;font-size:clamp(26px,6vw,36px);font-weight:600;color:var(--accent)}
+.stats .l{display:block;margin-top:4px;font-size:12px;color:var(--grey);letter-spacing:.14em}
+
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.grid article{background:var(--paper-2);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.grid figure{margin:0}
+.grid figure img{aspect-ratio:4/3}
+.grid .txt{padding:20px 22px 24px}
+.grid .no{font-size:11px;color:var(--accent);letter-spacing:.2em}
+.grid h3{margin:4px 0 0;font-size:17px;font-weight:600}
+.grid p{margin:8px 0 0;font-size:13px;color:var(--ink-soft)}
+
+.people{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:22px;text-align:center}
+.person img{width:104px;height:104px;margin:0 auto 10px;border-radius:50%;object-fit:cover;border:1px solid var(--line)}
+.person .n{display:block;font-size:15px;font-weight:500}
+.person .r{display:block;font-size:12px;color:var(--grey)}
+
+.reach{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:8px 24px;font-size:14px}
+.reach button,.reach a{border:0;background:none;padding:0;font-size:14px;color:var(--ink);cursor:pointer;text-decoration:none;border-bottom:1px solid var(--line)}
+.reach button:hover,.reach a:hover{color:var(--accent);border-bottom-color:var(--accent)}
+.reach .plain{color:var(--ink-soft)}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 24px;border:1px solid var(--accent);color:var(--accent);font-size:13px;letter-spacing:.16em;text-decoration:none;border-radius:4px}
+.custom .sub{margin:-16px 0 16px;text-align:center;font-size:12px;letter-spacing:.3em;color:var(--grey)}
+.custom .fig{margin:0 0 14px}
+.custom .body{font-size:14px;color:var(--ink-soft)}
+.custom .shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:8px;margin:12px 0}
+.custom .shots img{aspect-ratio:1/1;border-radius:8px}
+
+.foot{margin-top:64px;padding-top:18px;border-top:1px solid var(--line);font-size:12px;color:var(--grey);text-align:center}
+.foot .sign{margin-top:4px;letter-spacing:.2em}
+.to-top{color:var(--ink);background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.2)}
+
+@media(max-width:620px){
+  .grid{grid-template-columns:1fr}
+  .page{padding-top:44px}
+}

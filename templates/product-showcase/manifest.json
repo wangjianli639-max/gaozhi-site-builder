@@ -1,0 +1,143 @@
+{
+  "id": "product-showcase",
+  "name": "商品陈列",
+  "category": "product",
+  "version": "1.1.0",
+  "description": "顶部购买条 + 左图右文首屏 + 卖点编号 + 规格表 + 结尾悬浮购买条：像一张商品详情页",
+  "thumb": "thumb.svg",
+  "schema": "../../schema/product.schema.json",
+  "engine": "1.0",
+  "sections": [
+    {
+      "id": "header",
+      "name": "首屏",
+      "required": true,
+      "fields": [
+        "siteTitle",
+        "siteDescription",
+        "theme.palette",
+        "share.image",
+        "productName",
+        "tagline",
+        "heroImage",
+        "price",
+        "buyUrl"
+      ]
+    },
+    {
+      "id": "points",
+      "name": "卖点",
+      "required": true,
+      "fields": [
+        "sellingPoints"
+      ]
+    },
+    {
+      "id": "gallery",
+      "name": "细节图集",
+      "required": false,
+      "fields": [
+        "gallery"
+      ]
+    },
+    {
+      "id": "specs",
+      "name": "规格参数",
+      "required": false,
+      "fields": [
+        "specs"
+      ]
+    },
+    {
+      "id": "scenarios",
+      "name": "使用场景",
+      "required": false,
+      "fields": [
+        "scenarios"
+      ]
+    },
+    {
+      "id": "faq",
+      "name": "常见问题",
+      "required": false,
+      "fields": [
+        "faq"
+      ]
+    },
+    {
+      "id": "contact",
+      "name": "售后与咨询",
+      "required": false,
+      "fields": [
+        "contact"
+      ]
+    },
+    {
+      "id": "footer",
+      "name": "页脚",
+      "required": false,
+      "fields": [
+        "footer.text",
+        "footer.sign"
+      ]
+    }
+  ],
+  "features": [
+    "reveal",
+    "lightbox",
+    "copy",
+    "top"
+  ],
+  "palettes": [
+    {
+      "id": "paper",
+      "name": "岩灰",
+      "values": {
+        "--paper": "#fbfaf7",
+        "--paper-2": "#f1efe9",
+        "--ink": "#16171a",
+        "--ink-soft": "#53555b",
+        "--grey": "#8b8c91",
+        "--line": "#e2e0d9",
+        "--accent": "#1d4ed8",
+        "--accent-ink": "#ffffff"
+      }
+    },
+    {
+      "id": "night",
+      "name": "夜场",
+      "values": {
+        "--paper": "#131417",
+        "--paper-2": "#1b1d22",
+        "--ink": "#f3f2ef",
+        "--ink-soft": "#b9bbc2",
+        "--grey": "#8b8c91",
+        "--line": "#2b2e35",
+        "--accent": "#f0a33c",
+        "--accent-ink": "#1a1305"
+      }
+    }
+  ],
+  "slots": {
+    "heroImage": {
+      "ratio": "4:3",
+      "minWidth": 1400,
+      "note": "产品主图"
+    },
+    "gallery[].src": {
+      "ratio": "4:3",
+      "minWidth": 1200,
+      "note": "细节图，横向滑动展示"
+    },
+    "scenarios[].image": {
+      "ratio": "4:3",
+      "minWidth": 1200,
+      "note": "场景图"
+    },
+    "share.image": {
+      "ratio": "1:1",
+      "minWidth": 600,
+      "note": "分享缩略图"
+    }
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "id": "portfolio-fullscreen",
+  "name": "全幅作品集",
+  "category": "portfolio",
+  "version": "1.1.0",
+  "description": "深色首屏 + 一屏一个大图的作品流：适合摄影师、设计师、手作者，图片就是主角",
+  "thumb": "thumb.svg",
+  "schema": "../../schema/portfolio.schema.json",
+  "engine": "1.0",
+  "sections": [
+    {
+      "id": "hero",
+      "name": "首屏",
+      "required": true,
+      "fields": ["siteTitle", "siteDescription", "name", "role", "avatar", "bio", "theme.palette", "share.image"]
+    },
+    {
+      "id": "works",
+      "name": "作品",
+      "required": true,
+      "fields": ["works"]
+    },
+    {
+      "id": "services",
+      "name": "服务与报价",
+      "required": false,
+      "fields": ["services"]
+    },
+    {
+      "id": "contact",
+      "name": "联系与页脚",
+      "required": true,
+      "fields": ["contact", "social", "footer.text", "footer.sign"]
+    }
+  ],
+  "features": ["reveal", "lightbox", "copy", "top"],
+  "palettes": [
+    {
+      "id": "paper",
+      "name": "炭黑暖白",
+      "values": {
+        "--paper": "#131211",
+        "--paper-2": "#1c1a18",
+        "--ink": "#f2efe9",
+        "--ink-soft": "#c3bdb2",
+        "--grey": "#8d877c",
+        "--line": "#2e2b27",
+        "--accent": "#d8a25c"
+      }
+    },
+    {
+      "id": "mist",
+      "name": "雾白",
+      "values": {
+        "--paper": "#f6f5f2",
+        "--paper-2": "#ffffff",
+        "--ink": "#191816",
+        "--ink-soft": "#57534c",
+        "--grey": "#8f8a80",
+        "--line": "#e3e0d8",
+        "--accent": "#b5622f"
+      }
+    }
+  ],
+  "slots": {
+    "avatar": { "ratio": "1:1", "minWidth": 720, "note": "头像，圆形裁切" },
+    "works[].cover": { "ratio": "auto", "minWidth": 1440, "note": "作品图，横图效果最好" },
+    "share.image": { "ratio": "1:1", "minWidth": 600, "note": "分享缩略图" }
+  }
+}

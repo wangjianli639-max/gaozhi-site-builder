@@ -1,0 +1,90 @@
+{
+  "lang": "zh-CN",
+  "siteTitle": "尺间建筑｜小尺度改造",
+  "siteDescription": "做住宅改造与小型公共空间，先量地，再画图。",
+  "theme": {
+    "palette": "paper"
+  },
+  "share": {
+    "image": "media/company-biz-1.jpg"
+  },
+  "footer": {
+    "text": "周三下午开放看现场，需提前预约",
+    "sign": "尺间建筑"
+  },
+  "companyName": "尺间建筑",
+  "enName": "CHIJIAN ARCHITECTS",
+  "logo": "media/logo.svg",
+  "slogan": "先量地，\n再画图。",
+  "intro": "一间十二人的小事务所，专做 200㎡ 以下的改造：老房子、街角小店、社区里的一间活动室。\n我们习惯先去看现场三次，再动笔画第一根线。",
+  "foundedYear": "2016",
+  "stats": [
+    {
+      "value": "9 年",
+      "label": "事务所年数"
+    },
+    {
+      "value": "46",
+      "label": "落地项目"
+    },
+    {
+      "value": "12 人",
+      "label": "建筑师与绘图"
+    }
+  ],
+  "businesses": [
+    {
+      "title": "住宅改造",
+      "desc": "老房翻新、户型重组、加建。平均工期 4–7 个月，从测绘到软装一起盯。",
+      "image": "media/company-biz-1.jpg"
+    },
+    {
+      "title": "小型公共空间",
+      "desc": "社区活动室、街角书店、微型展厅。面积不大，但要把人流、采光和维护都算进去。",
+      "image": "media/company-biz-2.jpg"
+    },
+    {
+      "title": "室内与家具",
+      "desc": "固定家具与活动家具一起设计，减少现场改尺寸的返工。",
+      "image": "media/company-biz-3.jpg"
+    }
+  ],
+  "milestones": [
+    {
+      "year": "2016",
+      "text": "三个人在法租界一间亭子间里成立，第一个项目是 38㎡ 的阁楼。"
+    },
+    {
+      "year": "2019",
+      "text": "完成第一个社区活动室，业主是街道办。"
+    },
+    {
+      "year": "2022",
+      "text": "团队扩到八人，开始接外地项目。"
+    },
+    {
+      "year": "2025",
+      "text": "搬进现在的办公室，一层做工作室，二层做材料库。"
+    }
+  ],
+  "team": [
+    {
+      "name": "赵行",
+      "role": "主持建筑师",
+      "photo": "media/person-zhao.jpg"
+    },
+    {
+      "name": "林可",
+      "role": "项目建筑师",
+      "photo": "media/person-lin.jpg"
+    }
+  ],
+  "contact": {
+    "address": "上海市徐汇区某某路 27 号 2 层",
+    "phone": "021-0000-0000",
+    "email": "hello@chijian.example.com",
+    "hours": "周一至周六 9:00 — 18:00",
+    "mapUrl": "https://uri.amap.com/search?keyword=%E4%B8%8A%E6%B5%B7%E5%B8%82%E5%BE%90%E6%B1%87%E5%8C%BA",
+    "wechat": "chijian_arch"
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "id": "event-program",
+  "name": "节目册",
+  "category": "event",
+  "version": "1.0.0",
+  "description": "720px 单栏小册子：时间轴节目单、虚线票根、可折叠问答，适合有明确时刻表的戏剧节、工作坊、一日活动",
+  "thumb": "thumb.svg",
+  "schema": "../../schema/event.schema.json",
+  "engine": "1.0",
+  "sections": [
+    {
+      "id": "header",
+      "name": "活动与时间",
+      "required": true,
+      "fields": [
+        "siteTitle",
+        "siteDescription",
+        "theme.palette",
+        "share.image",
+        "eventName",
+        "subtitle",
+        "date",
+        "time",
+        "organizer",
+        "venue.name",
+        "venue.hall"
+      ]
+    },
+    {
+      "id": "agenda",
+      "name": "节目单",
+      "required": true,
+      "fields": ["agenda"]
+    },
+    {
+      "id": "highlights",
+      "name": "说明",
+      "required": false,
+      "fields": ["highlights"]
+    },
+    {
+      "id": "tickets",
+      "name": "票务",
+      "required": false,
+      "fields": ["tickets", "registerUrl"]
+    },
+    {
+      "id": "speakers",
+      "name": "在场的人",
+      "required": false,
+      "fields": ["speakers"]
+    },
+    {
+      "id": "faq",
+      "name": "问答",
+      "required": false,
+      "fields": ["faq"]
+    },
+    {
+      "id": "venue",
+      "name": "地址",
+      "required": false,
+      "fields": ["venue.address", "venue.mapUrl"]
+    },
+    {
+      "id": "custom",
+      "name": "自定义区块",
+      "required": false,
+      "fields": ["customSections"]
+    },
+    {
+      "id": "footer",
+      "name": "页脚",
+      "required": false,
+      "fields": ["footer.text", "footer.sign"]
+    }
+  ],
+  "features": ["reveal", "lightbox"],
+  "palettes": [
+    {
+      "id": "paper",
+      "name": "节目单米纸",
+      "values": {
+        "--paper": "#f5f2ea",
+        "--paper-2": "#efeade",
+        "--ink": "#17150f",
+        "--ink-soft": "#4b4740",
+        "--grey": "#8b8577",
+        "--line": "#dcd5c4",
+        "--accent": "#6d3b8e"
+      }
+    },
+    {
+      "id": "night",
+      "name": "夜场",
+      "values": {
+        "--paper": "#131210",
+        "--paper-2": "#1c1a17",
+        "--ink": "#efe9da",
+        "--ink-soft": "#b6ae9c",
+        "--grey": "#7e786a",
+        "--line": "#2e2b25",
+        "--accent": "#b791f0"
+      }
+    }
+  ],
+  "slots": {
+    "poster": {
+      "ratio": "3:4",
+      "minWidth": 900,
+      "note": "活动海报，竖版"
+    },
+    "speakers[].photo": {
+      "ratio": "1:1",
+      "minWidth": 600,
+      "note": "讲者照片，方图，会做黑白处理"
+    },
+    "customSections[].image": {
+      "ratio": "16:9",
+      "minWidth": 1200,
+      "note": "自定义区块配图，横版"
+    },
+    "share.image": {
+      "ratio": "1.91:1",
+      "minWidth": 1200,
+      "note": "分享缩略图"
+    }
+  }
+}

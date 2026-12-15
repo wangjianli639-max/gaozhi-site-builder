@@ -1,0 +1,77 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "product.schema.json",
+  "title": "产品介绍",
+  "type": "object",
+  "properties": {
+    "lang": { "type": "string" },
+    "siteTitle": { "type": "string", "maxLength": 40 },
+    "siteDescription": { "type": "string", "maxLength": 80 },
+    "theme": { "$ref": "common.schema.json#/$defs/theme" },
+    "share": { "$ref": "common.schema.json#/$defs/share" },
+    "footer": { "$ref": "common.schema.json#/$defs/footer" },
+    "hiddenSections": { "$ref": "common.schema.json#/$defs/hiddenSections" },
+    "customSections": { "$ref": "common.schema.json#/$defs/customSections" },
+
+    "productName": { "type": "string", "maxLength": 40 },
+    "tagline": { "type": "string", "maxLength": 60 },
+    "heroImage": { "$ref": "common.schema.json#/$defs/image" },
+    "gallery": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "src": { "$ref": "common.schema.json#/$defs/image" },
+          "alt": { "type": "string", "maxLength": 40 }
+        },
+        "required": ["src"]
+      }
+    },
+    "sellingPoints": {
+      "type": "array",
+      "maxItems": 6,
+      "items": {
+        "type": "object",
+        "properties": {
+          "title": { "type": "string", "maxLength": 24 },
+          "desc": { "type": "string", "maxLength": 200 }
+        },
+        "required": ["title", "desc"]
+      }
+    },
+    "specs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "label": { "type": "string", "maxLength": 20 },
+          "value": { "type": "string", "maxLength": 60 }
+        },
+        "required": ["label", "value"]
+      }
+    },
+    "scenarios": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "title": { "type": "string", "maxLength": 24 },
+          "desc": { "type": "string", "maxLength": 200 },
+          "image": { "$ref": "common.schema.json#/$defs/image" }
+        },
+        "required": ["title", "desc"]
+      }
+    },
+    "price": {
+      "type": "object",
+      "properties": {
+        "amount": { "type": "string", "maxLength": 20 },
+        "note": { "type": "string", "maxLength": 40 }
+      }
+    },
+    "buyUrl": { "$ref": "common.schema.json#/$defs/url" },
+    "faq": { "$ref": "common.schema.json#/$defs/faq" },
+    "contact": { "$ref": "common.schema.json#/$defs/contact" }
+  },
+  "required": ["siteTitle", "siteDescription", "productName", "tagline", "heroImage", "sellingPoints"]
+}

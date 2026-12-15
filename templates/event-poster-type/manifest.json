@@ -1,0 +1,131 @@
+{
+  "id": "event-poster-type",
+  "name": "斜排海报",
+  "category": "event",
+  "version": "1.0.0",
+  "description": "暗底巨字加一条斜切过去的日期带，流程按时间码成清单：像一张能滚动的海报",
+  "thumb": "thumb.svg",
+  "schema": "../../schema/event.schema.json",
+  "engine": "1.0",
+  "sections": [
+    {
+      "id": "header",
+      "name": "活动信息",
+      "required": true,
+      "fields": [
+        "siteTitle",
+        "siteDescription",
+        "theme.palette",
+        "share.image",
+        "eventName",
+        "subtitle",
+        "organizer",
+        "poster",
+        "date",
+        "time",
+        "venue"
+      ]
+    },
+    {
+      "id": "highlights",
+      "name": "看点",
+      "required": false,
+      "fields": [
+        "highlights"
+      ]
+    },
+    {
+      "id": "agenda",
+      "name": "流程",
+      "required": true,
+      "fields": [
+        "agenda"
+      ]
+    },
+    {
+      "id": "speakers",
+      "name": "讲者",
+      "required": false,
+      "fields": [
+        "speakers"
+      ]
+    },
+    {
+      "id": "tickets",
+      "name": "票种",
+      "required": false,
+      "fields": [
+        "tickets",
+        "registerUrl"
+      ]
+    },
+    {
+      "id": "faq",
+      "name": "常见问题",
+      "required": false,
+      "fields": [
+        "faq"
+      ]
+    },
+    {
+      "id": "footer",
+      "name": "页脚",
+      "required": false,
+      "fields": [
+        "footer.text",
+        "footer.sign"
+      ]
+    }
+  ],
+  "features": [
+    "reveal",
+    "lightbox",
+    "copy",
+    "top"
+  ],
+  "palettes": [
+    {
+      "id": "paper",
+      "name": "夜红海报",
+      "values": {
+        "--paper": "#14100f",
+        "--paper-2": "#1e1917",
+        "--ink": "#f6efe7",
+        "--ink-soft": "#c2b6aa",
+        "--grey": "#8d8175",
+        "--line": "#332b26",
+        "--accent": "#e8402a"
+      }
+    },
+    {
+      "id": "slate",
+      "name": "纸白海报",
+      "values": {
+        "--paper": "#f7f5f0",
+        "--paper-2": "#eae6dc",
+        "--ink": "#16130f",
+        "--ink-soft": "#56504a",
+        "--grey": "#8b8378",
+        "--line": "#ddd7ca",
+        "--accent": "#c8341f"
+      }
+    }
+  ],
+  "slots": {
+    "poster": {
+      "ratio": "16:9",
+      "minWidth": 1800,
+      "note": "活动主视觉，横版大图"
+    },
+    "speakers[].photo": {
+      "ratio": "3:4",
+      "minWidth": 600,
+      "note": "讲者照片，竖版半身"
+    },
+    "share.image": {
+      "ratio": "1.91:1",
+      "minWidth": 1200,
+      "note": "分享缩略图"
+    }
+  }
+}

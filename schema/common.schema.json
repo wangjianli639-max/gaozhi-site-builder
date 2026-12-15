@@ -1,0 +1,167 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "common.schema.json",
+  "title": "通用字段",
+  "type": "object",
+  "properties": {
+    "lang": { "type": "string", "default": "zh-CN" },
+    "siteTitle": { "type": "string", "maxLength": 40, "description": "浏览器标题与分享标题" },
+    "siteDescription": { "type": "string", "maxLength": 80, "description": "分享描述" },
+    "theme": {
+      "type": "object",
+      "properties": {
+        "palette": { "type": "string", "description": "配色 id，取自模板 manifest.palettes" }
+      }
+    },
+    "share": {
+      "type": "object",
+      "properties": {
+        "title": { "type": "string", "maxLength": 40 },
+        "description": { "type": "string", "maxLength": 80 },
+        "image": { "$ref": "#/$defs/image" }
+      }
+    },
+    "footer": {
+      "type": "object",
+      "properties": {
+        "text": { "type": "string", "maxLength": 60 },
+        "sign": { "type": "string", "maxLength": 40 }
+      }
+    },
+    "hiddenSections": { "$ref": "#/$defs/hiddenSections" },
+    "customSections": { "$ref": "#/$defs/customSections" }
+  },
+  "required": ["siteTitle", "siteDescription"],
+  "$defs": {
+    "hiddenSections": {
+      "type": "array",
+      "maxItems": 20,
+      "items": { "type": "string", "maxLength": 40 },
+      "description": "要隐藏的区块 id，取自模板 manifest.sections[].id（必填区块不可隐藏）"
+    },
+    "customSections": {
+      "type": "array",
+      "maxItems": 12,
+      "description": "用户自己加的区块：标题 + 文案 + 图片，渲染在页脚之前",
+      "items": {
+        "type": "object",
+        "properties": {
+          "title": { "type": "string", "maxLength": 30 },
+          "kicker": { "type": "string", "maxLength": 40 },
+          "body": { "$ref": "#/$defs/text" },
+          "image": { "$ref": "#/$defs/image" },
+          "imageAlt": { "type": "string", "maxLength": 40 },
+          "images": {
+            "type": "array",
+            "maxItems": 12,
+            "items": { "$ref": "#/$defs/image" }
+          },
+          "buttonLabel": { "type": "string", "maxLength": 16 },
+          "buttonUrl": { "$ref": "#/$defs/url" }
+        },
+        "required": ["title"]
+      }
+    },
+    "theme": {
+      "type": "object",
+      "properties": {
+        "palette": { "type": "string", "description": "配色 id，取自模板 manifest.palettes" }
+      }
+    },
+    "share": {
+      "type": "object",
+      "properties": {
+        "title": { "type": "string", "maxLength": 40 },
+        "description": { "type": "string", "maxLength": 80 },
+        "image": { "$ref": "#/$defs/image" }
+      }
+    },
+    "footer": {
+      "type": "object",
+      "properties": {
+        "text": { "type": "string", "maxLength": 60 },
+        "sign": { "type": "string", "maxLength": 40 }
+      }
+    },
+    "image": {
+      "type": "string",
+      "pattern": "\\.(jpe?g|png|webp|gif|svg)$",
+      "description": "本地相对路径或 https 链接"
+    },
+    "video": {
+      "type": "string",
+      "pattern": "\\.(mp4|webm)$"
+    },
+    "audio": {
+      "type": "string",
+      "pattern": "\\.(mp3|m4a|wav)$"
+    },
+    "url": { "type": "string", "pattern": "^https?://" },
+    "date": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+    "time": { "type": "string", "pattern": "^\\d{2}:\\d{2}$" },
+    "text": { "type": "string", "maxLength": 600, "description": "换行写 \\n，不允许 HTML" },
+    "venue": {
+      "type": "object",
+      "properties": {
+        "name": { "type": "string", "maxLength": 40 },
+        "hall": { "type": "string", "maxLength": 30 },
+        "address": { "type": "string", "maxLength": 80 },
+        "mapUrl": { "$ref": "#/$defs/url" },
+        "shuttle": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "label": { "type": "string", "maxLength": 20 },
+              "time": { "type": "string", "maxLength": 20 },
+              "note": { "type": "string", "maxLength": 40 }
+            },
+            "required": ["label", "time"]
+          }
+        }
+      },
+      "required": ["name", "address"]
+    },
+    "contact": {
+      "type": "object",
+      "properties": {
+        "phone": { "type": "string", "maxLength": 30 },
+        "email": { "type": "string", "maxLength": 60 },
+        "city": { "type": "string", "maxLength": 20 },
+        "wechat": { "type": "string", "maxLength": 40 },
+        "address": { "type": "string", "maxLength": 80 },
+        "hours": { "type": "string", "maxLength": 40 },
+        "mapUrl": { "$ref": "#/$defs/url" }
+      }
+    },
+    "link": {
+      "type": "object",
+      "properties": {
+        "label": { "type": "string", "maxLength": 24 },
+        "url": { "$ref": "#/$defs/url" }
+      },
+      "required": ["label", "url"]
+    },
+    "faq": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "q": { "type": "string", "maxLength": 60 },
+          "a": { "$ref": "#/$defs/text" }
+        },
+        "required": ["q", "a"]
+      }
+    },
+    "person": {
+      "type": "object",
+      "properties": {
+        "name": { "type": "string", "maxLength": 20 },
+        "enName": { "type": "string", "maxLength": 40 },
+        "photo": { "$ref": "#/$defs/image" },
+        "tags": { "type": "array", "items": { "type": "string", "maxLength": 20 }, "maxItems": 6 }
+      },
+      "required": ["name"]
+    }
+  }
+}

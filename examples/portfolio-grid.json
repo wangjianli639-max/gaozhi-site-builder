@@ -1,0 +1,105 @@
+{
+  "lang": "zh-CN",
+  "siteTitle": "何岸｜平面设计",
+  "siteDescription": "做海报、书籍和展览视觉，一年接六到八单。",
+  "theme": {
+    "palette": "ink"
+  },
+  "share": {
+    "image": "media/portfolio-work-1.jpg"
+  },
+  "footer": {
+    "text": "接单前先看完整文字稿",
+    "sign": "何岸"
+  },
+  "name": "何岸",
+  "role": "平面设计师 · 海报与书",
+  "avatar": "media/portfolio-avatar.jpg",
+  "bio": "在上海做平面设计第九年，主要给美术馆、出版社和小剧场做视觉。\n习惯先看完所有文字再动版式，一张海报通常改到第七版才定。",
+  "works": [
+    {
+      "title": "《夜班》剧场季海报",
+      "cover": "media/gen-poster-wall.jpg",
+      "summary": "为一个小剧场做的六场演出主视觉，只用了一种字重和一个专色。",
+      "tags": [
+        "海报",
+        "剧场"
+      ],
+      "year": "2026",
+      "link": "https://example.com/works/nightshift",
+      "detail": [
+        "六张一套，可单独张贴",
+        "丝网印刷，100 张编号"
+      ]
+    },
+    {
+      "title": "《字与人》展览视觉",
+      "cover": "media/gen-type-sheet.jpg",
+      "summary": "中文字体展的导视与图录，墙面字号按 3 米和 30 厘米两种距离分别定。",
+      "tags": [
+        "展览",
+        "导视"
+      ],
+      "year": "2025",
+      "link": "https://example.com/works/type",
+      "detail": [
+        "导视 42 处，图录 168 页",
+        "图录用 100g 轻型纸，能平摊"
+      ]
+    },
+    {
+      "title": "《折页》杂志改版",
+      "cover": "media/gen-bookstore.jpg",
+      "summary": "一本文学季刊的整体改版，把三栏改成两栏，行距加大到 1.8。",
+      "tags": [
+        "书籍",
+        "版式"
+      ],
+      "year": "2024",
+      "link": "https://example.com/works/fold",
+      "detail": [
+        "改版后单期印量涨了 40%",
+        "建立了一套 12 页的版式规则"
+      ]
+    }
+  ],
+  "services": [
+    {
+      "title": "单张海报",
+      "desc": "含两轮修改，交付印刷文件",
+      "price": "¥4,000 起"
+    },
+    {
+      "title": "书籍 / 图录版式",
+      "desc": "按页计价，含印厂跟单",
+      "price": "¥120 / 页"
+    },
+    {
+      "title": "展览视觉",
+      "desc": "主视觉 + 导视 + 图录一套",
+      "price": "¥30,000 起"
+    }
+  ],
+  "clients": [
+    "某某美术馆",
+    "某某剧场",
+    "某某文学季刊",
+    "某某书店"
+  ],
+  "contact": {
+    "phone": "138-0000-0000",
+    "email": "hean@example.com",
+    "city": "上海",
+    "wechat": "hean_type"
+  },
+  "social": [
+    {
+      "label": "Behance",
+      "url": "https://example.com/behance"
+    },
+    {
+      "label": "小红书",
+      "url": "https://example.com/xhs"
+    }
+  ]
+}

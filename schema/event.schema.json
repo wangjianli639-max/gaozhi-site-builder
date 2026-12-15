@@ -1,0 +1,75 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "event.schema.json",
+  "title": "活动海报/报名页",
+  "type": "object",
+  "properties": {
+    "lang": { "type": "string" },
+    "siteTitle": { "type": "string", "maxLength": 40 },
+    "siteDescription": { "type": "string", "maxLength": 80 },
+    "theme": { "$ref": "common.schema.json#/$defs/theme" },
+    "share": { "$ref": "common.schema.json#/$defs/share" },
+    "footer": { "$ref": "common.schema.json#/$defs/footer" },
+    "hiddenSections": { "$ref": "common.schema.json#/$defs/hiddenSections" },
+    "customSections": { "$ref": "common.schema.json#/$defs/customSections" },
+
+    "eventName": { "type": "string", "maxLength": 40 },
+    "subtitle": { "type": "string", "maxLength": 60 },
+    "poster": { "$ref": "common.schema.json#/$defs/image" },
+    "date": { "$ref": "common.schema.json#/$defs/date" },
+    "time": { "$ref": "common.schema.json#/$defs/time" },
+    "venue": { "$ref": "common.schema.json#/$defs/venue" },
+    "organizer": { "type": "string", "maxLength": 40 },
+    "highlights": {
+      "type": "array",
+      "maxItems": 6,
+      "items": {
+        "type": "object",
+        "properties": {
+          "title": { "type": "string", "maxLength": 24 },
+          "desc": { "type": "string", "maxLength": 200 }
+        },
+        "required": ["title", "desc"]
+      }
+    },
+    "agenda": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "time": { "type": "string", "maxLength": 10 },
+          "title": { "type": "string", "maxLength": 40 },
+          "speaker": { "type": "string", "maxLength": 30 }
+        },
+        "required": ["time", "title"]
+      }
+    },
+    "speakers": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": { "type": "string", "maxLength": 20 },
+          "role": { "type": "string", "maxLength": 30 },
+          "photo": { "$ref": "common.schema.json#/$defs/image" }
+        },
+        "required": ["name", "role"]
+      }
+    },
+    "tickets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": { "type": "string", "maxLength": 20 },
+          "price": { "type": "string", "maxLength": 20 },
+          "note": { "type": "string", "maxLength": 40 }
+        },
+        "required": ["name", "price"]
+      }
+    },
+    "registerUrl": { "$ref": "common.schema.json#/$defs/url" },
+    "faq": { "$ref": "common.schema.json#/$defs/faq" }
+  },
+  "required": ["siteTitle", "siteDescription", "eventName", "poster", "date", "time", "venue", "agenda"]
+}

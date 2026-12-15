@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="800" viewBox="0 0 600 800">
+  <rect width="600" height="800" fill="#faf9f6"/>
+  <rect x="0.5" y="0.5" width="599" height="799" fill="none" stroke="#e0ddd3"/>
+<text x="50%" y="50%" font-family="sans-serif" font-size="40" fill="#16181c" text-anchor="middle">条目册</text>
+  <rect x="0" y="756" width="600" height="44" fill="#f0eee7"/>
+  <text x="56" y="783" font-family="sans-serif" font-size="17" font-weight="600" fill="#16181c">条目册</text>
+  <text x="544" y="783" font-family="monospace" font-size="12" fill="#82868d" text-anchor="end">company-index</text>
+</svg>

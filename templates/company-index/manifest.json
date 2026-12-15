@@ -1,0 +1,30 @@
+{
+  "id": "company-index",
+  "name": "条目册",
+  "category": "company",
+  "version": "1.0.0",
+  "description": "左侧固定索引栏，右侧业务做成可展开的折叠条目：一页能塞很多信息，读者自己决定看多深",
+  "thumb": "thumb.svg",
+  "schema": "../../schema/company.schema.json",
+  "engine": "1.0",
+  "sections": [
+    { "id": "header", "name": "品牌与自述", "required": true, "fields": ["siteTitle", "siteDescription", "theme.palette", "share.image", "companyName", "enName", "foundedYear", "slogan", "intro"] },
+    { "id": "stats", "name": "数字", "required": false, "fields": ["stats"] },
+    { "id": "businesses", "name": "业务（折叠条目）", "required": true, "fields": ["businesses"] },
+    { "id": "milestones", "name": "历程", "required": false, "fields": ["milestones"] },
+    { "id": "team", "name": "人员", "required": false, "fields": ["team"] },
+    { "id": "contact", "name": "联系", "required": true, "fields": ["contact"] },
+    { "id": "custom", "name": "自定义区块", "required": false, "fields": ["customSections"] },
+    { "id": "footer", "name": "页脚", "required": false, "fields": ["footer.text", "footer.sign"] }
+  ],
+  "features": ["reveal", "lightbox", "copy"],
+  "palettes": [
+    { "id": "paper", "name": "索引纸蓝", "values": { "--paper": "#faf9f6", "--paper-2": "#f0eee7", "--ink": "#16181c", "--ink-soft": "#484b52", "--grey": "#82868d", "--line": "#e0ddd3", "--accent": "#1e3a8a" } },
+    { "id": "night", "name": "夜索", "values": { "--paper": "#101115", "--paper-2": "#181a1f", "--ink": "#eef0f4", "--ink-soft": "#aab0b9", "--grey": "#767c85", "--line": "#282b31", "--accent": "#8fb0ff" } }
+  ],
+  "slots": {
+    "businesses[].image": { "ratio": "4:3", "minWidth": 1200, "note": "条目配图，横版" },
+    "team[].photo": { "ratio": "1:1", "minWidth": 600, "note": "人员照片，方图，会做黑白处理" },
+    "share.image": { "ratio": "1.91:1", "minWidth": 1200, "note": "分享缩略图" }
+  }
+}

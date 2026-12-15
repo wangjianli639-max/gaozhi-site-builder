@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="{{lang}}">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>{{siteTitle}}</title>
+<meta name="description" content="{{siteDescription}}">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{{siteTitle}}">
+<meta property="og:description" content="{{siteDescription}}">
+<meta property="og:image" content="{{share.image}}">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="assets/runtime.css">
+<link rel="stylesheet" href="assets/theme.css">
+</head>
+<body>
+
+<div class="page">
+
+  <section class="card">
+    <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+    <p class="date" data-reveal>{{derived.year}} . {{derived.month}} . {{derived.day}} · {{derived.weekday}}</p>
+    <h1 data-reveal>{{eventName}}</h1>
+    {{#if subtitle}}<p class="sub" data-reveal>{{subtitle}}</p>{{/if}}
+    {{#if organizer}}<p class="org" data-reveal>主办：{{organizer}}</p>{{/if}}
+    <figure class="poster" data-reveal><img src="{{poster}}" alt="{{eventName}}" data-lightbox></figure>
+    <div class="info" data-reveal>
+      <div class="row"><span class="k">时间</span><span class="v">{{derived.year}} 年 {{derived.month}} 月 {{derived.day}} 日 {{time}} 开始</span></div>
+      <div class="row"><span class="k">地点</span><span class="v">{{venue.name}}{{#if venue.hall}} · {{venue.hall}}{{/if}}<br>{{venue.address}}</span></div>
+    </div>
+    <div class="acts" data-reveal>
+      {{#if registerUrl}}<a class="btn" href="{{registerUrl}}" target="_blank" rel="noopener">立即报名</a>{{/if}}
+      <button type="button" class="link" data-copy="{{venue.address}}">复制地址</button>
+      {{#if venue.mapUrl}}<a class="link" href="{{venue.mapUrl}}" target="_blank" rel="noopener">导航</a>{{/if}}
+    </div>
+  </section>
+
+  {{#unless derived.hidden.highlights}}
+  {{#if highlights}}
+  <section data-sec="highlights" class="hl">
+    <h2 data-reveal>你会得到什么</h2>
+    <div class="cols">
+      {{#each highlights}}
+      <article data-reveal><span class="no">{{@number}}</span><h3>{{title}}</h3><p>{{desc|br}}</p></article>
+      {{/each}}
+    </div>
+  </section>
+  {{/if}}
+  {{/unless}}
+
+  {{#unless derived.hidden.agenda}}
+  {{#if agenda}}
+  <section data-sec="agenda" class="agenda">
+    <h2 data-reveal>日程</h2>
+    <ol data-reveal>
+      {{#each agenda}}<li><span class="t">{{time}}</span><span class="n">{{title}}</span>{{#if speaker}}<span class="s">{{speaker}}</span>{{/if}}</li>{{/each}}
+    </ol>
+  </section>
+  {{/if}}
+  {{/unless}}
+
+  {{#unless derived.hidden.tickets}}
+  {{#if tickets}}
+  <section data-sec="tickets" class="tickets">
+    <h2 data-reveal>票务</h2>
+    <div class="cols">
+      {{#each tickets}}
+      <article data-reveal><h3>{{name}}</h3><span class="p">{{price}}</span>{{#if note}}<p>{{note}}</p>{{/if}}</article>
+      {{/each}}
+    </div>
+  </section>
+  {{/if}}
+  {{/unless}}
+
+  {{#unless derived.hidden.faq}}
+  {{#if faq}}
+  <section data-sec="faq" class="faq">
+    <h2 data-reveal>常见问题</h2>
+    {{#each faq}}<details data-reveal><summary>{{q}}</summary><p>{{a|br}}</p></details>{{/each}}
+  </section>
+  {{/if}}
+  {{/unless}}
+
+  <!-- 自己加的区块 -->
+  {{#each customSections}}
+  <section data-block="{{@index}}" class="custom">
+    <h2 data-reveal>{{title}}</h2>
+    {{#if kicker}}<p class="sub" data-reveal>{{kicker}}</p>{{/if}}
+    {{#if image}}<figure class="fig" data-reveal><img src="{{image}}" alt="{{imageAlt}}" data-lightbox></figure>{{/if}}
+    {{#if body}}<div class="body" data-reveal>{{body|br}}</div>{{/if}}
+    {{#if images}}<div class="shots" data-reveal>{{#each images}}<img src="{{this}}" alt="" data-lightbox>{{/each}}</div>{{/if}}
+    {{#if buttonUrl}}<a class="btn" href="{{buttonUrl}}" target="_blank" rel="noopener">{{#if buttonLabel}}{{buttonLabel}}{{else}}查看详情{{/if}}</a>{{/if}}
+  </section>
+  {{/each}}
+
+  <footer class="foot">
+    {{#if footer.text}}<div>{{footer.text}}</div>{{/if}}
+    {{#if footer.sign}}<div class="sign">{{footer.sign}}</div>{{/if}}
+  </footer>
+
+</div>
+
+<button type="button" class="to-top" data-top aria-label="返回顶部">↑</button>
+<script src="assets/runtime.js"></script>
+</body>
+</html>

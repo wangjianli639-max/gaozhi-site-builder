@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="{{lang}}">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>{{siteTitle}}</title>
+<meta name="description" content="{{siteDescription}}">
+<meta name="theme-color" content="#f2f3f0">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{{siteTitle}}">
+<meta property="og:description" content="{{siteDescription}}">
+<meta property="og:image" content="{{share.image}}">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="assets/runtime.css">
+<link rel="stylesheet" href="assets/theme.css">
+</head>
+<body>
+
+<div class="sheet">
+
+  <header class="mast" data-reveal>
+    <p class="k">婚礼 · 地点指南</p>
+    <h1>{{groom.name}} <span class="amp">&amp;</span> {{bride.name}}</h1>
+    <p class="when">{{#if dateText}}{{dateText}}{{else}}{{date}}{{/if}}　{{time}}</p>
+  </header>
+
+  <section class="place" data-reveal>
+    <p class="lab"><span>场地</span></p>
+    <h2>{{venue.name}}</h2>
+    {{#if venue.hall}}<p class="hall">{{venue.hall}}</p>{{/if}}
+    <p class="addr">{{venue.address}}</p>
+    {{#if venue.mapUrl}}<a class="map-btn" href="{{venue.mapUrl}}" target="_blank" rel="noopener">在地图里打开</a>{{/if}}
+  </section>
+
+  {{#if venue.shuttle}}
+  <section class="shuttle" data-reveal>
+    <p class="lab"><span>接送与班车</span></p>
+    <ul class="rows">
+      {{#each venue.shuttle}}
+      <li class="row">
+        <span class="r-label">{{label}}</span>
+        <span class="r-time">{{time}}</span>
+        <span class="r-note">{{note}}</span>
+      </li>
+      {{/each}}
+    </ul>
+  </section>
+  {{/if}}
+
+  {{#if cover.photo}}
+  <figure class="shot" data-reveal>
+    <img src="{{cover.photo}}" alt="{{groom.name}} 与 {{bride.name}}">
+    {{#if cover.whisper}}<figcaption>{{cover.whisper}}</figcaption>{{/if}}
+  </figure>
+  {{/if}}
+
+  <section class="facts" data-reveal>
+    <div class="f"><span class="fk">日期</span><span class="fv">{{date}}{{#if lunarText}}（{{lunarText}}）{{/if}}</span></div>
+    <div class="f"><span class="fk">时间</span><span class="fv">{{time}}</span></div>
+    <div class="f"><span class="fk">厅位</span><span class="fv">{{#if venue.hall}}{{venue.hall}}{{else}}{{venue.name}}{{/if}}</span></div>
+  </section>
+
+  {{#if invitation.body}}
+  <section class="word" data-reveal>
+    <p>{{invitation.body|br}}</p>
+  </section>
+  {{/if}}
+
+  {{#if notes}}
+  <section class="notes" data-reveal>
+    <p class="lab"><span>几点提醒</span></p>
+    <ul>{{#each notes}}<li>{{this}}</li>{{/each}}</ul>
+  </section>
+  {{/if}}
+
+    {{#each customSections}}
+  <section data-block="{{@index}}" class="add" data-reveal>
+    {{#if title}}<h2>{{title}}</h2>{{/if}}
+    {{#if body}}<p>{{body|br}}</p>{{/if}}
+    {{#if image}}<figure><img src="{{image}}" alt="{{imageAlt}}" data-lightbox></figure>{{/if}}
+  </section>
+  {{/each}}
+
+  <footer class="foot">
+    <span>{{#if footer.sign}}{{footer.sign}}{{else}}{{groom.name}} &amp; {{bride.name}}{{/if}}</span>
+    <span class="coord">{{date}} · {{venue.name}}</span>
+  </footer>
+</div>
+
+<script src="assets/runtime.js"></script>
+</body>
+</html>

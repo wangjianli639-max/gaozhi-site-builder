@@ -1,0 +1,188 @@
+{
+  "id": "wedding-story",
+  "name": "故事长卷",
+  "category": "wedding",
+  "version": "1.1.0",
+  "description": "信封卡首屏 + 邀请正文 + 故事 + 相册 + 时间地点 + 悄悄话：像一张卡片纸，适合想讲故事的婚礼",
+  "thumb": "thumb.svg",
+  "schema": "../../schema/wedding.schema.json",
+  "engine": "1.0",
+  "sections": [
+    {
+      "id": "header",
+      "name": "信封卡首屏",
+      "required": true,
+      "fields": [
+        "siteTitle",
+        "siteDescription",
+        "theme.palette",
+        "share.image",
+        "cover",
+        "groom.name",
+        "groom.enName",
+        "bride.name",
+        "bride.enName",
+        "dateText",
+        "lunarText",
+        "venue.name",
+        "venue.hall"
+      ]
+    },
+    {
+      "id": "countdown",
+      "name": "倒计时",
+      "required": false,
+      "fields": [
+        "date",
+        "time",
+        "countdown.enabled"
+      ]
+    },
+    {
+      "id": "invitation",
+      "name": "邀请正文",
+      "required": true,
+      "fields": [
+        "invitation"
+      ]
+    },
+    {
+      "id": "quote",
+      "name": "诗句",
+      "required": false,
+      "fields": [
+        "quote",
+        "quoteTranslation"
+      ]
+    },
+    {
+      "id": "couple",
+      "name": "新人",
+      "required": false,
+      "fields": [
+        "groom",
+        "bride"
+      ]
+    },
+    {
+      "id": "story",
+      "name": "我们的故事",
+      "required": false,
+      "fields": [
+        "story"
+      ]
+    },
+    {
+      "id": "gallery",
+      "name": "相册",
+      "required": false,
+      "fields": [
+        "gallery"
+      ]
+    },
+    {
+      "id": "venue",
+      "name": "时间与地点",
+      "required": true,
+      "fields": [
+        "venue",
+        "date",
+        "time"
+      ]
+    },
+    {
+      "id": "notes",
+      "name": "温馨提示",
+      "required": false,
+      "fields": [
+        "notes"
+      ]
+    },
+    {
+      "id": "secret",
+      "name": "悄悄话",
+      "required": false,
+      "fields": [
+        "secret"
+      ]
+    },
+    {
+      "id": "footer",
+      "name": "页脚与音乐",
+      "required": false,
+      "fields": [
+        "footer.text",
+        "footer.sign",
+        "music"
+      ]
+    }
+  ],
+  "features": [
+    "reveal",
+    "lightbox",
+    "copy",
+    "countdown",
+    "music",
+    "top"
+  ],
+  "palettes": [
+    {
+      "id": "paper",
+      "name": "棉白",
+      "values": {
+        "--paper": "#fbfaf7",
+        "--paper-2": "#f3f0e8",
+        "--ink": "#1c2a44",
+        "--ink-soft": "#4d5870",
+        "--grey": "#8a8f9c",
+        "--line": "#e3ddd0",
+        "--accent": "#b08d57"
+      }
+    },
+    {
+      "id": "night",
+      "name": "夜宴",
+      "values": {
+        "--paper": "#141821",
+        "--paper-2": "#1b212c",
+        "--ink": "#f1ede4",
+        "--ink-soft": "#b9bcc6",
+        "--grey": "#8a8f9c",
+        "--line": "#2c3340",
+        "--accent": "#d6b276"
+      }
+    }
+  ],
+  "slots": {
+    "cover.photo": {
+      "ratio": "16:9",
+      "minWidth": 1600,
+      "note": "首屏底图，会被白纱遮住大半，构图留白更好"
+    },
+    "groom.photo": {
+      "ratio": "1:1",
+      "minWidth": 720,
+      "note": "新郎头像"
+    },
+    "bride.photo": {
+      "ratio": "1:1",
+      "minWidth": 720,
+      "note": "新娘头像"
+    },
+    "story[].photo": {
+      "ratio": "4:5",
+      "minWidth": 1000,
+      "note": "故事配图，竖图"
+    },
+    "gallery[].src": {
+      "ratio": "3:4",
+      "minWidth": 1000,
+      "note": "相册照片"
+    },
+    "share.image": {
+      "ratio": "1:1",
+      "minWidth": 600,
+      "note": "分享缩略图"
+    }
+  }
+}

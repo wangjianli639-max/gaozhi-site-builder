@@ -1,0 +1,64 @@
+/* 个人落地页：居中、圆润、卡片化，像一张在线名片 */
+:root{
+  --paper:#f5f6f8; --paper-2:#ffffff; --ink:#14181f; --ink-soft:#4a5261;
+  --grey:#8b93a1; --line:#dfe3ea; --accent:#2f5d8c;
+  --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;
+}
+body{background:var(--paper);color:var(--ink);font-family:var(--sans);line-height:1.75;font-size:15px}
+.page{max-width:720px;margin:0 auto;padding:56px 22px calc(48px + env(safe-area-inset-bottom))}
+img{width:100%;object-fit:cover}
+
+.hero{text-align:center;padding-bottom:36px;border-bottom:1px solid var(--line)}
+.avatar{width:132px;height:132px;margin:0 auto 20px;border-radius:50%;object-fit:cover;border:4px solid var(--paper-2);box-shadow:0 8px 28px rgba(20,24,31,.12)}
+h1{margin:0;font-size:clamp(26px,6vw,34px);font-weight:600;letter-spacing:.06em}
+h1 .en{display:block;margin-top:4px;font-size:12px;font-weight:400;letter-spacing:.32em;color:var(--grey);text-transform:uppercase}
+.role{margin:8px 0 0;font-size:15px;color:var(--accent)}
+.links{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:20px}
+.links a{display:inline-flex;align-items:center;min-height:38px;padding:0 18px;border:1px solid var(--line);border-radius:999px;background:var(--paper-2);color:var(--ink-soft);font-size:13px;text-decoration:none}
+.links a:hover{border-color:var(--accent);color:var(--accent)}
+
+section{margin-top:40px}
+h2{margin:0 0 16px;font-size:12px;font-weight:600;letter-spacing:.3em;color:var(--accent);text-transform:uppercase;text-align:center}
+
+.about .lead{margin:0;font-size:16px;color:var(--ink-soft);text-align:center}
+.reach{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:6px 18px;margin:18px 0 0;padding:0;font-size:13px;color:var(--ink-soft)}
+.reach button,.reach a{border:0;background:none;padding:0;font-size:13px;color:var(--ink-soft);cursor:pointer;border-bottom:1px solid transparent}
+.reach button:hover{color:var(--accent);border-bottom-color:var(--accent)}
+
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.cards article{padding:20px;background:var(--paper-2);border:1px solid var(--line);border-radius:12px}
+.cards h3{margin:0;font-size:16px;font-weight:600}
+.cards .sub{margin:2px 0 0;font-size:13px;color:var(--accent)}
+.cards .time{margin:4px 0 0;font-size:12px;color:var(--grey)}
+.cards ul{margin:10px 0 0;padding-left:18px;font-size:13px;color:var(--ink-soft)}
+.cards li{margin:3px 0}
+.more{display:inline-block;margin-top:10px;font-size:13px;color:var(--accent);text-decoration:none;border-bottom:1px solid currentColor}
+
+.edu .row{display:grid;grid-template-columns:1fr auto;gap:2px 16px;padding:14px 0;border-bottom:1px solid var(--line)}
+.edu .t{font-weight:600}
+.edu .s{grid-column:1;font-size:13px;color:var(--ink-soft)}
+.edu .time{grid-row:1;grid-column:2;font-size:12px;color:var(--grey)}
+.edu .note{grid-column:1/-1;margin:4px 0 0;font-size:13px;color:var(--ink-soft)}
+
+.skills .group{display:flex;gap:14px;align-items:baseline;padding:10px 0;border-bottom:1px solid var(--line)}
+.skills .k{flex:none;width:92px;font-size:13px;color:var(--ink-soft)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips i{font-style:normal;font-size:12px;padding:3px 10px;border:1px solid var(--line);border-radius:999px;background:var(--paper-2);color:var(--ink-soft)}
+
+.plain ul{list-style:none;margin:0;padding:0}
+.plain li{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid var(--line);font-size:14px}
+.plain .time{flex:none;color:var(--grey);font-size:13px}
+
+.custom .sub{margin:-10px 0 14px;text-align:center;font-size:12px;letter-spacing:.2em;color:var(--grey)}
+.custom .fig{margin:0 0 14px;border-radius:12px;overflow:hidden}
+.custom .body{color:var(--ink-soft);font-size:14px}
+.custom .shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:8px;margin:12px 0}
+.custom .shots img{aspect-ratio:1/1;border-radius:8px}
+
+.foot{margin-top:48px;padding-top:18px;border-top:1px solid var(--line);font-size:12px;color:var(--grey);text-align:center}
+.foot .sign{margin-top:4px;letter-spacing:.2em}
+
+@media(max-width:560px){
+  .cards{grid-template-columns:1fr}
+  .page{padding-top:40px}
+}

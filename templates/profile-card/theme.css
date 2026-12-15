@@ -1,0 +1,93 @@
+/* 名片式个人介绍 —— 令牌由 palette 注入，这里只写兜底值 */
+:root{
+  --paper:#faf7f2; --paper-2:#f1ece2; --ink:#1d1a16; --ink-soft:#57514a;
+  --grey:#8c857b; --line:#e0d9cc; --accent:#b4532a;
+  --sans:-apple-system,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;
+  --mono:ui-monospace,"SF Mono","Cascadia Mono",Consolas,monospace;
+}
+
+body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:15px;line-height:1.7}
+.page{counter-reset:sec;max-width:680px;margin:0 auto;padding:40px 24px 96px}
+
+/* ── 名片 ── */
+.card{display:flex;gap:22px;align-items:flex-start;padding:26px;border:1px solid var(--line);
+  border-radius:14px;background:var(--paper-2)}
+.avatar{flex:none;width:104px;height:104px;border-radius:50%;object-fit:cover;background:var(--line)}
+.who{flex:1;min-width:0}
+.who h1{margin:0;font-size:28px;line-height:1.25;letter-spacing:.02em}
+.who h1 .en{display:block;margin-top:4px;font-size:13px;font-weight:400;letter-spacing:.18em;color:var(--grey);text-transform:uppercase}
+.role{margin:8px 0 0;color:var(--ink-soft);font-size:15px}
+.reach{list-style:none;margin:14px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.reach button,.reach .plain{min-height:34px;padding:6px 12px;border:1px solid var(--line);border-radius:999px;
+  background:var(--paper);color:var(--ink-soft);font-size:13px;cursor:pointer}
+.reach button:hover{border-color:var(--accent);color:var(--accent)}
+.reach .plain{cursor:default}
+.btn{display:inline-flex;align-items:center;min-height:44px;margin-top:16px;padding:0 20px;
+  border:1px solid var(--accent);border-radius:999px;background:var(--accent);color:#fff;
+  font-size:14px;text-decoration:none}
+.btn:hover{filter:brightness(1.08)}
+
+/* ── 章节 ── */
+section{margin-top:52px}
+.sec-head{display:flex;align-items:baseline;gap:12px;margin-bottom:18px}
+.sec-no{font-family:var(--mono);font-size:12px;letter-spacing:.18em;color:var(--accent)}
+.sec-no:not(.is-mark){counter-increment:sec}
+.sec-no:not(.is-mark)::before{content:counter(sec,decimal-leading-zero)}
+.sec-title{font-size:17px;font-weight:600;letter-spacing:.06em}
+.sec-en{margin-left:auto;font-family:var(--mono);font-size:11px;letter-spacing:.22em;color:var(--grey);text-transform:uppercase}
+
+.summary{margin:0;color:var(--ink-soft);font-size:16px;line-height:1.85}
+
+/* ── 链接 ── */
+.chips{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+.chips a{display:inline-flex;align-items:center;min-height:40px;padding:0 16px;border:1px solid var(--line);
+  border-radius:999px;color:var(--ink);text-decoration:none;font-size:14px}
+.chips a:hover{border-color:var(--accent);color:var(--accent)}
+
+/* ── 项目 ── */
+.proj{padding:18px 0;border-top:1px solid var(--line)}
+.proj:last-of-type{border-bottom:1px solid var(--line)}
+.proj-head{display:flex;align-items:baseline;gap:12px}
+.proj-head h3{margin:0;font-size:16px;font-weight:600}
+.time{margin-left:auto;flex:none;font-family:var(--mono);font-size:12px;color:var(--grey)}
+.sub{margin-top:4px;color:var(--ink-soft);font-size:14px}
+.bullets{margin:10px 0 0;padding-left:18px;color:var(--ink-soft);font-size:14px}
+.bullets li{margin:4px 0}
+.more{display:inline-block;margin-top:10px;color:var(--accent);font-size:13px;text-decoration:none}
+.more:hover{text-decoration:underline}
+
+/* ── 技能 ── */
+.skill{display:flex;gap:14px;padding:12px 0;border-top:1px solid var(--line)}
+.skill:last-of-type{border-bottom:1px solid var(--line)}
+.skill .k{flex:none;width:96px;color:var(--grey);font-size:13px}
+.skill .v{flex:1;min-width:0;font-size:14px}
+
+/* ── 获奖 ── */
+.award-list{list-style:none;margin:0;padding:0}
+.award-list li{display:flex;gap:12px;padding:12px 0;border-top:1px solid var(--line);font-size:14px}
+.award-list li:last-child{border-bottom:1px solid var(--line)}
+.award-list .t{flex:1;min-width:0}
+.award-list .time{flex:none;font-family:var(--mono);font-size:12px;color:var(--grey)}
+
+/* ── 自定义区块 ── */
+.custom .fig{margin:0 0 16px}
+.custom .fig img{width:100%;border-radius:10px;object-fit:cover}
+.custom .body{color:var(--ink-soft);font-size:15px}
+.custom .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:10px;margin-top:16px}
+.custom .grid img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:8px;cursor:zoom-in}
+
+/* ── 页脚 ── */
+.foot{margin-top:64px;padding-top:22px;border-top:1px solid var(--line);text-align:center;color:var(--grey);font-size:13px}
+.foot-sign{color:var(--ink-soft);font-size:14px}
+.foot-text{margin-top:6px}
+
+.to-top{border-color:var(--line);color:var(--ink)}
+
+@media(max-width:520px){
+  .page{padding:24px 16px 80px}
+  .card{flex-direction:column;padding:20px}
+  .avatar{width:84px;height:84px}
+  .who h1{font-size:24px}
+  .skill{flex-direction:column;gap:4px}
+  .skill .k{width:auto}
+}

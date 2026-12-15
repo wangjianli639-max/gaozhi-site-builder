@@ -1,0 +1,101 @@
+/* 规格书（product-spec）：图纸感的整页参数单 */
+
+:root {
+  --serif: "Songti SC", "Source Han Serif SC", Georgia, serif;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", system-ui, sans-serif;
+  --mono: ui-monospace, "SF Mono", Menlo, monospace;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--sans); font-size: 16px; line-height: 1.75; -webkit-font-smoothing: antialiased; }
+
+.sheet { max-width: 1060px; margin: 0 auto; padding: 0 clamp(16px, 4vw, 44px) 90px; }
+
+.bar {
+  display: flex; justify-content: space-between; align-items: baseline;
+  padding: 26px 0 8px; border-bottom: 2px solid var(--ink);
+  font-family: var(--mono); font-size: 10.5px; letter-spacing: 0.24em;
+  text-transform: uppercase; color: var(--grey);
+}
+
+.title { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 20px 32px; align-items: end; padding: 30px 0 24px; border-bottom: 1px solid var(--line); }
+.title h1 { margin: 0; font-family: var(--serif); font-weight: 600; font-size: clamp(28px, 4.4vw, 50px); line-height: 1.14; letter-spacing: 0.01em; }
+.title .tag { margin: 10px 0 0; font-size: 15px; color: var(--ink-soft); max-width: 28em; }
+.price { display: grid; justify-items: end; gap: 2px; }
+.price .amt { font-family: var(--mono); font-size: clamp(20px, 2.6vw, 28px); color: var(--accent); }
+.price .pn { font-size: 11.5px; color: var(--grey); text-align: right; }
+.price .buy { margin-top: 8px; text-decoration: none; font-size: 12.5px; letter-spacing: 0.08em; color: var(--paper); background: var(--ink); padding: 7px 15px; }
+
+.plate { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: 34px; padding: 30px 0 10px; align-items: start; }
+
+.dwg { position: relative; margin: 0; padding: 18px; background: var(--paper-2); border: 1px solid var(--line); }
+.dwg img { width: 100%; display: block; object-fit: cover; }
+.cx { position: absolute; width: 12px; height: 12px; }
+.cx::before, .cx::after { content: ""; position: absolute; background: var(--grey); }
+.cx::before { width: 12px; height: 1px; top: 5.5px; left: 0; }
+.cx::after { width: 1px; height: 12px; left: 5.5px; top: 0; }
+.cx.tl { top: 8px; left: 8px; } .cx.tr { top: 8px; right: 8px; } .cx.bl { bottom: 8px; left: 8px; } .cx.br { bottom: 8px; right: 8px; }
+.dim { position: absolute; right: 4px; top: 18%; bottom: 18%; width: 1px; background: var(--line); }
+.dim::before, .dim::after { content: ""; position: absolute; left: -3px; width: 7px; height: 1px; background: var(--line); }
+.dim::before { top: 0; } .dim::after { bottom: 0; }
+
+.klab { margin: 0 0 12px; font-family: var(--mono); font-size: 10px; letter-spacing: 0.24em; text-transform: uppercase; color: var(--grey); }
+
+.keys ol { list-style: none; margin: 0; padding: 0; }
+.keys li { display: grid; grid-template-columns: 26px minmax(0, 1fr); gap: 10px; padding: 12px 0; border-top: 1px solid var(--line); }
+.keys li:first-child { border-top: 1px solid var(--ink); }
+.keys .kn { font-family: var(--mono); font-size: 10.5px; color: var(--accent); padding-top: 5px; }
+.keys h2 { margin: 0 0 3px; font-family: var(--serif); font-size: 17px; font-weight: 600; }
+.keys p { margin: 0; font-size: 13.5px; color: var(--ink-soft); }
+
+.block { padding: 26px 0 6px; }
+.spec { width: 100%; border-collapse: collapse; }
+.spec th, .spec td { padding: 8px 0; border-bottom: 1px dotted var(--line); font-weight: 400; text-align: left; vertical-align: top; font-size: 13.5px; }
+.spec tr:first-child th, .spec tr:first-child td { border-top: 1px solid var(--ink); }
+.spec th { width: 30%; color: var(--grey); font-size: 12.5px; letter-spacing: 0.04em; }
+.spec td { font-family: var(--mono); color: var(--ink); }
+.spec.narrow th { width: 96px; }
+.spec.narrow td { font-family: var(--sans); color: var(--ink-soft); }
+.spec td a { color: var(--accent); text-decoration: none; border-bottom: 1px solid var(--line); }
+.spec td button { background: none; border: 0; padding: 0; font: inherit; color: var(--accent); cursor: pointer; border-bottom: 1px dashed var(--accent); }
+
+.shots { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.shots figure { margin: 0; }
+.shots img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; }
+
+.scenes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+.scene { margin: 0; }
+.scene img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; }
+.scene figcaption { display: grid; gap: 2px; padding-top: 8px; }
+.scene .sn { font-family: var(--serif); font-size: 15px; }
+.scene .sd { font-size: 12.5px; color: var(--grey); }
+
+.qa details { border-bottom: 1px solid var(--line); }
+.qa summary { cursor: pointer; padding: 11px 24px 11px 0; font-size: 14px; list-style: none; position: relative; }
+.qa summary::-webkit-details-marker { display: none; }
+.qa summary::after { content: "+"; position: absolute; right: 2px; top: 9px; font-family: var(--mono); color: var(--accent); }
+.qa details[open] summary::after { content: "–"; }
+.qa p { margin: 0 0 13px; font-size: 13.5px; color: var(--ink-soft); max-width: 34em; }
+
+.cfig { margin: 0 0 10px; }
+.cfig img { width: 100%; display: block; object-fit: cover; }
+.cbody { margin: 0; font-size: 13.5px; color: var(--ink-soft); max-width: 36em; }
+
+.foot { margin-top: 40px; padding-top: 12px; border-top: 2px solid var(--ink); display: flex; gap: 18px; flex-wrap: wrap; align-items: baseline; font-size: 12px; color: var(--grey); }
+.foot .col { font-family: var(--mono); letter-spacing: 0.08em; }
+.foot .r { margin-left: auto; letter-spacing: 0.2em; }
+
+[data-reveal] { opacity: 0; transform: translateY(6px); transition: opacity .45s ease, transform .45s ease; }
+[data-reveal].is-in { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) { [data-reveal] { opacity: 1; transform: none; transition: none; } }
+
+@media (max-width: 820px) {
+  .title { grid-template-columns: 1fr; }
+  .price { justify-items: start; }
+  .plate { grid-template-columns: 1fr; }
+  .scenes, .shots { grid-template-columns: 1fr; }
+}
+@media print {
+  .price .buy { display: none; }
+  [data-reveal] { opacity: 1; transform: none; }
+  .block { break-inside: avoid; }
+}

@@ -1,0 +1,71 @@
+{
+  "lang": "zh-CN",
+  "siteTitle": "青少年心理团辅工作坊｜报名页",
+  "siteDescription": "两天线下工作坊，面向心理健康教师与班主任。",
+  "theme": { "palette": "paper" },
+  "share": { "image": "media/event-poster.jpg" },
+  "footer": { "text": "名额有限，额满即止", "sign": "青禾心理 · 培训部" },
+
+  "eventName": "青少年心理团辅工作坊",
+  "subtitle": "两天，把一套可落地的团体辅导方案带回学校",
+  "poster": "media/event-poster.jpg",
+  "date": "2027-03-20",
+  "time": "09:30",
+  "organizer": "青禾心理健康服务中心",
+
+  "venue": {
+    "name": "青禾培训教室",
+    "hall": "A 厅",
+    "address": "上海市徐汇区某某路 100 号 3 层",
+    "mapUrl": "https://uri.amap.com/search?keyword=%E4%B8%8A%E6%B5%B7%E5%B8%82%E5%BE%90%E6%B1%87%E5%8C%BA"
+  },
+
+  "highlights": [
+    { "title": "可复制", "desc": "带走 6 个完整活动方案，含流程、话术与物料清单。" },
+    { "title": "有督导", "desc": "现场分小组演练，讲师逐组反馈。" },
+    { "title": "有后续", "desc": "结束后进入校友群，持续答疑与案例讨论。" }
+  ],
+
+  "agenda": [
+    { "time": "09:30", "title": "签到与破冰", "speaker": "主持人" },
+    { "time": "10:00", "title": "团体辅导的基本结构", "speaker": "林静" },
+    { "time": "13:30", "title": "六个主题活动演练（上）", "speaker": "赵航" },
+    { "time": "09:30", "title": "六个主题活动演练（下）", "speaker": "赵航" },
+    { "time": "14:00", "title": "常见风险与应对", "speaker": "林静" }
+  ],
+
+  "speakers": [
+    { "name": "林静", "role": "注册心理师 · 12 年咨询经验", "photo": "media/person-lin.jpg" },
+    { "name": "赵航", "role": "团体辅导负责人", "photo": "media/person-zhao.jpg" }
+  ],
+
+  "tickets": [
+    { "name": "早鸟票", "price": "¥680", "note": "2027-02-28 前报名" },
+    { "name": "标准票", "price": "¥880", "note": "含两天午餐与教材" },
+    { "name": "团体票", "price": "¥780", "note": "三人及以上，每人" }
+  ],
+
+  "registerUrl": "https://example.com/register",
+
+  "faq": [
+    { "q": "没有心理学背景能参加吗？", "a": "可以，课程面向班主任与心理教师，零基础可跟上。" },
+    { "q": "可以开发票吗？", "a": "可以，报名时填写抬头即可。" }
+  ],
+
+  "customSections": [
+    {
+      "title": "交通与停车",
+      "kicker": "怎么到",
+      "body": "地铁 1 号线到站后步行 5 分钟；园区地下车库前两小时免费。",
+      "image": "media/event-venue.jpg",
+      "imageAlt": "活动场地外景"
+    },
+    {
+      "title": "往期现场",
+      "kicker": "Past Events",
+      "body": "上一期工作坊的分组演练环节，36 位老师参与，课后满意度 4.8 / 5。",
+      "image": "media/event-scene.jpg",
+      "imageAlt": "往期工作坊现场"
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="{{lang}}">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>{{siteTitle}}</title>
+<meta name="description" content="{{siteDescription}}">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{{siteTitle}}">
+<meta property="og:description" content="{{siteDescription}}">
+<meta property="og:image" content="{{share.image}}">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="assets/runtime.css">
+<link rel="stylesheet" href="assets/theme.css">
+</head>
+<body>
+
+<div class="page">
+
+  <header class="hero">
+    {{#if logo}}<img class="logo" src="{{logo}}" alt="{{companyName}}" data-reveal>{{/if}}
+    <h1 data-reveal>{{companyName}}</h1>
+    {{#if enName}}<p class="en" data-reveal>{{enName}}</p>{{/if}}
+    <p class="slogan" data-reveal>{{slogan}}</p>
+    <p class="intro" data-reveal>{{intro|br}}</p>
+    {{#if foundedYear}}<p class="since" data-reveal>成立于 {{foundedYear}} 年</p>{{/if}}
+  </header>
+
+  {{#unless derived.hidden.stats}}
+  {{#if stats}}
+  <section data-sec="stats" class="stats">
+    <ul data-reveal>
+      {{#each stats}}<li><span class="v">{{value}}</span><span class="l">{{label}}</span></li>{{/each}}
+    </ul>
+  </section>
+  {{/if}}
+  {{/unless}}
+
+  <section class="biz">
+    <h2 data-reveal>我们做什么</h2>
+    <div class="grid">
+      {{#each businesses}}
+      <article data-reveal>
+        {{#if image}}<figure><img src="{{image}}" alt="{{title}}" data-lightbox></figure>{{/if}}
+        <div class="txt">
+          <span class="no">{{@number}}</span>
+          <h3>{{title}}</h3>
+          <p>{{desc|br}}</p>
+        </div>
+      </article>
+      {{/each}}
+    </div>
+  </section>
+
+  {{#unless derived.hidden.team}}
+  {{#if team}}
+  <section data-sec="team" class="team">
+    <h2 data-reveal>团队</h2>
+    <div class="people">
+      {{#each team}}
+      <div class="person" data-reveal>
+        {{#if photo}}<img src="{{photo}}" alt="{{name}}" data-lightbox>{{/if}}
+        <span class="n">{{name}}</span>
+        <span class="r">{{role}}</span>
+      </div>
+      {{/each}}
+    </div>
+  </section>
+  {{/if}}
+  {{/unless}}
+
+  {{#if derived.hasContact}}
+  <section class="contact">
+    <h2 data-reveal>联系</h2>
+    <ul class="reach" data-reveal>
+      {{#if contact.phone}}<li><button type="button" data-copy="{{contact.phone}}">{{contact.phone}}</button></li>{{/if}}
+      {{#if contact.email}}<li><button type="button" data-copy="{{contact.email}}">{{contact.email}}</button></li>{{/if}}
+      {{#if contact.hours}}<li class="plain">{{contact.hours}}</li>{{/if}}
+      {{#if contact.address}}<li class="plain">{{contact.address}}</li>{{/if}}
+      {{#if contact.mapUrl}}<li><a href="{{contact.mapUrl}}" target="_blank" rel="noopener">地图</a></li>{{/if}}
+    </ul>
+  </section>
+  {{/if}}
+
+  <!-- 自己加的区块 -->
+  {{#each customSections}}
+  <section data-block="{{@index}}" class="custom">
+    <h2 data-reveal>{{title}}</h2>
+    {{#if kicker}}<p class="sub" data-reveal>{{kicker}}</p>{{/if}}
+    {{#if image}}<figure class="fig" data-reveal><img src="{{image}}" alt="{{imageAlt}}" data-lightbox></figure>{{/if}}
+    {{#if body}}<div class="body" data-reveal>{{body|br}}</div>{{/if}}
+    {{#if images}}<div class="shots" data-reveal>{{#each images}}<img src="{{this}}" alt="" data-lightbox>{{/each}}</div>{{/if}}
+    {{#if buttonUrl}}<a class="btn" href="{{buttonUrl}}" target="_blank" rel="noopener">{{#if buttonLabel}}{{buttonLabel}}{{else}}查看详情{{/if}}</a>{{/if}}
+  </section>
+  {{/each}}
+
+  <footer class="foot">
+    {{#if footer.text}}<div>{{footer.text}}</div>{{/if}}
+    {{#if footer.sign}}<div class="sign">{{footer.sign}}</div>{{/if}}
+  </footer>
+
+</div>
+
+<button type="button" class="to-top" data-top aria-label="返回顶部">↑</button>
+<script src="assets/runtime.js"></script>
+</body>
+</html>

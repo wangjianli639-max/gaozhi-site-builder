@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="{{lang}}">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>{{siteTitle}}</title>
+<meta name="description" content="{{siteDescription}}">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{{siteTitle}}">
+<meta property="og:description" content="{{siteDescription}}">
+<meta property="og:image" content="{{share.image}}">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="assets/runtime.css">
+<link rel="stylesheet" href="assets/theme.css">
+</head>
+<body>
+
+<div class="page">
+
+  <header class="hero">
+    {{#if avatar}}<img class="avatar" src="{{avatar}}" alt="{{name}}" data-reveal data-lightbox>{{/if}}
+    <h1 data-reveal>{{name}}</h1>
+    <p class="role" data-reveal>{{role}}</p>
+    <p class="bio" data-reveal>{{bio|br}}</p>
+  </header>
+
+  <section class="works">
+    <h2 data-reveal>作品</h2>
+    {{#each works}}
+    <article class="work" data-reveal>
+      <figure>
+        <img src="{{cover}}" alt="{{title}}" data-lightbox>
+        <figcaption>
+          <span class="no">{{@number}}</span>
+          <span class="t">{{title}}</span>
+          {{#if year}}<span class="y">{{year}}</span>{{/if}}
+        </figcaption>
+      </figure>
+      <div class="meta">
+        {{#if summary}}<p class="sum">{{summary|br}}</p>{{/if}}
+        {{#if tags}}<p class="tags">{{#each tags}}<i>{{this}}</i>{{/each}}</p>{{/if}}
+        {{#if link}}<a class="more" href="{{link}}" target="_blank" rel="noopener">查看作品 →</a>{{/if}}
+      </div>
+    </article>
+    {{/each}}
+  </section>
+
+  {{#unless derived.hidden.services}}
+  {{#if services}}
+  <section data-sec="services" class="services">
+    <h2 data-reveal>服务与报价</h2>
+    <div class="cols">
+      {{#each services}}
+      <div class="col" data-reveal>
+        <h3>{{title}}</h3>
+        <p>{{desc|br}}</p>
+        {{#if price}}<span class="price">{{price}}</span>{{/if}}
+      </div>
+      {{/each}}
+    </div>
+  </section>
+  {{/if}}
+  {{/unless}}
+
+  {{#if derived.hasContact}}
+  <section class="contact">
+    <h2 data-reveal>联系</h2>
+    <ul class="reach" data-reveal>
+      {{#if contact.phone}}<li><button type="button" data-copy="{{contact.phone}}">{{contact.phone}}</button></li>{{/if}}
+      {{#if contact.email}}<li><button type="button" data-copy="{{contact.email}}">{{contact.email}}</button></li>{{/if}}
+      {{#if contact.wechat}}<li class="plain">微信 {{contact.wechat}}</li>{{/if}}
+      {{#if contact.city}}<li class="plain">{{contact.city}}</li>{{/if}}
+      {{#each social}}<li><a href="{{url}}" target="_blank" rel="noopener">{{label}}</a></li>{{/each}}
+    </ul>
+  </section>
+  {{/if}}
+
+  <!-- 自己加的区块 -->
+  {{#each customSections}}
+  <section data-block="{{@index}}" class="custom">
+    <h2 data-reveal>{{title}}</h2>
+    {{#if kicker}}<p class="sub" data-reveal>{{kicker}}</p>{{/if}}
+    {{#if image}}<figure class="fig" data-reveal><img src="{{image}}" alt="{{imageAlt}}" data-lightbox></figure>{{/if}}
+    {{#if body}}<div class="body" data-reveal>{{body|br}}</div>{{/if}}
+    {{#if images}}<div class="shots" data-reveal>{{#each images}}<img src="{{this}}" alt="" data-lightbox>{{/each}}</div>{{/if}}
+    {{#if buttonUrl}}<a class="more" href="{{buttonUrl}}" target="_blank" rel="noopener">{{#if buttonLabel}}{{buttonLabel}}{{else}}查看详情{{/if}}</a>{{/if}}
+  </section>
+  {{/each}}
+
+  <footer class="foot">
+    {{#if footer.text}}<div>{{footer.text}}</div>{{/if}}
+    {{#if footer.sign}}<div class="sign">{{footer.sign}}</div>{{/if}}
+  </footer>
+
+</div>
+
+<button type="button" class="to-top" data-top aria-label="返回顶部">↑</button>
+<script src="assets/runtime.js"></script>
+</body>
+</html>

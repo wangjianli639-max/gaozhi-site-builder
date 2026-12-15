@@ -1,0 +1,107 @@
+{
+  "lang": "zh-CN",
+  "siteTitle": "唐棠｜普拉提",
+  "siteDescription": "器械普拉提教练，一对一为主，也带四人小班。",
+  "theme": {
+    "palette": "ember"
+  },
+  "share": {
+    "image": "media/resume-avatar.jpg"
+  },
+  "footer": {
+    "text": "工作室在某某路，需提前一天约课",
+    "sign": "唐棠"
+  },
+  "name": "唐棠",
+  "enName": "TANG TANG",
+  "photo": "media/gen-coach.jpg",
+  "jobTitle": "普拉提教练 · 康复方向",
+  "contact": {
+    "phone": "131-0000-0000",
+    "email": "tangtang@example.com",
+    "city": "上海",
+    "wechat": "tangtang_pilates"
+  },
+  "links": [
+    {
+      "label": "课程与价格",
+      "url": "https://example.com/classes"
+    }
+  ],
+  "summary": "教了五年器械普拉提，主要接腰背不适和产后恢复的学员。\n一节课只排一个人，先看动作再定计划，不做套餐推销。",
+  "education": [
+    {
+      "school": "某某体育学院",
+      "degree": "本科",
+      "major": "运动康复",
+      "start": "2014.09",
+      "end": "2018.06",
+      "note": "在校完成解剖学与运动生理学全部课程"
+    }
+  ],
+  "experience": [
+    {
+      "company": "个人工作室",
+      "role": "普拉提教练",
+      "start": "2021.05",
+      "end": "至今",
+      "bullets": [
+        "一对一授课超 3000 节",
+        "带 4 人小班，每周 6 节",
+        "学员平均续课 18 节以上"
+      ]
+    },
+    {
+      "company": "某某健身中心",
+      "role": "团课教练",
+      "start": "2018.07",
+      "end": "2021.04",
+      "bullets": [
+        "每周 12 节团课，单节 16 人",
+        "负责新教练的动作标准化培训"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "产后恢复 12 周课程",
+      "role": "课程设计",
+      "start": "2024.01",
+      "end": "2024.12",
+      "bullets": [
+        "按周拆成 4 个阶段，每阶段 3 个动作组",
+        "26 位学员完成，腹直肌分离平均缩小 1.2 指"
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "group": "专业",
+      "items": [
+        "器械普拉提（Reformer）",
+        "体态评估",
+        "产后恢复训练"
+      ]
+    },
+    {
+      "group": "资质",
+      "items": [
+        "某国际普拉提认证",
+        "急救与 CPR"
+      ]
+    }
+  ],
+  "awards": [
+    {
+      "title": "年度优秀教练",
+      "year": "2023",
+      "issuer": "某某健身中心"
+    }
+  ],
+  "languages": [
+    {
+      "name": "英语",
+      "level": "可英文授课"
+    }
+  ]
+}

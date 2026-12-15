@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="{{lang}}">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>{{siteTitle}}</title>
+<meta name="description" content="{{siteDescription}}">
+<meta name="theme-color" content="#1b2430">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{{siteTitle}}">
+<meta property="og:description" content="{{siteDescription}}">
+<meta property="og:image" content="{{share.image}}">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="assets/runtime.css">
+<link rel="stylesheet" href="assets/theme.css">
+</head>
+<body>
+
+<!-- 首屏 -->
+<header class="band">
+  <div class="band-inner">
+    {{#if logo}}<img class="logo" src="{{logo}}" alt="{{companyName}}">{{/if}}
+    <h1 data-reveal>{{companyName}}</h1>
+    {{#if enName}}<p class="en" data-reveal>{{enName}}</p>{{/if}}
+    <p class="slogan" data-reveal>{{slogan}}</p>
+    {{#if stats}}
+    <ul class="stats" data-reveal>
+      {{#each stats}}<li><b>{{value}}</b><span>{{label}}</span></li>{{/each}}
+    </ul>
+    {{/if}}
+  </div>
+</header>
+
+<div class="page">
+
+  <!-- 我们是谁 -->
+  {{#unless derived.hidden.about}}
+  <section data-sec="about" class="about">
+    <div class="sec-head" data-reveal>
+      <span class="sec-no"></span><span class="sec-title">我们是谁</span>
+      <span class="label sec-en">About</span>
+    </div>
+    <p class="intro" data-reveal>{{intro|br}}</p>
+    {{#if foundedYear}}<p class="since" data-reveal>成立于 {{foundedYear}} 年</p>{{/if}}
+  </section>
+  {{/unless}}
+
+  <!-- 业务 -->
+  {{#unless derived.hidden.businesses}}
+  <section data-sec="businesses" class="biz">
+    <div class="sec-head" data-reveal>
+      <span class="sec-no"></span><span class="sec-title">我们做什么</span>
+      <span class="label sec-en">What We Do</span>
+    </div>
+    <div class="cards">
+      {{#each businesses}}
+      <article class="biz-card" data-reveal>
+        {{#if image}}<figure><img src="{{image}}" alt="{{title}}" data-lightbox></figure>{{/if}}
+        <h3>{{title}}</h3>
+        <p>{{desc}}</p>
+      </article>
+      {{/each}}
+    </div>
+  </section>
+  {{/unless}}
+
+  <!-- 发展历程 -->
+  {{#unless derived.hidden.milestones}}
+  {{#if milestones}}
+  <section data-sec="milestones" class="timeline">
+    <div class="sec-head" data-reveal>
+      <span class="sec-no"></span><span class="sec-title">发展历程</span>
+      <span class="label sec-en">Milestones</span>
+    </div>
+    <ol class="tl" data-reveal>
+      {{#each milestones}}<li><span class="y">{{year}}</span><span class="t">{{text}}</span></li>{{/each}}
+    </ol>
+  </section>
+  {{/if}}
+  {{/unless}}
+
+  <!-- 团队 -->
+  {{#unless derived.hidden.team}}
+  {{#if team}}
+  <section data-sec="team" class="team">
+    <div class="sec-head" data-reveal>
+      <span class="sec-no"></span><span class="sec-title">团队</span>
+      <span class="label sec-en">Team</span>
+    </div>
+    <div class="members">
+      {{#each team}}
+      <div class="member" data-reveal>
+        {{#if photo}}<img src="{{photo}}" alt="{{name}}" data-lightbox>{{/if}}
+        <h3>{{name}}</h3>
+        <p>{{role}}</p>
+      </div>
+      {{/each}}
+    </div>
+  </section>
+  {{/if}}
+  {{/unless}}
+
+  <!-- 联系 -->
+  {{#unless derived.hidden.contact}}
+  <section data-sec="contact" class="contact">
+    <div class="sec-head" data-reveal>
+      <span class="sec-no"></span><span class="sec-title">联系我们</span>
+      <span class="label sec-en">Contact</span>
+    </div>
+    <ul class="reach" data-reveal>
+      {{#if contact.phone}}<li><button type="button" data-copy="{{contact.phone}}">{{contact.phone}}</button></li>{{/if}}
+      {{#if contact.email}}<li><button type="button" data-copy="{{contact.email}}">{{contact.email}}</button></li>{{/if}}
+      {{#if contact.wechat}}<li><span class="plain">微信 {{contact.wechat}}</span></li>{{/if}}
+      {{#if contact.address}}<li><button type="button" data-copy="{{contact.address}}">{{contact.address}}</button></li>{{/if}}
+      {{#if contact.hours}}<li><span class="plain">{{contact.hours}}</span></li>{{/if}}
+    </ul>
+    {{#if contact.mapUrl}}<a class="btn" href="{{contact.mapUrl}}" target="_blank" rel="noopener">查看地图</a>{{/if}}
+  </section>
+  {{/unless}}
+
+  <!-- 自己加的区块 -->
+  {{#each customSections}}
+  <section data-block="{{@index}}" class="custom">
+    <div class="sec-head" data-reveal>
+      <span class="sec-no"></span><span class="sec-title">{{title}}</span>
+      {{#if kicker}}<span class="label sec-en">{{kicker}}</span>{{/if}}
+    </div>
+    {{#if image}}<figure class="fig" data-reveal><img src="{{image}}" alt="{{imageAlt}}" data-lightbox></figure>{{/if}}
+    {{#if body}}<div class="body" data-reveal>{{body|br}}</div>{{/if}}
+    {{#if images}}<div class="shots" data-reveal>{{#each images}}<img src="{{this}}" alt="" data-lightbox>{{/each}}</div>{{/if}}
+    {{#if buttonUrl}}<a class="btn" href="{{buttonUrl}}" target="_blank" rel="noopener">{{#if buttonLabel}}{{buttonLabel}}{{else}}查看详情{{/if}}</a>{{/if}}
+  </section>
+  {{/each}}
+
+  <footer class="foot">
+    {{#if footer.sign}}<div class="foot-sign">{{footer.sign}}</div>{{/if}}
+    {{#if footer.text}}<div class="foot-text">{{footer.text}}</div>{{/if}}
+  </footer>
+
+</div>
+
+<button type="button" class="to-top" data-top aria-label="返回顶部">↑</button>
+<script src="assets/runtime.js"></script>
+</body>
+</html>

@@ -1,0 +1,31 @@
+{
+  "id": "event-workshop",
+  "name": "报名表",
+  "category": "event",
+  "version": "1.0.0",
+  "description": "课表用真表格、名额做成可勾选的卡片、底部一个大报名按钮：适合按讲次报名的工作坊与系列课",
+  "thumb": "thumb.svg",
+  "schema": "../../schema/event.schema.json",
+  "engine": "1.0",
+  "sections": [
+    { "id": "header", "name": "课程与时间", "required": true, "fields": ["siteTitle", "siteDescription", "theme.palette", "share.image", "eventName", "subtitle", "date", "time", "organizer", "venue.name", "venue.hall"] },
+    { "id": "agenda", "name": "课表", "required": true, "fields": ["agenda"] },
+    { "id": "highlights", "name": "你会学到", "required": false, "fields": ["highlights"] },
+    { "id": "tickets", "name": "名额与价格", "required": true, "fields": ["tickets", "registerUrl"] },
+    { "id": "speakers", "name": "带课的人", "required": false, "fields": ["speakers"] },
+    { "id": "faq", "name": "须知", "required": false, "fields": ["faq"] },
+    { "id": "venue", "name": "地址", "required": false, "fields": ["venue.address", "venue.mapUrl"] },
+    { "id": "custom", "name": "自定义区块", "required": false, "fields": ["customSections"] },
+    { "id": "footer", "name": "页脚", "required": false, "fields": ["footer.text", "footer.sign"] }
+  ],
+  "features": ["reveal", "lightbox"],
+  "palettes": [
+    { "id": "paper", "name": "陶纸", "values": { "--paper": "#f6f3ec", "--paper-2": "#efe9dd", "--ink": "#1b1813", "--ink-soft": "#4d473c", "--grey": "#8a8375", "--line": "#ded6c6", "--accent": "#9a4b22" } },
+    { "id": "night", "name": "夜课", "values": { "--paper": "#14110d", "--paper-2": "#1d1913", "--ink": "#f1ebdd", "--ink-soft": "#bab2a1", "--grey": "#827a6b", "--line": "#2f2a21", "--accent": "#e0a05a" } }
+  ],
+  "slots": {
+    "speakers[].photo": { "ratio": "1:1", "minWidth": 600, "note": "讲师照片，方图，会做黑白处理" },
+    "customSections[].image": { "ratio": "16:9", "minWidth": 1200, "note": "自定义区块配图" },
+    "share.image": { "ratio": "1.91:1", "minWidth": 1200, "note": "分享缩略图" }
+  }
+}

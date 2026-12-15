@@ -1,0 +1,136 @@
+{
+  "lang": "zh-CN",
+  "siteTitle": "窄门戏剧节｜节目册",
+  "siteDescription": "六部小戏，三间由旧纺织厂车间改的剧场，一天演完。",
+  "theme": {
+    "palette": "paper"
+  },
+  "share": {
+    "image": "media/event-poster.jpg"
+  },
+  "footer": {
+    "text": "5 月 1 日 13:00 开场，凭票入场",
+    "sign": "窄门戏剧节"
+  },
+  "eventName": "窄门戏剧节",
+  "subtitle": "六部小戏，三间车间剧场，一天里连着演",
+  "poster": "media/gen-cinema.jpg",
+  "date": "2027-05-01",
+  "time": "13:00",
+  "organizer": "某某剧社 × 旧纺织厂艺术区",
+  "venue": {
+    "name": "旧纺织厂艺术区",
+    "hall": "一号/二号/三号车间",
+    "address": "江苏省某某市某某路 66 号",
+    "mapUrl": "https://uri.amap.com/search?keyword=%E8%89%BA%E6%9C%AF%E5%8C%BA"
+  },
+  "highlights": [
+    {
+      "title": "三场同时开演",
+      "desc": "每场限 60 人，票面对应车间号，走错厅不放行。"
+    },
+    {
+      "title": "演后谈",
+      "desc": "每场结束留 20 分钟，导演和演员留在台上，问什么都行。"
+    },
+    {
+      "title": "没有中场",
+      "desc": "六部戏每部 35–45 分钟，中间 20 分钟换场，可以在院子里喝水。"
+    }
+  ],
+  "agenda": [
+    {
+      "time": "13:00",
+      "title": "《窄门》· 一号车间",
+      "speaker": "某某剧社 · 45 分钟"
+    },
+    {
+      "time": "13:00",
+      "title": "《三个人和一盏灯》· 二号车间",
+      "speaker": "某某小组 · 38 分钟"
+    },
+    {
+      "time": "14:10",
+      "title": "《夜班》· 三号车间",
+      "speaker": "某某剧社 · 40 分钟"
+    },
+    {
+      "time": "15:20",
+      "title": "《纸上的城市》· 一号车间",
+      "speaker": "特邀 · 42 分钟"
+    },
+    {
+      "time": "16:30",
+      "title": "《等一下》· 二号车间",
+      "speaker": "某某小组 · 35 分钟"
+    },
+    {
+      "time": "17:40",
+      "title": "《散场之后》· 三号车间",
+      "speaker": "某某剧社 · 44 分钟"
+    },
+    {
+      "time": "19:00",
+      "title": "院子里：全体演后谈 + 酒",
+      "speaker": "六组主创"
+    }
+  ],
+  "speakers": [
+    {
+      "name": "何岸",
+      "role": "《窄门》导演",
+      "photo": "media/gen-designer.jpg"
+    },
+    {
+      "name": "温言",
+      "role": "《夜班》主演",
+      "photo": "media/gen-coach.jpg"
+    },
+    {
+      "name": "宋迟",
+      "role": "《纸上的城市》影像",
+      "photo": "media/gen-engineer.jpg"
+    }
+  ],
+  "tickets": [
+    {
+      "name": "单场票",
+      "price": "¥80",
+      "note": "指定车间与场次，售完不补"
+    },
+    {
+      "name": "一日通票",
+      "price": "¥260",
+      "note": "六场都能进，需现场换场次卡"
+    },
+    {
+      "name": "学生票",
+      "price": "¥50",
+      "note": "单场，现场验学生证"
+    }
+  ],
+  "registerUrl": "https://example.com/narrowgate",
+  "faq": [
+    {
+      "q": "迟到了能进吗？",
+      "a": "开演 10 分钟后不再放行，可以在院子看直播屏。"
+    },
+    {
+      "q": "车间里冷吗？",
+      "a": "旧厂房没有暖气，五月晚上还是凉，建议带件外套。"
+    },
+    {
+      "q": "通票怎么换场次？",
+      "a": "进场时在门口桌子换一张手写场次卡，先到先得。"
+    }
+  ],
+  "customSections": [
+    {
+      "title": "关于这三个车间",
+      "kicker": "场地",
+      "body": "一号车间保留原来的行车轨道，观众席是阶梯木架；二号车间只有 60 平米，四面都是墙；三号车间顶上有天窗，白天演戏不用开灯。",
+      "image": "media/gen-workshop.jpg",
+      "imageAlt": "旧车间剧场"
+    }
+  ]
+}

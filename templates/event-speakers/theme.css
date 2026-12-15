@@ -1,0 +1,65 @@
+/* 讲者与日程页：信息密度高，像一份会议手册 */
+:root{
+  --paper:#f5f6f8; --paper-2:#ffffff; --ink:#14181f; --ink-soft:#4a5261;
+  --grey:#8b93a1; --line:#dfe3ea; --accent:#2f5d8c;
+  --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;
+}
+body{background:var(--paper);color:var(--ink);font-family:var(--sans);line-height:1.75;font-size:15px}
+.page{max-width:900px;margin:0 auto;padding:48px 24px calc(48px + env(safe-area-inset-bottom))}
+img{width:100%;object-fit:cover}
+
+.hero{display:grid;grid-template-columns:1.15fr 1fr;gap:40px;align-items:center}
+.kicker{margin:0;font-size:12px;letter-spacing:.22em;color:var(--accent)}
+h1{margin:12px 0 0;font-size:clamp(28px,6vw,42px);font-weight:600;letter-spacing:.05em;line-height:1.3}
+.sub{margin:12px 0 0;font-size:16px;color:var(--ink-soft)}
+.org{margin:8px 0 0;font-size:13px;color:var(--grey)}
+.acts{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;margin-top:24px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 28px;background:var(--ink);color:var(--paper-2);font-size:14px;letter-spacing:.16em;text-decoration:none;border:0;border-radius:4px;cursor:pointer}
+.btn:hover{background:var(--accent)}
+.link{border:0;background:none;padding:0;font-size:13px;color:var(--accent);cursor:pointer;text-decoration:underline;text-underline-offset:4px}
+.where{margin:16px 0 0;font-size:13px;color:var(--ink-soft)}
+.poster{margin:0}
+.poster img{aspect-ratio:3/4;border-radius:8px;background:var(--paper-2)}
+
+section{margin-top:64px}
+h2{margin:0 0 22px;font-size:12px;font-weight:600;letter-spacing:.32em;color:var(--accent);text-transform:uppercase}
+
+.people{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:18px}
+.people article{background:var(--paper-2);border:1px solid var(--line);border-radius:10px;padding:18px;text-align:center}
+.people img{width:96px;height:96px;margin:0 auto 12px;border-radius:50%;object-fit:cover}
+.people h3{margin:0;font-size:16px;font-weight:600}
+.people p{margin:4px 0 0;font-size:12px;color:var(--grey)}
+
+.agenda table{width:100%;border-collapse:collapse;background:var(--paper-2);border:1px solid var(--line);border-radius:10px;overflow:hidden;font-size:14px}
+.agenda th{width:92px;padding:14px 16px;text-align:left;font-weight:400;color:var(--accent);border-bottom:1px solid var(--line);vertical-align:top}
+.agenda td{padding:14px 16px;border-bottom:1px solid var(--line);color:var(--ink-soft);vertical-align:top}
+.agenda td.s{width:26%;font-size:13px;color:var(--grey)}
+.agenda tr:last-child th,.agenda tr:last-child td{border-bottom:0}
+
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.cols article{background:var(--paper-2);border:1px solid var(--line);border-radius:10px;padding:22px 20px}
+.cols h3{margin:0;font-size:16px;font-weight:600}
+.cols .p{display:block;margin-top:6px;font-size:24px;font-weight:600;color:var(--accent)}
+.cols p{margin:8px 0 0;font-size:13px;color:var(--ink-soft)}
+
+.faq details{border-bottom:1px solid var(--line);padding:14px 0}
+.faq summary{cursor:pointer;font-size:15px;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::before{content:"＋";margin-right:10px;color:var(--accent)}
+.faq details[open] summary::before{content:"－"}
+.faq p{margin:10px 0 0 26px;font-size:14px;color:var(--ink-soft)}
+
+.custom .sub{margin:-14px 0 14px;font-size:12px;letter-spacing:.2em;color:var(--grey)}
+.custom .fig{margin:0 0 14px}
+.custom .body{font-size:14px;color:var(--ink-soft)}
+.custom .shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:8px;margin:12px 0}
+.custom .shots img{aspect-ratio:1/1;border-radius:6px}
+
+.foot{margin-top:64px;padding-top:18px;border-top:1px solid var(--line);font-size:12px;color:var(--grey)}
+.foot .sign{margin-top:4px;letter-spacing:.2em}
+
+@media(max-width:720px){
+  .hero{grid-template-columns:1fr;gap:24px}
+  .poster img{aspect-ratio:4/3}
+  .agenda td.s{display:none}
+}

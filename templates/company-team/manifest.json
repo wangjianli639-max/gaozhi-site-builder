@@ -1,0 +1,77 @@
+{
+  "id": "company-team",
+  "name": "团队与历程页",
+  "category": "company",
+  "version": "1.1.0",
+  "description": "白底左对齐：先介绍机构，再放团队头像、发展历程和业务清单：适合小团队、实验室、工作室",
+  "thumb": "thumb.svg",
+  "schema": "../../schema/company.schema.json",
+  "engine": "1.0",
+  "sections": [
+    {
+      "id": "hero",
+      "name": "机构介绍",
+      "required": true,
+      "fields": ["siteTitle", "siteDescription", "companyName", "enName", "logo", "slogan", "intro", "foundedYear", "theme.palette", "share.image"]
+    },
+    {
+      "id": "team",
+      "name": "团队",
+      "required": false,
+      "fields": ["team"]
+    },
+    {
+      "id": "milestones",
+      "name": "发展历程",
+      "required": false,
+      "fields": ["milestones"]
+    },
+    {
+      "id": "businesses",
+      "name": "业务",
+      "required": true,
+      "fields": ["businesses"]
+    },
+    {
+      "id": "contact",
+      "name": "联系与页脚",
+      "required": true,
+      "fields": ["contact", "footer.text", "footer.sign"]
+    }
+  ],
+  "features": ["reveal", "lightbox", "copy", "top"],
+  "palettes": [
+    {
+      "id": "paper",
+      "name": "纸白墨绿",
+      "values": {
+        "--paper": "#f7f6f1",
+        "--paper-2": "#ffffff",
+        "--ink": "#191a17",
+        "--ink-soft": "#54574f",
+        "--grey": "#8c8f85",
+        "--line": "#e2e1d8",
+        "--accent": "#2f5d4a"
+      }
+    },
+    {
+      "id": "ink",
+      "name": "墨黑",
+      "values": {
+        "--paper": "#f6f6f7",
+        "--paper-2": "#ffffff",
+        "--ink": "#17181b",
+        "--ink-soft": "#50545c",
+        "--grey": "#878c96",
+        "--line": "#dcdee3",
+        "--accent": "#3b4a6b"
+      }
+    }
+  ],
+  "slots": {
+    "logo": { "ratio": "auto", "minWidth": 400, "note": "标识" },
+    "team[].photo": { "ratio": "3:4", "minWidth": 720, "note": "成员照片，竖图效果最好" },
+    "businesses[].image": { "ratio": "4:3", "minWidth": 1080, "note": "业务配图，可留空" },
+    "share.image": { "ratio": "1:1", "minWidth": 600, "note": "分享缩略图" }
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "lang": "zh-CN",
+  "siteTitle": "白露｜日常马克杯",
+  "siteDescription": "350ml、直筒、内壁全白，喝完一冲就干净。",
+  "theme": {
+    "palette": "paper"
+  },
+  "share": {
+    "image": "media/product-hero.jpg"
+  },
+  "footer": {
+    "text": "破损包换，运费我们出",
+    "sign": "白露"
+  },
+  "productName": "白露 马克杯",
+  "tagline": "一只不用挑角度拍照的杯子",
+  "heroImage": "media/gen-cup-trio.jpg",
+  "gallery": [
+    {
+      "src": "media/gen-cup-trio.jpg",
+      "alt": "桌上的白露杯"
+    },
+    {
+      "src": "media/gen-handmade-cup.jpg",
+      "alt": "窗边的白露杯"
+    },
+    {
+      "src": "media/product-scene-2.jpg",
+      "alt": "白露杯与早餐"
+    },
+    {
+      "src": "media/product-scene-4.jpg",
+      "alt": "两只白露杯"
+    }
+  ],
+  "sellingPoints": [
+    {
+      "title": "直筒好洗",
+      "desc": "内壁没有接口和死角，海绵一撸到底，咖啡渍不挂壁。"
+    },
+    {
+      "title": "杯口不割嘴",
+      "desc": "口沿倒了 0.4mm 的圆角，喝到最后一口也不觉得薄。"
+    },
+    {
+      "title": "能扣进杯架",
+      "desc": "杯底直径 68mm，常见橱柜杯架、车载杯座都能放。"
+    }
+  ],
+  "specs": [
+    {
+      "label": "容量",
+      "value": "350ml"
+    },
+    {
+      "label": "材质",
+      "value": "新骨瓷"
+    },
+    {
+      "label": "重量",
+      "value": "265g"
+    },
+    {
+      "label": "尺寸",
+      "value": "口径 80 × 高 92mm"
+    },
+    {
+      "label": "适用",
+      "value": "微波炉 / 洗碗机"
+    }
+  ],
+  "scenarios": [
+    {
+      "title": "早上一杯",
+      "desc": "满杯 350ml，配一杯手冲刚好，不用续第二次。",
+      "image": "media/product-scene-2.jpg"
+    },
+    {
+      "title": "下午续杯",
+      "desc": "杯壁薄，凉得比厚杯快，夏天喝冰的也合适。",
+      "image": "media/product-scene-3.jpg"
+    }
+  ],
+  "price": {
+    "amount": "¥98",
+    "note": "两只一套 ¥178"
+  },
+  "buyUrl": "https://example.com/buy/bailu",
+  "faq": [
+    {
+      "q": "会掉釉吗？",
+      "a": "正常使用和洗碗机都不会，别用钢丝球擦就行。"
+    },
+    {
+      "q": "可以刻名字吗？",
+      "a": "可以，单只加 ¥20，六个字以内。"
+    }
+  ],
+  "contact": {
+    "phone": "400-000-0000",
+    "email": "hi@bailu.example.com",
+    "hours": "周一至周五 10:00–18:00"
+  }
+}

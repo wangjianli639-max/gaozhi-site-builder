@@ -1,0 +1,89 @@
+{
+  "lang": "zh-CN",
+  "siteTitle": "恒昌精工｜精密零件制造",
+  "siteDescription": "1999 年开的五金厂，现在给汽车和医疗做小零件，一年 1.8 亿。",
+  "theme": {
+    "palette": "paper"
+  },
+  "share": {
+    "image": "media/company-biz-1.jpg"
+  },
+  "footer": {
+    "text": "图纸与样品可寄厂评估，三日内回复",
+    "sign": "恒昌精工"
+  },
+  "companyName": "恒昌精工",
+  "enName": "HENGCHANG PRECISION",
+  "logo": "media/logo.svg",
+  "slogan": "把一个零件做二十六年，\n公差还没松过。",
+  "intro": "厂在城西工业区，三栋厂房，210 个人，主要做汽车与医疗设备上的小零件。\n最大的客户合作了十七年，最小的订单是 50 件试制；公差按图纸要，不按行情要。",
+  "foundedYear": "1999",
+  "stats": [
+    {
+      "value": "210 人",
+      "label": "在册员工"
+    },
+    {
+      "value": "1.8 亿",
+      "label": "年产值（元）"
+    },
+    {
+      "value": "46 家",
+      "label": "长期客户"
+    }
+  ],
+  "businesses": [
+    {
+      "title": "汽车零件",
+      "desc": "刹车系统与传感器底座，年供货 1200 万件，全部过 PPAP。",
+      "image": "media/gen-workshop.jpg"
+    },
+    {
+      "title": "医疗器械件",
+      "desc": "不锈钢与钛合金小件，十万级洁净车间，可追溯到单件炉号。",
+      "image": "media/company-biz-2.jpg"
+    },
+    {
+      "title": "小批量试制",
+      "desc": "50 件起做，五天出样，图纸改了重开模也只按件计费。",
+      "image": "media/company-biz-3.jpg"
+    }
+  ],
+  "milestones": [
+    {
+      "year": "1999",
+      "text": "八个人、四台旧车床，在一间租来的仓库开工。"
+    },
+    {
+      "year": "2008",
+      "text": "上第一条自动化线，人工从 60 人减到 22 人，产能翻三倍。"
+    },
+    {
+      "year": "2016",
+      "text": "通过医疗器械质量体系认证，开始接手术器械配件。"
+    },
+    {
+      "year": "2023",
+      "text": "二厂投产，专做小批量与试制，与大货产线分开。"
+    }
+  ],
+  "team": [
+    {
+      "name": "周恒昌",
+      "role": "创始人 · 总工",
+      "photo": "media/gen-engineer.jpg"
+    },
+    {
+      "name": "陈禾",
+      "role": "质量与体系",
+      "photo": "media/gen-bookseller.jpg"
+    }
+  ],
+  "contact": {
+    "address": "浙江省某某市城西工业区 恒星路 18 号",
+    "phone": "0570-0000000",
+    "email": "sales@hengchang.example.com",
+    "hours": "周一至周六 08:00–17:30",
+    "mapUrl": "https://uri.amap.com/search?keyword=%E5%B7%A5%E4%B8%9A%E5%8C%BA"
+  }
+}

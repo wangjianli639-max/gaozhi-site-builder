@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="{{lang}}">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>{{siteTitle}}</title>
+<meta name="description" content="{{siteDescription}}">
+<meta name="theme-color" content="#14100f">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{{siteTitle}}">
+<meta property="og:description" content="{{siteDescription}}">
+<meta property="og:image" content="{{share.image}}">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="assets/runtime.css">
+<link rel="stylesheet" href="assets/theme.css">
+</head>
+<body>
+
+<div class="page">
+
+  <header class="head">
+    <div class="topline">
+      <span class="org">{{#if organizer}}{{organizer}}{{else}}{{siteTitle}}{{/if}}</span>
+      {{#if registerUrl}}<a class="reg-top" href="{{registerUrl}}" target="_blank" rel="noopener">报名</a>{{/if}}
+    </div>
+
+    <h1 class="title">{{eventName}}</h1>
+
+    <div class="band" aria-hidden="true">
+      <span>{{date}} · {{time}} · {{venue.name}} · </span><span>{{date}} · {{time}} · {{venue.name}} · </span>
+    </div>
+
+    <div class="sub">
+      {{#if subtitle}}<p class="lede">{{subtitle}}</p>{{/if}}
+      <ul class="facts">
+        <li><span class="k">日期</span><span class="v">{{date}}{{#if derived.weekday}} {{derived.weekday}}{{/if}}</span></li>
+        <li><span class="k">时间</span><span class="v">{{time}}</span></li>
+        <li><span class="k">地点</span><span class="v">{{venue.name}}{{#if venue.hall}} · {{venue.hall}}{{/if}}</span></li>
+      </ul>
+    </div>
+  </header>
+
+  {{#if poster}}
+  <figure class="poster" data-reveal>
+    <img src="{{poster}}" alt="{{eventName}}">
+    <figcaption>
+      <span class="left">{{date}}</span>
+      <span class="cap">{{#if venue.address}}{{venue.address}}{{else}}{{eventName}}{{/if}}</span>
+    </figcaption>
+  </figure>
+  {{/if}}
+
+  {{#unless derived.hidden.highlights}}
+  {{#if highlights}}
+  <section data-sec="highlights" class="highlights" data-reveal>
+    <p class="lab">看点</p>
+    <div class="hl">
+      {{#each highlights}}
+      <div class="hl-i">
+        <span class="no">{{@number}}</span>
+        <h3>{{title}}</h3>
+        <p>{{desc}}</p>
+      </div>
+      {{/each}}
+    </div>
+  </section>
+  {{/if}}
+  {{/unless}}
+
+  {{#unless derived.hidden.agenda}}
+  {{#if agenda}}
+  <section data-sec="agenda" class="agenda" id="agenda" data-reveal>
+    <p class="lab">流程</p>
+    <ol class="rows">
+      {{#each agenda}}
+      <li class="row">
+        <span class="t">{{time}}</span>
+        <span class="name">{{title}}</span>
+        {{#if speaker}}<span class="sp">{{speaker}}</span>{{/if}}
+      </li>
+      {{/each}}
+    </ol>
+  </section>
+  {{/if}}
+  {{/unless}}
+
+  {{#unless derived.hidden.speakers}}
+  {{#if speakers}}
+  <section data-sec="speakers" class="speakers" data-reveal>
+    <p class="lab">讲者</p>
+    <div class="sp-grid">
+      {{#each speakers}}
+      <figure class="sp-card">
+        {{#if photo}}<img src="{{photo}}" alt="{{name}}" data-lightbox>{{/if}}
+        <figcaption><span class="sn">{{name}}</span><span class="sr">{{role}}</span></figcaption>
+      </figure>
+      {{/each}}
+    </div>
+  </section>
+  {{/if}}
+  {{/unless}}
+
+  {{#unless derived.hidden.tickets}}
+  {{#if tickets}}
+  <section data-sec="tickets" class="tickets" data-reveal>
+    <p class="lab">票种</p>
+    <div class="tk-grid">
+      {{#each tickets}}
+      <div class="tk">
+        <span class="tk-n">{{name}}</span>
+        <span class="tk-p">{{price}}</span>
+        {{#if note}}<span class="tk-note">{{note}}</span>{{/if}}
+      </div>
+      {{/each}}
+    </div>
+    {{#if registerUrl}}<a class="cta" href="{{registerUrl}}" target="_blank" rel="noopener">立即报名</a>{{/if}}
+  </section>
+  {{/if}}
+  {{/unless}}
+
+  {{#unless derived.hidden.faq}}
+  {{#if faq}}
+  <section data-sec="faq" class="faq" data-reveal>
+    <p class="lab">常见问题</p>
+    {{#each faq}}
+    <details class="qa">
+      <summary>{{q}}</summary>
+      <p>{{a}}</p>
+    </details>
+    {{/each}}
+  </section>
+  {{/if}}
+  {{/unless}}
+
+  {{#each customSections}}
+  <section data-block="{{@index}}" class="custom" data-reveal>
+    <p class="lab">{{title}}</p>
+    {{#if kicker}}<p class="kick">{{kicker}}</p>{{/if}}
+    {{#if image}}<figure class="cfig"><img src="{{image}}" alt="{{imageAlt}}" data-lightbox></figure>{{/if}}
+    {{#if body}}<div class="cbody">{{body|br}}</div>{{/if}}
+    {{#if images}}<div class="cstrip">{{#each images}}<img src="{{this}}" alt="" data-lightbox>{{/each}}</div>{{/if}}
+    {{#if buttonUrl}}<a class="cta" href="{{buttonUrl}}" target="_blank" rel="noopener">{{#if buttonLabel}}{{buttonLabel}}{{else}}查看详情{{/if}}</a>{{/if}}
+  </section>
+  {{/each}}
+
+  <footer class="foot">
+    <span class="fsign">{{#if footer.sign}}{{footer.sign}}{{else}}{{eventName}}{{/if}}</span>
+    <span class="fline">{{date}} · {{venue.name}}</span>
+  </footer>
+</div>
+
+<script src="assets/runtime.js"></script>
+</body>
+</html>

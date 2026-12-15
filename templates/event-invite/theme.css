@@ -1,0 +1,71 @@
+/* 邀请函式活动页：一张卡 + 四角细线，像收到一封邀请 */
+:root{
+  --paper:#f6f5ef; --paper-2:#ffffff; --ink:#181b17; --ink-soft:#50564c;
+  --grey:#888e83; --line:#e0e1d6; --accent:#2f5d4a;
+  --serif:"Songti SC","STSong","Noto Serif CJK SC","Source Han Serif SC",serif;
+}
+body{background:var(--paper);color:var(--ink);font-family:var(--serif);font-weight:300;line-height:1.9}
+.page{max-width:620px;margin:0 auto;padding:32px 18px calc(48px + env(safe-area-inset-bottom))}
+img{width:100%;object-fit:cover}
+
+.card{position:relative;background:var(--paper-2);border:1px solid var(--line);padding:44px 28px 36px;text-align:center}
+.corner{position:absolute;width:16px;height:16px;border:1px solid var(--accent)}
+.corner.tl{top:10px;left:10px;border-right:0;border-bottom:0}
+.corner.tr{top:10px;right:10px;border-left:0;border-bottom:0}
+.corner.bl{bottom:10px;left:10px;border-right:0;border-top:0}
+.corner.br{bottom:10px;right:10px;border-left:0;border-top:0}
+.date{margin:0;font-size:12px;letter-spacing:.34em;color:var(--accent)}
+h1{margin:14px 0 0;font-size:clamp(26px,7vw,38px);font-weight:400;letter-spacing:.12em;line-height:1.35}
+.sub{margin:10px 0 0;font-size:15px;color:var(--ink-soft)}
+.org{margin:8px 0 0;font-size:12px;letter-spacing:.2em;color:var(--grey)}
+.poster{margin:26px 0 0}
+.poster img{aspect-ratio:3/4}
+.info{margin:24px 0 0;text-align:left;border-top:1px solid var(--line)}
+.info .row{display:flex;gap:16px;padding:12px 0;border-bottom:1px solid var(--line);font-size:14px}
+.info .k{flex:none;width:40px;color:var(--accent);font-size:12px;letter-spacing:.2em;padding-top:3px}
+.info .v{color:var(--ink-soft)}
+.acts{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:12px 20px;margin-top:24px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 30px;background:var(--ink);color:var(--paper-2);font-family:inherit;font-size:14px;letter-spacing:.2em;text-decoration:none;border:0;cursor:pointer}
+.btn:hover{background:var(--accent)}
+.link{border:0;background:none;padding:0;font-family:inherit;font-size:13px;color:var(--accent);cursor:pointer;text-decoration:underline;text-underline-offset:4px}
+
+section{margin-top:52px}
+h2{margin:0 0 22px;font-size:13px;font-weight:400;letter-spacing:.4em;color:var(--accent);text-align:center}
+
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.cols article{background:var(--paper-2);border:1px solid var(--line);padding:20px 18px;text-align:center}
+.cols .no{font-size:11px;letter-spacing:.3em;color:var(--grey)}
+.cols h3{margin:6px 0 0;font-size:16px;font-weight:400;letter-spacing:.08em}
+.cols p{margin:8px 0 0;font-size:13px;color:var(--ink-soft)}
+.tickets .p{display:block;margin-top:6px;font-size:20px;color:var(--accent)}
+
+.agenda ol{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.agenda li{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:baseline;padding:12px 0;border-bottom:1px solid var(--line);font-size:14px}
+.agenda .t{flex:none;width:56px;color:var(--accent);font-size:13px}
+.agenda .n{flex:1 1 60%}
+.agenda .s{font-size:12px;color:var(--grey)}
+
+.faq details{border-bottom:1px solid var(--line);padding:14px 0}
+.faq summary{cursor:pointer;font-size:15px;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::before{content:"＋";margin-right:10px;color:var(--accent)}
+.faq details[open] summary::before{content:"－"}
+.faq p{margin:10px 0 0 26px;font-size:14px;color:var(--ink-soft)}
+
+.custom .sub{margin:-14px 0 16px;text-align:center;font-size:12px;letter-spacing:.3em;color:var(--grey)}
+.custom .fig{margin:0 0 14px}
+.custom .body{font-size:14px;color:var(--ink-soft)}
+.custom .shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:8px;margin:12px 0}
+.custom .shots img{aspect-ratio:1/1}
+
+.foot{margin-top:56px;text-align:center;font-size:12px;color:var(--grey)}
+.foot .sign{margin-top:4px;letter-spacing:.2em}
+
+@media(max-width:480px){
+  .cols{grid-template-columns:1fr}
+  .card{padding:36px 20px 30px}
+}
+@media print{
+  body{background:#fff}
+  [data-top]{display:none}
+}

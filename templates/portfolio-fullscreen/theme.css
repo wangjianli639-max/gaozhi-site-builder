@@ -1,0 +1,52 @@
+/* 全幅作品集：图片占满宽度，文字退到图片下面 */
+:root{
+  --paper:#131211; --paper-2:#1c1a18; --ink:#f2efe9; --ink-soft:#c3bdb2;
+  --grey:#8d877c; --line:#2e2b27; --accent:#d8a25c;
+  --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;
+}
+body{background:var(--paper);color:var(--ink);font-family:var(--sans);line-height:1.8;font-size:15px}
+.page{max-width:860px;margin:0 auto;padding:0 0 calc(48px + env(safe-area-inset-bottom))}
+img{width:100%;object-fit:cover}
+
+.hero{min-height:78vh;display:flex;flex-direction:column;justify-content:center;padding:72px 24px 48px;text-align:center}
+.avatar{width:116px;height:116px;margin:0 auto 22px;border-radius:50%;object-fit:cover;border:1px solid var(--line)}
+h1{margin:0;font-size:clamp(28px,7vw,42px);font-weight:500;letter-spacing:.1em}
+.role{margin:10px 0 0;font-size:14px;letter-spacing:.34em;color:var(--accent);text-transform:uppercase}
+.bio{margin:22px auto 0;max-width:34em;font-size:15px;color:var(--ink-soft)}
+
+section{padding:0 24px;margin-top:72px}
+h2{margin:0 0 28px;font-size:12px;font-weight:500;letter-spacing:.42em;color:var(--accent);text-transform:uppercase}
+
+.work{margin-bottom:72px}
+.work figure{position:relative;margin:0}
+.work img{aspect-ratio:16/10;background:var(--paper-2)}
+.work figcaption{display:flex;align-items:baseline;gap:12px;margin-top:14px}
+.work .no{font-size:12px;color:var(--accent);letter-spacing:.2em}
+.work .t{font-size:18px;font-weight:500;letter-spacing:.06em}
+.work .y{margin-left:auto;font-size:12px;color:var(--grey)}
+.work .meta{margin-top:10px}
+.work .sum{margin:0;font-size:14px;color:var(--ink-soft)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 0}
+.tags i{font-style:normal;font-size:11px;padding:3px 10px;border:1px solid var(--line);border-radius:999px;color:var(--grey)}
+.more{display:inline-block;margin-top:12px;font-size:13px;color:var(--accent);text-decoration:none;border-bottom:1px solid currentColor}
+
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.col{padding:22px 20px;border:1px solid var(--line);background:var(--paper-2)}
+.col h3{margin:0;font-size:16px;font-weight:500}
+.col p{margin:8px 0 0;font-size:13px;color:var(--ink-soft)}
+.price{display:inline-block;margin-top:12px;font-size:13px;color:var(--accent);letter-spacing:.08em}
+
+.reach{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px 26px;font-size:15px}
+.reach button,.reach a{border:0;background:none;padding:0;font-size:15px;color:var(--ink);cursor:pointer;text-decoration:none;border-bottom:1px solid var(--line)}
+.reach button:hover,.reach a:hover{color:var(--accent);border-bottom-color:var(--accent)}
+.reach .plain{color:var(--ink-soft)}
+
+.custom .sub{margin:-18px 0 16px;font-size:12px;letter-spacing:.3em;color:var(--grey)}
+.custom .fig{margin:0 0 14px}
+.custom .body{font-size:14px;color:var(--ink-soft)}
+.custom .shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:8px;margin:12px 0}
+.custom .shots img{aspect-ratio:1/1}
+
+.foot{margin-top:72px;padding:26px 24px 0;border-top:1px solid var(--line);font-size:12px;color:var(--grey);text-align:center}
+.foot .sign{margin-top:4px;letter-spacing:.2em}
+.to-top{color:var(--ink);background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.2)}

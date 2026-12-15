@@ -1,0 +1,117 @@
+{
+  "lang": "zh-CN",
+  "siteTitle": "江野 & 温言｜婚礼",
+  "siteDescription": "2027 年 4 月 24 日，一间老电影院，散场后不走。",
+  "theme": {
+    "palette": "night"
+  },
+  "share": {
+    "image": "media/wedding-cover.jpg"
+  },
+  "footer": {
+    "text": "四月二十四日 19:30，胜利电影院二号厅",
+    "sign": "江野 & 温言"
+  },
+  "groom": {
+    "name": "江野",
+    "enName": "JIANG YE",
+    "photo": "media/wedding-groom.jpg",
+    "tags": [
+      "放映员",
+      "收集票根",
+      "记得每部片的开场"
+    ]
+  },
+  "bride": {
+    "name": "温言",
+    "enName": "WEN YAN",
+    "photo": "media/wedding-bride.jpg",
+    "tags": [
+      "配音",
+      "声音很轻",
+      "怕黑但爱看恐怖片"
+    ]
+  },
+  "date": "2027-04-24",
+  "time": "19:30",
+  "dateText": "2027 年 4 月 24 日 · 星期六",
+  "lunarText": "农历三月十八",
+  "venue": {
+    "name": "胜利电影院",
+    "hall": "二号厅 128 座",
+    "address": "上海市某某区某某路 46 号",
+    "mapUrl": "https://uri.amap.com/search?keyword=%E7%94%B5%E5%BD%B1%E9%99%A2",
+    "shuttle": []
+  },
+  "cover": {
+    "photo": "media/wedding-cover.jpg",
+    "kicker": "江野 & 温言",
+    "verticalText": "散场之后",
+    "whisper": "座位不排号，随便坐"
+  },
+  "invitation": {
+    "to": "来看片的人",
+    "body": "我们在一间只有 128 个座的老电影院认识，他是放映员，我在做一部片子的配音。\n四月二十四日晚上七点半，还是二号厅。先放一部 26 分钟的短片，再吃饭。片子是我们自己剪的，别期待太高。"
+  },
+  "quote": "灯亮之前，谁都不知道结局。",
+  "quoteTranslation": "",
+  "story": [
+    {
+      "chapter": "一",
+      "title": "放映室",
+      "subtitle": "2021 年，二号厅",
+      "body": "她来试音，走错进了放映室，看见他在换第三本胶片。他说「坐下看吧，还有二十分钟」。",
+      "photo": "media/wedding-story-1.jpg"
+    },
+    {
+      "chapter": "二",
+      "title": "票根",
+      "subtitle": "2021–2026 年，一个铁盒",
+      "body": "他把两人一起看的每场电影票根都留着，五年攒了 214 张，按日期排好。",
+      "photo": "media/wedding-story-2.jpg"
+    },
+    {
+      "chapter": "三",
+      "title": "散场",
+      "subtitle": "2026 年，最后一场胶片",
+      "body": "影院换数字机那天，他放完最后一场胶片，把空片盒带回了家。",
+      "photo": "media/wedding-g5.jpg"
+    },
+    {
+      "chapter": "四",
+      "title": "四月二十四",
+      "subtitle": "2027 年，二号厅",
+      "body": "我们租下这一晚，放一部自己剪的片子，然后在这个厅里吃饭。",
+      "photo": "media/wedding-g2.jpg"
+    }
+  ],
+  "gallery": [
+    {
+      "src": "media/gen-wedding-cinema.jpg",
+      "alt": "放映厅",
+      "caption": "二号厅"
+    },
+    {
+      "src": "media/gen-cinema.jpg",
+      "alt": "票根",
+      "caption": "214 张票根"
+    }
+  ],
+  "music": {
+    "src": "media/bgm.wav",
+    "title": "片尾曲",
+    "artist": "现场钢琴"
+  },
+  "countdown": {
+    "enabled": true
+  },
+  "notes": [
+    "婚礼当天事务繁忙，若招待不周，请多包涵。",
+    "如果拍到了新娘的照片，请帮她美图一下。",
+    "剩下的，就请大家玩得开心。"
+  ],
+  "secret": {
+    "title": "入场方式",
+    "text": "门口会发一张手写票根，编号从 001 到 128。散场别丢，最后要收回去放进铁盒。"
+  }
+}

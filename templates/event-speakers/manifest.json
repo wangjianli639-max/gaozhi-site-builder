@@ -1,0 +1,82 @@
+{
+  "id": "event-speakers",
+  "name": "讲者与日程页",
+  "category": "event",
+  "version": "1.1.0",
+  "description": "紧凑首屏 + 讲者卡片 + 时间表式日程 + 票务档位：适合论坛、峰会、培训、系列课",
+  "thumb": "thumb.svg",
+  "schema": "../../schema/event.schema.json",
+  "engine": "1.0",
+  "sections": [
+    {
+      "id": "hero",
+      "name": "首屏",
+      "required": true,
+      "fields": ["siteTitle", "siteDescription", "eventName", "subtitle", "poster", "organizer", "date", "time", "venue", "registerUrl", "theme.palette", "share.image"]
+    },
+    {
+      "id": "speakers",
+      "name": "讲者",
+      "required": false,
+      "fields": ["speakers"]
+    },
+    {
+      "id": "agenda",
+      "name": "日程",
+      "required": false,
+      "fields": ["agenda"]
+    },
+    {
+      "id": "tickets",
+      "name": "票务",
+      "required": false,
+      "fields": ["tickets"]
+    },
+    {
+      "id": "faq",
+      "name": "常见问题",
+      "required": false,
+      "fields": ["faq"]
+    },
+    {
+      "id": "footer",
+      "name": "页脚",
+      "required": false,
+      "fields": ["footer.text", "footer.sign"]
+    }
+  ],
+  "features": ["reveal", "lightbox", "copy", "top"],
+  "palettes": [
+    {
+      "id": "paper",
+      "name": "深墨暖白",
+      "values": {
+        "--paper": "#f5f6f8",
+        "--paper-2": "#ffffff",
+        "--ink": "#14181f",
+        "--ink-soft": "#4a5261",
+        "--grey": "#8b93a1",
+        "--line": "#dfe3ea",
+        "--accent": "#2f5d8c"
+      }
+    },
+    {
+      "id": "night",
+      "name": "午夜",
+      "values": {
+        "--paper": "#11141a",
+        "--paper-2": "#191d25",
+        "--ink": "#eef1f6",
+        "--ink-soft": "#b9c2d0",
+        "--grey": "#7f8898",
+        "--line": "#28303c",
+        "--accent": "#8fb0d8"
+      }
+    }
+  ],
+  "slots": {
+    "poster": { "ratio": "3:4", "minWidth": 1080, "note": "活动海报" },
+    "speakers[].photo": { "ratio": "1:1", "minWidth": 720, "note": "讲者头像" },
+    "share.image": { "ratio": "1:1", "minWidth": 600, "note": "分享缩略图" }
+  }
+}

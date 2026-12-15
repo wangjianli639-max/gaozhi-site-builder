@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="{{lang}}">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>{{siteTitle}}</title>
+<meta name="description" content="{{siteDescription}}">
+<meta name="theme-color" content="#f6f5f2">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="{{siteTitle}}">
+<meta property="og:description" content="{{siteDescription}}">
+<meta property="og:image" content="{{share.image}}">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="assets/runtime.css">
+<link rel="stylesheet" href="assets/theme.css">
+</head>
+<body>
+
+<div class="doc">
+
+  <header class="tag-strip">
+    <span class="ts-l">个人档案</span>
+    <span class="ts-c">{{name}}{{#if enName}} / {{enName}}{{/if}}</span>
+    <span class="ts-r">{{derived.year}} 版</span>
+  </header>
+
+  <div class="lede" data-reveal>
+    <h1>{{name}}</h1>
+    <div class="lede-r">
+      <p class="job">{{jobTitle}}</p>
+      <p class="contact">
+        {{#if contact.phone}}<span>{{contact.phone}}</span>{{/if}}
+        {{#if contact.email}}<a href="mailto:{{contact.email}}">{{contact.email}}</a>{{/if}}
+        {{#if contact.city}}<span>{{contact.city}}</span>{{/if}}
+        {{#if contact.wechat}}<span>微信 {{contact.wechat}}</span>{{/if}}
+      </p>
+    </div>
+    {{#if photo}}<img class="pf" src="{{photo}}" alt="{{name}}">{{/if}}
+  </div>
+
+  <div class="cols">
+    <div class="col col-l">
+
+      {{#if summary}}
+      <section class="blk" data-reveal>
+        <h2 class="lab">［概述］</h2>
+        <p class="txt">{{summary|br}}</p>
+      </section>
+      {{/if}}
+
+      {{#unless derived.hidden.education}}
+      {{#if education}}
+      <section data-sec="education" class="blk" data-reveal>
+        <h2 class="lab">［教育］</h2>
+        {{#each education}}
+        <div class="ent">
+          <div class="ent-h"><h3>{{school}}</h3><span class="dt">{{#if start}}{{start}}{{/if}}{{#if end}}–{{end}}{{/if}}</span></div>
+          <p class="sub">{{degree}}{{#if major}} / {{major}}{{/if}}</p>
+          {{#if note}}<p class="note">{{note}}</p>{{/if}}
+        </div>
+        {{/each}}
+      </section>
+      {{/if}}
+      {{/unless}}
+
+      {{#unless derived.hidden.skills}}
+      {{#if skills}}
+      <section data-sec="skills" class="blk" data-reveal>
+        <h2 class="lab">［技能］</h2>
+        {{#each skills}}
+        <p class="skill"><b>{{group}}</b>{{#each items}}<span>{{this}}</span>{{/each}}</p>
+        {{/each}}
+      </section>
+      {{/if}}
+      {{/unless}}
+
+      {{#unless derived.hidden.languages}}
+      {{#if languages}}
+      <section data-sec="languages" class="blk" data-reveal>
+        <h2 class="lab">［语言］</h2>
+        {{#each languages}}<p class="skill"><b>{{name}}</b><span>{{level}}</span></p>{{/each}}
+      </section>
+      {{/if}}
+      {{/unless}}
+
+      {{#unless derived.hidden.awards}}
+      {{#if awards}}
+      <section data-sec="awards" class="blk" data-reveal>
+        <h2 class="lab">［荣誉］</h2>
+        {{#each awards}}
+        <div class="ent">
+          <div class="ent-h"><h3>{{title}}</h3><span class="dt">{{year}}</span></div>
+          {{#if issuer}}<p class="note">{{issuer}}</p>{{/if}}
+        </div>
+        {{/each}}
+      </section>
+      {{/if}}
+      {{/unless}}
+    </div>
+
+    <div class="col col-r">
+      {{#unless derived.hidden.experience}}
+      {{#if experience}}
+      <section data-sec="experience" class="blk" data-reveal>
+        <h2 class="lab">［经历］</h2>
+        {{#each experience}}
+        <div class="ent">
+          <div class="ent-h"><h3>{{role}}</h3><span class="dt">{{#if start}}{{start}}{{/if}}{{#if end}}–{{end}}{{/if}}</span></div>
+          <p class="sub">{{company}}</p>
+          {{#if bullets}}<ul class="pts">{{#each bullets}}<li>{{this}}</li>{{/each}}</ul>{{/if}}
+        </div>
+        {{/each}}
+      </section>
+      {{/if}}
+      {{/unless}}
+
+      {{#unless derived.hidden.projects}}
+      {{#if projects}}
+      <section data-sec="projects" class="blk" data-reveal>
+        <h2 class="lab">［项目］</h2>
+        {{#each projects}}
+        <div class="ent">
+          <div class="ent-h"><h3>{{#if link}}<a href="{{link}}" target="_blank" rel="noopener">{{name}}</a>{{else}}{{name}}{{/if}}</h3><span class="dt">{{#if start}}{{start}}{{/if}}{{#if end}}–{{end}}{{/if}}</span></div>
+          {{#if role}}<p class="sub">{{role}}</p>{{/if}}
+          {{#if bullets}}<ul class="pts">{{#each bullets}}<li>{{this}}</li>{{/each}}</ul>{{/if}}
+        </div>
+        {{/each}}
+      </section>
+      {{/if}}
+      {{/unless}}
+
+      {{#each customSections}}
+      <section data-block="{{@index}}" class="blk" data-reveal>
+        <h2 class="lab">［{{title}}］</h2>
+        {{#if kicker}}<p class="kick">{{kicker}}</p>{{/if}}
+        {{#if image}}<figure class="fig"><img src="{{image}}" alt="{{imageAlt}}" data-lightbox></figure>{{/if}}
+        {{#if body}}<div class="txt">{{body|br}}</div>{{/if}}
+        {{#if images}}<div class="strip">{{#each images}}<img src="{{this}}" alt="" data-lightbox>{{/each}}</div>{{/if}}
+        {{#if buttonUrl}}<a class="btn" href="{{buttonUrl}}" target="_blank" rel="noopener">{{#if buttonLabel}}{{buttonLabel}}{{else}}查看详情{{/if}}</a>{{/if}}
+      </section>
+      {{/each}}
+    </div>
+  </div>
+
+  <footer class="foot">
+    <span>{{#if footer.sign}}{{footer.sign}}{{else}}{{name}}{{/if}}</span>
+    <span>{{#if footer.text}}{{footer.text}}{{else}}共 {{derived.year}} 份档案{{/if}}</span>
+  </footer>
+</div>
+
+<script src="assets/runtime.js"></script>
+</body>
+</html>

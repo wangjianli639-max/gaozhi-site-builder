@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="{{lang}}">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>{{siteTitle}}</title>
+<meta name="description" content="{{siteDescription}}">
+<meta name="theme-color" content="#fbfaf7">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{{siteTitle}}">
+<meta property="og:description" content="{{siteDescription}}">
+<meta property="og:image" content="{{share.image}}">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="assets/runtime.css">
+<link rel="stylesheet" href="assets/theme.css">
+</head>
+<body>
+
+<!-- 顶部锚点条 -->
+<nav class="bar">
+  <span class="brand">{{eventName}}</span>
+  <span class="links">
+    <a href="#highlights">亮点</a>
+    {{#if agenda}}<a href="#agenda">日程</a>{{/if}}
+    {{#if tickets}}<a href="#tickets">票务</a>{{/if}}
+    {{#if faq}}<a href="#faq">问答</a>{{/if}}
+  </span>
+  {{#if registerUrl}}<a class="buy" href="{{registerUrl}}" target="_blank" rel="noopener">报名</a>{{/if}}
+</nav>
+
+<!-- 首屏 -->
+<header class="hero">
+  <div class="lead" data-reveal>
+    {{#if organizer}}<p class="kicker">{{organizer}}</p>{{/if}}
+    <h1>{{eventName}}</h1>
+    {{#if subtitle}}<p class="sub">{{subtitle}}</p>{{/if}}
+    <ul class="facts">
+      <li><span>时间</span><b>{{date}}{{#if time}} {{time}}{{/if}}</b></li>
+      <li><span>地点</span><b>{{venue.name}}{{#if venue.hall}} · {{venue.hall}}{{/if}}</b></li>
+    </ul>
+    {{#if registerUrl}}<a class="btn" href="{{registerUrl}}" target="_blank" rel="noopener">立即报名</a>{{/if}}
+  </div>
+  {{#if poster}}
+  <figure class="poster" data-reveal><img src="{{poster}}" alt="{{eventName}}" data-lightbox></figure>
+  {{/if}}
+</header>
+
+<!-- 倒计时 -->
+{{#unless derived.hidden.countdown}}
+<section data-sec="countdown" class="cd" data-countdown="{{date}}T{{time}}:00" data-reveal>
+  <div><b data-cd="d">0</b><i>天</i></div>
+  <div><b data-cd="h">00</b><i>时</i></div>
+  <div><b data-cd="m">00</b><i>分</i></div>
+  <div><b data-cd="s">00</b><i>秒</i></div>
+</section>
+{{/unless}}
+
+<main class="page">
+
+  <!-- 亮点 -->
+  {{#unless derived.hidden.highlights}}
+  {{#if highlights}}
+  <section data-sec="highlights" id="highlights" class="highlights">
+    <div class="sec-head" data-reveal><span class="sec-no"></span><span class="sec-title">为什么来</span></div>
+    <div class="cards">
+      {{#each highlights}}
+      <article class="hl" data-reveal>
+        <span class="no">{{@number}}</span>
+        <h3>{{title}}</h3>
+        <p>{{desc}}</p>
+      </article>
+      {{/each}}
+    </div>
+  </section>
+  {{/if}}
+  {{/unless}}
+
+  <!-- 日程 -->
+  {{#unless derived.hidden.agenda}}
+  {{#if agenda}}
+  <section data-sec="agenda" id="agenda" class="agenda">
+    <div class="sec-head" data-reveal><span class="sec-no"></span><span class="sec-title">日程</span></div>
+    <ol class="timeline">
+      {{#each agenda}}
+      <li data-reveal>
+        <span class="tm">{{time}}</span>
+        <div class="tx">
+          <h3>{{title}}</h3>
+          {{#if speaker}}<p>{{speaker}}</p>{{/if}}
+        </div>
+      </li>
+      {{/each}}
+    </ol>
+  </section>
+  {{/if}}
+  {{/unless}}
+
+  <!-- 嘉宾 -->
+  {{#unless derived.hidden.speakers}}
+  {{#if speakers}}
+  <section data-sec="speakers" class="speakers">
+    <div class="sec-head" data-reveal><span class="sec-no"></span><span class="sec-title">讲者</span></div>
+    <div class="people">
+      {{#each speakers}}
+      <article class="p" data-reveal>
+        {{#if photo}}<img src="{{photo}}" alt="{{name}}">{{/if}}
+        <div>
+          <h3>{{name}}</h3>
+          <p>{{role}}</p>
+        </div>
+      </article>
+      {{/each}}
+    </div>
+  </section>
+  {{/if}}
+  {{/unless}}
+
+  <!-- 票务 -->
+  {{#unless derived.hidden.tickets}}
+  {{#if tickets}}
+  <section data-sec="tickets" id="tickets" class="tickets">
+    <div class="sec-head" data-reveal><span class="sec-no"></span><span class="sec-title">票务</span></div>
+    <div class="tiers">
+      {{#each tickets}}
+      <article class="tier{{#if @first}} is-featured{{/if}}" data-reveal>
+        {{#if @first}}<span class="tag">推荐</span>{{/if}}
+        <h3>{{name}}</h3>
+        <p class="price">{{price}}</p>
+        {{#if note}}<p class="note">{{note}}</p>{{/if}}
+        {{#if ../registerUrl}}<a class="btn is-ghost" href="{{../registerUrl}}" target="_blank" rel="noopener">选这一档</a>{{/if}}
+      </article>
+      {{/each}}
+    </div>
+  </section>
+  {{/if}}
+  {{/unless}}
+
+  <!-- 常见问题 -->
+  {{#unless derived.hidden.faq}}
+  {{#if faq}}
+  <section data-sec="faq" id="faq" class="faq">
+    <div class="sec-head" data-reveal><span class="sec-no"></span><span class="sec-title">常见问题</span></div>
+    {{#each faq}}
+    <details data-reveal><summary>{{q}}</summary><p>{{a}}</p></details>
+    {{/each}}
+  </section>
+  {{/if}}
+  {{/unless}}
+
+  <!-- 地点 -->
+  {{#unless derived.hidden.venue}}
+  <section data-sec="venue" class="venue">
+    <div class="sec-head" data-reveal><span class="sec-no"></span><span class="sec-title">怎么到</span></div>
+    <div class="box" data-reveal>
+      <h3>{{venue.name}}{{#if venue.hall}} · {{venue.hall}}{{/if}}</h3>
+      {{#if venue.address}}<p>{{venue.address}}</p>{{/if}}
+      <div class="acts">
+        {{#if venue.address}}<button type="button" data-copy="{{venue.address}}">复制地址</button>{{/if}}
+        {{#if venue.mapUrl}}<a href="{{venue.mapUrl}}" target="_blank" rel="noopener">地图导航</a>{{/if}}
+      </div>
+    </div>
+  </section>
+  {{/unless}}
+
+  <!-- 自己加的区块 -->
+  {{#each customSections}}
+  <section data-block="{{@index}}" class="custom">
+    <div class="sec-head" data-reveal>
+      <span class="sec-no"></span><span class="sec-title">{{title}}</span>
+      {{#if kicker}}<span class="sec-en">{{kicker}}</span>{{/if}}
+    </div>
+    {{#if image}}<figure class="fig" data-reveal><img src="{{image}}" alt="{{imageAlt}}" data-lightbox></figure>{{/if}}
+    {{#if body}}<div class="body" data-reveal>{{body|br}}</div>{{/if}}
+    {{#if images}}<div class="grid" data-reveal>{{#each images}}<img src="{{this}}" alt="" data-lightbox>{{/each}}</div>{{/if}}
+    {{#if buttonUrl}}<a class="btn" href="{{buttonUrl}}" target="_blank" rel="noopener">{{#if buttonLabel}}{{buttonLabel}}{{else}}查看详情{{/if}}</a>{{/if}}
+  </section>
+  {{/each}}
+
+  <footer class="foot">
+    {{#if footer.sign}}<div class="foot-sign">{{footer.sign}}</div>{{/if}}
+    {{#if footer.text}}<div class="foot-text">{{footer.text}}</div>{{/if}}
+  </footer>
+
+</main>
+
+<button type="button" class="to-top" data-top aria-label="返回顶部">↑</button>
+<script src="assets/runtime.js"></script>
+</body>
+</html>

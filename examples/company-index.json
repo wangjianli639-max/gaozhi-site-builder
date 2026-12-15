@@ -1,0 +1,89 @@
+{
+  "lang": "zh-CN",
+  "siteTitle": "光屋影像｜影棚租赁",
+  "siteDescription": "三间影棚、一间暗房，按小时租，灯和背景纸都含在内。",
+  "theme": {
+    "palette": "paper"
+  },
+  "share": {
+    "image": "media/company-biz-1.jpg"
+  },
+  "footer": {
+    "text": "取消需提前 24 小时，否则收半价",
+    "sign": "光屋影像基地"
+  },
+  "companyName": "光屋影像基地",
+  "enName": "LIGHTROOM STUDIO",
+  "logo": "media/logo.svg",
+  "slogan": "把灯都调好，人来了就拍。",
+  "intro": "三间棚、一间暗房，都在一栋旧厂房里，从 40 平米到 180 平米。\n按小时租，闪灯、常亮灯、背景纸、烟机都含在场地费里；不需要自带灯，也不用额外交电费。",
+  "foundedYear": "2017",
+  "stats": [
+    {
+      "value": "3 间",
+      "label": "影棚"
+    },
+    {
+      "value": "¥180 起",
+      "label": "每小时"
+    },
+    {
+      "value": "14 小时",
+      "label": "每天可约"
+    }
+  ],
+  "businesses": [
+    {
+      "title": "A 棚 · 180㎡",
+      "desc": "层高 5.2 米，可开进一辆车；配 3 支 1200W 闪灯与 8 米无缝背景纸，拍整车和家具够用。",
+      "image": "media/company-biz-1.jpg"
+    },
+    {
+      "title": "B 棚 · 90㎡",
+      "desc": "白墙白地，天光窗朝北，白天不用开灯也能拍；适合人像、服装和产品静物。",
+      "image": "media/company-biz-2.jpg"
+    },
+    {
+      "title": "暗房与修图间",
+      "desc": "四台校色显示器、一台大幅面打印机，可以现场出 24 寸样张再决定重拍。",
+      "image": "media/company-biz-3.jpg"
+    }
+  ],
+  "milestones": [
+    {
+      "year": "2017",
+      "text": "租下厂房二层的 90 平米，只有一面白墙和两支旧闪灯。"
+    },
+    {
+      "year": "2020",
+      "text": "打通隔壁，做出 180 平米的 A 棚，第一次接汽车拍摄。"
+    },
+    {
+      "year": "2023",
+      "text": "加了暗房与修图间，客户可以现场看样、现场改。"
+    },
+    {
+      "year": "2026",
+      "text": "改成按小时计费，含灯含纸，不再另收设备费。"
+    }
+  ],
+  "team": [
+    {
+      "name": "宋迟",
+      "role": "主理人 · 摄影",
+      "photo": "media/gen-designer.jpg"
+    },
+    {
+      "name": "阿满",
+      "role": "灯光与场地",
+      "photo": "media/gen-engineer.jpg"
+    }
+  ],
+  "contact": {
+    "address": "上海市某某区某某路 88 号 厂房二层",
+    "phone": "021-0000-0000",
+    "email": "book@lightroom.example.com",
+    "hours": "每天 08:00–22:00，需提前一天预约",
+    "mapUrl": "https://uri.amap.com/search?keyword=%E5%BD%B1%E6%A3%9A"
+  }
+}

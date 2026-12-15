@@ -1,0 +1,108 @@
+{
+  "lang": "zh-CN",
+  "siteTitle": "吴清｜审计",
+  "siteDescription": "四年事务所审计经验，主做制造业与商贸企业年审。",
+  "theme": {
+    "palette": "slate"
+  },
+  "share": {
+    "image": "media/resume-avatar.jpg"
+  },
+  "footer": {
+    "text": "可随时到岗",
+    "sign": "吴清"
+  },
+  "name": "吴清",
+  "enName": "WU QING",
+  "photo": "media/resume-avatar.jpg",
+  "jobTitle": "审计员 · 注册会计师（专业阶段全科）",
+  "contact": {
+    "phone": "134-0000-0000",
+    "email": "wuqing@example.com",
+    "city": "上海",
+    "wechat": "wuqing_audit"
+  },
+  "links": [
+    {
+      "label": "CPA 成绩",
+      "url": "https://example.com/cpa"
+    }
+  ],
+  "summary": "四年事务所经验，做过 30 余家企业的年审，主做存货与收入循环。\n习惯把底稿做成下一个人能直接接手的样子。",
+  "education": [
+    {
+      "school": "某某财经大学",
+      "degree": "本科",
+      "major": "会计学",
+      "start": "2017.09",
+      "end": "2021.06",
+      "note": "GPA 3.7/4.0，连续三年专业前 10%"
+    }
+  ],
+  "experience": [
+    {
+      "company": "某某会计师事务所",
+      "role": "高级审计员",
+      "start": "2023.10",
+      "end": "至今",
+      "bullets": [
+        "负责 8 家制造业客户的存货与收入循环",
+        "带 2 名初级同事，负责底稿复核",
+        "年审季平均每月出差 12 天"
+      ]
+    },
+    {
+      "company": "某某会计师事务所",
+      "role": "审计员",
+      "start": "2021.07",
+      "end": "2023.09",
+      "bullets": [
+        "完成 22 家商贸企业年审的往来与费用科目",
+        "整理了一套存货监盘清单模板，全组沿用"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "某制造企业 IPO 申报审计",
+      "role": "存货与成本",
+      "start": "2024.03",
+      "end": "2024.11",
+      "bullets": [
+        "梳理三年存货跌价准备计提口径",
+        "配合券商完成两轮问询回复的数据核对"
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "group": "专业",
+      "items": [
+        "企业会计准则",
+        "存货与成本核算",
+        "内控测试"
+      ]
+    },
+    {
+      "group": "工具",
+      "items": [
+        "Excel（数据透视 / 函数）",
+        "用友 / 金蝶",
+        "审计软件"
+      ]
+    }
+  ],
+  "awards": [
+    {
+      "title": "所内年度优秀员工",
+      "year": "2024",
+      "issuer": "某某会计师事务所"
+    }
+  ],
+  "languages": [
+    {
+      "name": "英语",
+      "level": "CET-6，可读英文准则"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+/* 手记 —— 作品按「笔记」写：年份当眉批、正文用宋体、图夹在段落之间 */
+:root{
+  --paper:#f9f7f2; --paper-2:#efece4; --ink:#1e1d1a; --ink-soft:#55524b;
+  --grey:#8d887e; --line:#e2ddd2; --accent:#a8492a;
+  --serif:"Songti SC","Noto Serif CJK SC","Source Han Serif SC",Georgia,serif;
+  --sans:-apple-system,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;
+  --mono:ui-monospace,"SF Mono","Cascadia Mono",Consolas,monospace;
+}
+
+body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.85;
+  -webkit-font-smoothing:antialiased}
+.note{max-width:720px;margin:0 auto;padding:64px 32px 90px}
+
+/* 抬头：名字小、一句话短，把位置让给正文 */
+.top{padding-bottom:30px;border-bottom:2px solid var(--ink)}
+.top h1{margin:0;font-family:var(--serif);font-size:32px;font-weight:400;letter-spacing:.06em}
+.role{margin:6px 0 0;font-size:12.5px;color:var(--accent);letter-spacing:.06em}
+.bio{margin:14px 0 0;font-family:var(--serif);font-size:15px;line-height:2;color:var(--ink-soft)}
+.mail{margin:16px 0 0;font-family:var(--mono);font-size:11.5px;color:var(--grey);display:flex;gap:14px;flex-wrap:wrap}
+.mail a{color:var(--ink-soft);text-decoration:none;border-bottom:1px solid var(--line)}
+.mail a:hover{color:var(--accent)}
+
+/* 每则手记：年份像眉批挂在左边 */
+.entries{margin-top:8px}
+.en{padding:30px 0;border-bottom:1px solid var(--line)}
+.en-h{display:flex;gap:14px;align-items:baseline}
+.yr{flex:0 0 46px;font-family:var(--mono);font-size:11px;color:var(--grey);padding-top:5px}
+.en-h h2{margin:0;font-family:var(--serif);font-size:23px;font-weight:400;line-height:1.4;letter-spacing:.02em}
+.en-h h2 a{color:inherit;text-decoration:none;border-bottom:1px solid transparent;transition:border-color .2s,color .2s}
+.en-h h2 a:hover{color:var(--accent);border-color:var(--accent)}
+.tx{margin:12px 0 0 60px;font-family:var(--serif);font-size:15.5px;line-height:2.05;color:var(--ink-soft)}
+.dt{list-style:none;margin:12px 0 0 60px;padding:0}
+.dt li{position:relative;padding-left:14px;margin-top:4px;font-size:13.5px;line-height:1.85;color:var(--ink-soft)}
+.dt li::before{content:"";position:absolute;left:0;top:11px;width:7px;height:1px;background:var(--accent)}
+.fig{margin:18px 0 0 60px}
+.fig img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;background:var(--paper-2)}
+.tg{margin:14px 0 0 60px;font-size:11.5px;color:var(--grey);letter-spacing:.04em}
+.tg span{margin-right:10px}
+.tg span::before{content:"#";opacity:.5}
+
+/* 服务、客户 */
+.svc,.cl,.cu{margin-top:44px}
+.lab{margin:0 0 14px;font-family:var(--sans);font-size:11.5px;letter-spacing:.22em;color:var(--grey);
+  font-weight:400}
+.svc-i{margin:0;padding:9px 0;border-bottom:1px dotted var(--line);font-size:14px;color:var(--ink-soft);
+  line-height:1.9}
+.svc-i b{color:var(--ink);font-weight:600;margin-right:12px}
+.pr{margin-left:10px;font-family:var(--mono);font-size:12.5px;color:var(--accent)}
+.cl-l{margin:0;font-size:14px;color:var(--ink-soft);line-height:2}
+.cl-l span{margin-right:16px;padding-bottom:2px;border-bottom:1px solid var(--line)}
+
+.kick{margin:0 0 8px;font-size:13px;color:var(--accent)}
+.cu .tx{margin-left:0}
+.cu .fig{margin-left:0}
+.strip{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:14px}
+.strip img{width:100%;aspect-ratio:1/1;object-fit:cover;display:block;background:var(--paper-2)}
+.btn{display:inline-block;margin-top:14px;padding:9px 20px;border:1px solid var(--ink);color:var(--ink);
+  font-size:12.5px;text-decoration:none;letter-spacing:.04em}
+.btn:hover{background:var(--ink);color:var(--paper)}
+
+.foot{display:flex;justify-content:space-between;gap:16px;margin-top:56px;padding-top:16px;
+  border-top:1px solid var(--line);font-size:11.5px;color:var(--grey);font-family:var(--mono)}
+
+@media(max-width:640px){
+  .note{padding:40px 20px 64px}
+  .top h1{font-size:27px}
+  .en-h{flex-direction:column;gap:4px}
+  .yr{padding-top:0}
+  .tx,.dt,.fig,.tg{margin-left:0}
+  .en{padding:24px 0}
+}

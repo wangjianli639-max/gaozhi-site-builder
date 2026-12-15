@@ -1,0 +1,129 @@
+{
+  "lang": "zh-CN",
+  "siteTitle": "李明 & 王悦｜婚礼邀请函",
+  "siteDescription": "谨订于 2027.05.20，期待与你相见。",
+  "theme": {
+    "palette": "paper"
+  },
+  "share": {
+    "image": "media/wedding-cover.jpg"
+  },
+  "footer": {
+    "text": "",
+    "sign": "陈默 & 苏晚"
+  },
+  "groom": {
+    "name": "陈默",
+    "enName": "CHEN MO",
+    "photo": "media/wedding-groom.jpg",
+    "tags": [
+      "厨房首席试吃官",
+      "周末徒步爱好者",
+      "修图到凌晨的人"
+    ]
+  },
+  "bride": {
+    "name": "苏晚",
+    "enName": "SU WAN",
+    "photo": "media/wedding-bride.jpg",
+    "tags": [
+      "咖啡续命选手",
+      "旅行攻略作者",
+      "笑起来很大声"
+    ]
+  },
+  "date": "2027-05-20",
+  "time": "17:08",
+  "dateText": "2027 年 5 月 20 日",
+  "lunarText": "农历四月十五",
+  "venue": {
+    "name": "云栖花园酒店",
+    "hall": "桂雨厅",
+    "address": "杭州市西湖区留和路 139 号",
+    "mapUrl": "https://uri.amap.com/search?keyword=%E4%BA%91%E6%A0%96%E8%8A%B1%E5%9B%AD%E9%85%92%E5%BA%97",
+    "shuttle": [
+      {
+        "label": "接驳",
+        "time": "15:30 — 18:00",
+        "note": "地铁口 ⇄ 会场"
+      },
+      {
+        "label": "送客",
+        "time": "20:00 — 21:30",
+        "note": "会场 ⇄ 地铁口"
+      }
+    ]
+  },
+  "cover": {
+    "photo": "media/wedding-story-2.jpg",
+    "kicker": "Forever, always.",
+    "verticalText": "好久不见，婚礼见",
+    "whisper": ""
+  },
+  "invitation": {
+    "to": "亲爱的你",
+    "body": "我们决定把这件事办得简单一点：一顿饭，几句话，几张照片。\n剩下的时间，想留着和你好好聊聊天。"
+  },
+  "quote": "愿我们之间\n有饭可吃，有话可说，\n有路可走。",
+  "quoteTranslation": "写在请柬上的一句，也说给要来的你听",
+  "story": [
+    {
+      "chapter": "CHAPTER 01",
+      "title": "第一节课",
+      "subtitle": "我们是怎么认识的",
+      "body": "第一次见面是在朋友的生日局上。\n我本来坐在角落刷手机，\n她过来借充电宝，\n然后就再也没走开。",
+      "photo": "media/wedding-story-1.jpg"
+    },
+    {
+      "chapter": "CHAPTER 02",
+      "title": "从朋友，到日常",
+      "subtitle": "把喜欢过成小事",
+      "body": "后来我们开始一起吃晚饭，\n一起赶末班地铁，\n一起把周末过成固定节目。\n没有特别纪念的瞬间，\n现在想起来都在发光。",
+      "photo": "media/wedding-story-2.jpg"
+    }
+  ],
+  "gallery": [
+    {
+      "src": "media/wedding-g1.jpg",
+      "alt": "婚礼餐桌布置",
+      "caption": "Fig. 01"
+    },
+    {
+      "src": "media/wedding-g2.jpg",
+      "alt": "新娘手捧花",
+      "caption": "Fig. 02"
+    },
+    {
+      "src": "media/wedding-g3.jpg",
+      "alt": "宾客举杯庆祝",
+      "caption": "Fig. 03"
+    },
+    {
+      "src": "media/wedding-g4.jpg",
+      "alt": "婚礼甜品台",
+      "caption": "Fig. 04"
+    },
+    {
+      "src": "media/wedding-g5.jpg",
+      "alt": "夜晚的婚礼长桌",
+      "caption": "Fig. 05"
+    }
+  ],
+  "music": {
+    "src": "media/bgm.wav",
+    "title": "示例静音音频（正式使用请换成 mp3）",
+    "artist": "占位素材"
+  },
+  "countdown": {
+    "enabled": true
+  },
+  "notes": [
+    "婚礼当天事务繁忙，若招待不周，请多包涵。",
+    "如果拍到了新娘的照片，请帮她美图一下。",
+    "剩下的，就请大家玩得开心。"
+  ],
+  "secret": {
+    "title": "附",
+    "text": "不用带礼物，人来就好。\n如果一定要带，带一首你最近在听的歌。"
+  }
+}

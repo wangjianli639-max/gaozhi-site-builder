@@ -1,0 +1,115 @@
+{
+  "lang": "zh-CN",
+  "siteTitle": "沈拓 & 顾青｜婚礼",
+  "siteDescription": "2027 年 6 月 12 日，海边的旧码头，傍晚开场。",
+  "theme": {
+    "palette": "ink"
+  },
+  "share": {
+    "image": "media/wedding-cover.jpg"
+  },
+  "footer": {
+    "text": "六月十二日 18:00，旧码头三号泊位",
+    "sign": "沈拓 & 顾青"
+  },
+  "groom": {
+    "name": "沈拓",
+    "enName": "SHEN TUO",
+    "photo": "media/wedding-groom.jpg",
+    "tags": [
+      "拍纪录片",
+      "怕晒",
+      "会做面"
+    ]
+  },
+  "bride": {
+    "name": "顾青",
+    "enName": "GU QING",
+    "photo": "media/wedding-bride.jpg",
+    "tags": [
+      "海洋研究员",
+      "潜水",
+      "记潮汐表"
+    ]
+  },
+  "date": "2027-06-12",
+  "time": "18:00",
+  "dateText": "2027 年 6 月 12 日 · 星期六",
+  "lunarText": "农历五月初八",
+  "venue": {
+    "name": "旧码头",
+    "hall": "三号泊位",
+    "address": "浙江省某某市某某港",
+    "mapUrl": "https://uri.amap.com/search?keyword=%E7%A0%81%E5%A4%B4",
+    "shuttle": []
+  },
+  "cover": {
+    "photo": "media/wedding-cover.jpg",
+    "kicker": "沈拓 & 顾青",
+    "verticalText": "潮起时",
+    "whisper": "日落后开始，穿能走路的鞋"
+  },
+  "invitation": {
+    "to": "老朋友们",
+    "body": "我们在海边认识，也因为海一直没分开。\n六月十二日傍晚六点，旧码头三号泊位，涨潮时分开始。风大，带件外套；地上是旧石板，别穿太细的跟。"
+  },
+  "quote": "潮水退了还会再来。",
+  "quoteTranslation": "",
+  "story": [
+    {
+      "chapter": "一",
+      "title": "第一次出海",
+      "subtitle": "2020 年，一条 12 米的小船",
+      "body": "他上船拍素材，吐了三次；她一边记录数据一边递水。回来他剪了一段 40 秒的片子。",
+      "photo": "media/wedding-story-1.jpg"
+    },
+    {
+      "chapter": "二",
+      "title": "等潮",
+      "subtitle": "2023 年，一个观测站",
+      "body": "她的观测站离岸四十分钟船程，他去了十一趟，拍了三百多个小时的素材，剪成 26 分钟。",
+      "photo": "media/wedding-story-2.jpg"
+    },
+    {
+      "chapter": "三",
+      "title": "现在",
+      "subtitle": "2027 年，同一个码头",
+      "body": "决定在开始的地方办一场，不搭台，只摆灯。日落之后，潮水上来，我们就开始。",
+      "photo": "media/wedding-g4.jpg"
+    }
+  ],
+  "gallery": [
+    {
+      "src": "media/gen-dock.jpg",
+      "alt": "海边合照",
+      "caption": "涨潮前"
+    },
+    {
+      "src": "media/gen-wedding-cinema.jpg",
+      "alt": "码头合照",
+      "caption": "三号泊位"
+    },
+    {
+      "src": "media/wedding-g1.jpg",
+      "alt": "夜里的灯",
+      "caption": "灯是我们自己挂的"
+    }
+  ],
+  "music": {
+    "src": "media/bgm.wav",
+    "title": "潮声与吉他",
+    "artist": "现场两人"
+  },
+  "countdown": {
+    "enabled": true
+  },
+  "notes": [
+    "婚礼当天事务繁忙，若招待不周，请多包涵。",
+    "如果拍到了新娘的照片，请帮她美图一下。",
+    "剩下的，就请大家玩得开心。"
+  ],
+  "secret": {
+    "title": "关于礼物",
+    "text": "不要礼物。如果一定要带，带一首你喜欢的歌，晚上放给我们听。"
+  }
+}

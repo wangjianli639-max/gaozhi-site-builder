@@ -1,0 +1,124 @@
+{
+  "lang": "zh-CN",
+  "siteTitle": "暗房之后｜摄影联展",
+  "siteDescription": "六位摄影师的暗房作品，三天，一间旧教室。",
+  "theme": {
+    "palette": "paper"
+  },
+  "share": {
+    "image": "media/event-poster.jpg"
+  },
+  "footer": {
+    "text": "4 月 11 日 — 13 日，每天 14:00 开门",
+    "sign": "暗房之后"
+  },
+  "eventName": "暗房之后",
+  "subtitle": "六个人的银盐照片，和它们没被冲出来的那些",
+  "poster": "media/gen-poster-wall.jpg",
+  "date": "2027-04-11",
+  "time": "14:00",
+  "organizer": "某某摄影小组",
+  "venue": {
+    "name": "旧教室空间",
+    "hall": "二层 东厅",
+    "address": "上海市静安区某某路 118 号",
+    "mapUrl": "https://uri.amap.com/search?keyword=%E9%9D%99%E5%AE%89%E5%8C%BA"
+  },
+  "highlights": [
+    {
+      "title": "原片",
+      "desc": "六位作者各带 12 张原底，现场可以对着灯箱看。"
+    },
+    {
+      "title": "暗房",
+      "desc": "角落搭一个简易暗房，每小时放 8 人进去冲一张。"
+    },
+    {
+      "title": "交换",
+      "desc": "带一张自己的照片来，可以在墙上换走一张别人的。"
+    }
+  ],
+  "agenda": [
+    {
+      "time": "14:00",
+      "title": "开门，自由看展",
+      "speaker": "—"
+    },
+    {
+      "time": "15:00",
+      "title": "作者对谈：为什么还在冲胶片",
+      "speaker": "林见 / 沈砚"
+    },
+    {
+      "time": "16:30",
+      "title": "暗房体验第一场",
+      "speaker": "工作人员"
+    },
+    {
+      "time": "18:00",
+      "title": "换照片",
+      "speaker": "所有人"
+    },
+    {
+      "time": "19:30",
+      "title": "关门",
+      "speaker": "—"
+    }
+  ],
+  "speakers": [
+    {
+      "name": "林见",
+      "role": "编辑、摄影师",
+      "photo": "media/person-lin.jpg"
+    },
+    {
+      "name": "沈砚",
+      "role": "器物作者",
+      "photo": "media/person-zhao.jpg"
+    }
+  ],
+  "tickets": [
+    {
+      "name": "普通票",
+      "price": "¥40",
+      "note": "含一杯手冲"
+    },
+    {
+      "name": "暗房体验票",
+      "price": "¥120",
+      "note": "限 48 人，含一卷黑白胶卷"
+    },
+    {
+      "name": "学生票",
+      "price": "¥20",
+      "note": "现场验学生证"
+    }
+  ],
+  "registerUrl": "https://example.com/tickets",
+  "faq": [
+    {
+      "q": "可以带相机来拍吗？",
+      "a": "可以，但展期内请关掉闪光灯。"
+    },
+    {
+      "q": "暗房体验需要基础吗？",
+      "a": "不需要，全程有人带。"
+    }
+  ],
+  "customSections": [
+    {
+      "title": "交通与停车",
+      "kicker": "怎么到",
+      "body": "地铁 1 号线到站后步行 5 分钟；园区地下车库前两小时免费。",
+      "image": "media/gen-granary.jpg",
+      "imageAlt": "活动场地外景"
+    },
+    {
+      "title": "往期现场",
+      "kicker": "Past Events",
+      "body": "上一期工作坊的分组演练环节，36 位老师参与，课后满意度 4.8 / 5。",
+      "image": "media/event-scene.jpg",
+      "imageAlt": "往期工作坊现场"
+    }
+  ]
+}

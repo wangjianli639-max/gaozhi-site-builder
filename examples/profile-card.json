@@ -1,0 +1,111 @@
+{
+  "lang": "zh-CN",
+  "siteTitle": "顾南｜自由插画",
+  "siteDescription": "画书封、内页插图和少量商业稿，一年接十单左右。",
+  "theme": {
+    "palette": "night"
+  },
+  "share": {
+    "image": "media/resume-avatar.jpg"
+  },
+  "footer": {
+    "text": "常驻杭州，可远程",
+    "sign": "顾南"
+  },
+  "name": "顾南",
+  "enName": "GU NAN",
+  "photo": "media/gen-illustrator.jpg",
+  "jobTitle": "自由插画师 · 书封与内页",
+  "contact": {
+    "phone": "132-0000-0000",
+    "email": "gunan@example.com",
+    "city": "杭州",
+    "wechat": "gunan_draw"
+  },
+  "links": [
+    {
+      "label": "作品站",
+      "url": "https://example.com/portfolio"
+    },
+    {
+      "label": "约稿说明",
+      "url": "https://example.com/commission"
+    }
+  ],
+  "summary": "画了六年，主要给出版社和独立杂志画封面与内页。\n稿子从草稿到终稿一般三轮，喜欢先读完全书再动笔。",
+  "education": [
+    {
+      "school": "某某美术学院",
+      "degree": "本科",
+      "major": "插画",
+      "start": "2015.09",
+      "end": "2019.06",
+      "note": "毕业创作获院级优秀"
+    }
+  ],
+  "experience": [
+    {
+      "company": "自由职业",
+      "role": "插画师",
+      "start": "2021.03",
+      "end": "至今",
+      "bullets": [
+        "完成 26 本书封、9 组内页插图",
+        "与 4 家出版社长期合作，年接单 10–12 个",
+        "自出版两本小画册，各印 300 本"
+      ]
+    },
+    {
+      "company": "某某设计公司",
+      "role": "视觉设计",
+      "start": "2019.07",
+      "end": "2021.02",
+      "bullets": [
+        "负责品牌视觉与包装插画",
+        "参与 8 个品牌的落地执行"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "《夜行记》书封与内页",
+      "role": "插画",
+      "start": "2025.06",
+      "end": "2025.10",
+      "bullets": [
+        "封面 1 张、内页 14 张，全部手绘后扫描",
+        "首印 8000 册，三个月加印"
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "group": "绘画",
+      "items": [
+        "水粉",
+        "彩铅",
+        "数码绘画（Procreate）"
+      ]
+    },
+    {
+      "group": "其他",
+      "items": [
+        "版式基础",
+        "印前色彩校对"
+      ]
+    }
+  ],
+  "awards": [
+    {
+      "title": "某插画年鉴入选",
+      "year": "2024",
+      "issuer": "某某插画年鉴"
+    }
+  ],
+  "languages": [
+    {
+      "name": "英语",
+      "level": "可英文沟通约稿"
+    }
+  ]
+}

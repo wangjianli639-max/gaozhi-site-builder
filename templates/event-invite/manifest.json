@@ -1,0 +1,81 @@
+{
+  "id": "event-invite",
+  "name": "邀请函式活动页",
+  "category": "event",
+  "version": "1.1.0",
+  "description": "一张居中的邀请卡 + 亮点 + 日程 + 票务：适合沙龙、分享会、婚礼式聚会、课程邀约",
+  "thumb": "thumb.svg",
+  "schema": "../../schema/event.schema.json",
+  "engine": "1.0",
+  "sections": [
+    {
+      "id": "invite",
+      "name": "邀请卡",
+      "required": true,
+      "fields": ["siteTitle", "siteDescription", "eventName", "subtitle", "poster", "organizer", "date", "time", "venue", "registerUrl", "theme.palette", "share.image"]
+    },
+    {
+      "id": "highlights",
+      "name": "亮点",
+      "required": false,
+      "fields": ["highlights"]
+    },
+    {
+      "id": "agenda",
+      "name": "日程",
+      "required": false,
+      "fields": ["agenda"]
+    },
+    {
+      "id": "tickets",
+      "name": "票务",
+      "required": false,
+      "fields": ["tickets"]
+    },
+    {
+      "id": "faq",
+      "name": "常见问题",
+      "required": false,
+      "fields": ["faq"]
+    },
+    {
+      "id": "footer",
+      "name": "页脚",
+      "required": false,
+      "fields": ["footer.text", "footer.sign"]
+    }
+  ],
+  "features": ["reveal", "lightbox", "copy", "top"],
+  "palettes": [
+    {
+      "id": "paper",
+      "name": "米白墨绿",
+      "values": {
+        "--paper": "#f6f5ef",
+        "--paper-2": "#ffffff",
+        "--ink": "#181b17",
+        "--ink-soft": "#50564c",
+        "--grey": "#888e83",
+        "--line": "#e0e1d6",
+        "--accent": "#2f5d4a"
+      }
+    },
+    {
+      "id": "wine",
+      "name": "酒红",
+      "values": {
+        "--paper": "#f8f4f3",
+        "--paper-2": "#ffffff",
+        "--ink": "#1f1717",
+        "--ink-soft": "#5a4b4b",
+        "--grey": "#958588",
+        "--line": "#e6dad9",
+        "--accent": "#8c2f39"
+      }
+    }
+  ],
+  "slots": {
+    "poster": { "ratio": "3:4", "minWidth": 1080, "note": "活动海报，竖图" },
+    "share.image": { "ratio": "1:1", "minWidth": 600, "note": "分享缩略图" }
+  }
+}

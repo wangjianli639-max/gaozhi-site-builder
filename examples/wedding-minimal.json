@@ -1,0 +1,103 @@
+{
+  "lang": "zh-CN",
+  "siteTitle": "方其 & 陆知｜婚礼",
+  "siteDescription": "2027 年 9 月 19 日，老粮仓，请来吃饭。",
+  "theme": {
+    "palette": "paper"
+  },
+  "share": {
+    "image": "media/wedding-cover.jpg"
+  },
+  "footer": {
+    "text": "九月十九日 16:30，老粮仓一号仓",
+    "sign": "方其 & 陆知"
+  },
+  "groom": {
+    "name": "方其",
+    "enName": "FANG QI",
+    "photo": "media/wedding-groom.jpg",
+    "tags": [
+      "建筑绘图",
+      "话少",
+      "会修自行车"
+    ]
+  },
+  "bride": {
+    "name": "陆知",
+    "enName": "LU ZHI",
+    "photo": "media/wedding-bride.jpg",
+    "tags": [
+      "中学语文老师",
+      "爱写信",
+      "阳台种菜"
+    ]
+  },
+  "date": "2027-09-19",
+  "time": "16:30",
+  "dateText": "2027 年 9 月 19 日 · 星期日",
+  "lunarText": "农历八月初十",
+  "venue": {
+    "name": "老粮仓",
+    "hall": "一号仓",
+    "address": "江苏省某某市某某路 3 号",
+    "mapUrl": "https://uri.amap.com/search?keyword=%E8%80%81%E7%B2%AE%E4%BB%93",
+    "shuttle": []
+  },
+  "cover": {
+    "photo": "media/wedding-cover.jpg",
+    "kicker": "方其 & 陆知",
+    "verticalText": "九月十九",
+    "whisper": "来吃饭就好，不用带东西"
+  },
+  "invitation": {
+    "to": "亲爱的朋友",
+    "body": "我们在一起六年，今年决定把日子过成一张共同的表。\n九月十九日下午四点半，老粮仓一号仓，摆十二桌，都是熟人。请来吃饭，不用带礼物，带孩子来也行。"
+  },
+  "quote": "把日子过成共同的一张表。",
+  "quoteTranslation": "",
+  "story": [
+    {
+      "chapter": "一",
+      "title": "认识",
+      "subtitle": "2019 年，一次搬家",
+      "body": "她找人帮忙搬书，他带着一卷绳子和一辆自行车来了。搬完一起吃了楼下的面。",
+      "photo": "media/wedding-story-1.jpg"
+    },
+    {
+      "chapter": "二",
+      "title": "住到一起",
+      "subtitle": "2022 年，一间 42㎡ 的老房子",
+      "body": "他画图改户型，她管采光和晾衣服的位置。改了四稿，最后只拆了一面墙。",
+      "photo": "media/wedding-story-2.jpg"
+    }
+  ],
+  "gallery": [
+    {
+      "src": "media/gen-granary.jpg",
+      "alt": "合照一",
+      "caption": "在阳台上"
+    },
+    {
+      "src": "media/gen-wedding-courtyard.jpg",
+      "alt": "合照二",
+      "caption": "骑车去菜场"
+    }
+  ],
+  "music": {
+    "src": "media/bgm.wav",
+    "title": "安静的一天",
+    "artist": "现场吉他"
+  },
+  "countdown": {
+    "enabled": true
+  },
+  "notes": [
+    "婚礼当天事务繁忙，若招待不周，请多包涵。",
+    "如果拍到了新娘的照片，请帮她美图一下。",
+    "剩下的，就请大家玩得开心。"
+  ],
+  "secret": {
+    "title": "一个小请求",
+    "text": "婚礼不设司仪，也不安排游戏。想说话就站起来说两句，不想说就吃。"
+  }
+}

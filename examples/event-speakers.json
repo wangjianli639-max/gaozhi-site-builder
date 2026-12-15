@@ -1,0 +1,132 @@
+{
+  "lang": "zh-CN",
+  "siteTitle": "字与人｜中文字体设计对谈",
+  "siteDescription": "四位做字的人聊：一个字要改多少遍才敢上线。",
+  "theme": {
+    "palette": "night"
+  },
+  "share": {
+    "image": "media/event-poster.jpg"
+  },
+  "footer": {
+    "text": "2 月 28 日 19:00，限 120 人",
+    "sign": "字与人"
+  },
+  "eventName": "字与人",
+  "subtitle": "四位做字的人，聊一个字要改多少遍",
+  "poster": "media/gen-type-sheet.jpg",
+  "date": "2027-02-28",
+  "time": "19:00",
+  "organizer": "某某设计沙龙",
+  "venue": {
+    "name": "旧厂房剧场",
+    "hall": "一层 黑匣子",
+    "address": "上海市某某区某某路 77 号",
+    "mapUrl": "https://uri.amap.com/search?keyword=%E5%89%A7%E5%9C%BA"
+  },
+  "highlights": [
+    {
+      "title": "四场各 20 分钟",
+      "desc": "每人讲一个字或一套字，从起稿到上线，中间不放作品集。"
+    },
+    {
+      "title": "现场改字",
+      "desc": "投影上打开一个字，观众提意见，讲者当场改三版。"
+    },
+    {
+      "title": "可以提问",
+      "desc": "最后 40 分钟全部留给提问，问题写在门口卡片上。"
+    }
+  ],
+  "agenda": [
+    {
+      "time": "19:00",
+      "title": "开场：为什么还在做字",
+      "speaker": "主持 何岸"
+    },
+    {
+      "time": "19:15",
+      "title": "一套正文宋体的六年",
+      "speaker": "陆屿"
+    },
+    {
+      "time": "19:40",
+      "title": "标题字：从招牌到屏幕",
+      "speaker": "周棠"
+    },
+    {
+      "time": "20:05",
+      "title": "休息 15 分钟",
+      "speaker": "—"
+    },
+    {
+      "time": "20:20",
+      "title": "现场改一个字",
+      "speaker": "全体讲者"
+    },
+    {
+      "time": "20:50",
+      "title": "提问与散场",
+      "speaker": "—"
+    }
+  ],
+  "speakers": [
+    {
+      "name": "陆屿",
+      "role": "字体设计师，正文宋体",
+      "photo": "media/person-zhao.jpg"
+    },
+    {
+      "name": "周棠",
+      "role": "标题字与招牌",
+      "photo": "media/person-lin.jpg"
+    },
+    {
+      "name": "何岸",
+      "role": "主持，平面设计师",
+      "photo": "media/person-zhao.jpg"
+    },
+    {
+      "name": "陈禾",
+      "role": "字库工程与 hinting",
+      "photo": "media/person-lin.jpg"
+    }
+  ],
+  "tickets": [
+    {
+      "name": "普通票",
+      "price": "¥80",
+      "note": "含一杯饮品"
+    },
+    {
+      "name": "学生票",
+      "price": "¥40",
+      "note": "现场验学生证"
+    },
+    {
+      "name": "线上直播",
+      "price": "¥30",
+      "note": "结束后 14 天可回看"
+    }
+  ],
+  "registerUrl": "https://example.com/type-talk",
+  "faq": [
+    {
+      "q": "讲者会用软件演示吗？",
+      "a": "会，现场投屏，可以看清每一个锚点。"
+    },
+    {
+      "q": "有录播吗？",
+      "a": "线上票含 14 天回看，现场票不含。"
+    }
+  ],
+  "customSections": [
+    {
+      "title": "剧场怎么走",
+      "kicker": "交通",
+      "body": "地铁 3 号线某站 1 号口出，沿围墙走 300 米，黑色铁门进。",
+      "image": "media/gen-cinema.jpg",
+      "imageAlt": "旧厂房剧场入口"
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "id": "wedding-map",
+  "name": "此地",
+  "category": "wedding",
+  "version": "1.0.0",
+  "description": "把「怎么来」当成主角：方格纸底、巨大的场地名、班车时刻表，适合场地远、要接送宾客的婚礼",
+  "thumb": "thumb.svg",
+  "schema": "../../schema/wedding.schema.json",
+  "engine": "1.0",
+  "sections": [
+    {
+      "id": "header",
+      "name": "姓名与场地",
+      "required": true,
+      "fields": [
+        "siteTitle",
+        "siteDescription",
+        "theme.palette",
+        "share.image",
+        "groom",
+        "bride",
+        "date",
+        "dateText",
+        "lunarText",
+        "time",
+        "venue"
+      ]
+    },
+    {
+      "id": "cover",
+      "name": "一张照片",
+      "required": false,
+      "fields": [
+        "cover"
+      ]
+    },
+    {
+      "id": "invitation",
+      "name": "邀请正文",
+      "required": false,
+      "fields": [
+        "invitation"
+      ]
+    },
+    {
+      "id": "notes",
+      "name": "几点提醒",
+      "required": false,
+      "fields": [
+        "notes"
+      ]
+    },
+    {
+      "id": "footer",
+      "name": "页脚",
+      "required": false,
+      "fields": [
+        "footer.text",
+        "footer.sign"
+      ]
+    }
+  ],
+  "features": [
+    "reveal",
+    "lightbox",
+    "top"
+  ],
+  "palettes": [
+    {
+      "id": "paper",
+      "name": "方格石灰",
+      "values": {
+        "--paper": "#f2f3f0",
+        "--paper-2": "#e7e9e4",
+        "--ink": "#14181a",
+        "--ink-soft": "#4a5359",
+        "--grey": "#7d868c",
+        "--line": "#d3d8d4",
+        "--accent": "#1d4e89"
+      }
+    },
+    {
+      "id": "slate",
+      "name": "夜色图纸",
+      "values": {
+        "--paper": "#14181a",
+        "--paper-2": "#1c2225",
+        "--ink": "#eef1ef",
+        "--ink-soft": "#b4bdb9",
+        "--grey": "#7e8a86",
+        "--line": "#2a3236",
+        "--accent": "#7fb0d8"
+      }
+    }
+  ],
+  "slots": {
+    "cover.photo": {
+      "ratio": "4:3",
+      "minWidth": 1400,
+      "note": "一张氛围照：场地外观、路上、或两个人"
+    },
+    "share.image": {
+      "ratio": "1.91:1",
+      "minWidth": 1200,
+      "note": "分享缩略图"
+    }
+  }
+}

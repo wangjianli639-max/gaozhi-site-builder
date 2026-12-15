@@ -1,0 +1,112 @@
+{
+  "lang": "zh-CN",
+  "siteTitle": "城市夜跑 10K｜沿江一圈",
+  "siteDescription": "晚上八点起跑，沿江十公里，配速分组，终点有热汤。",
+  "theme": {
+    "palette": "night"
+  },
+  "share": {
+    "image": "media/event-poster.jpg"
+  },
+  "footer": {
+    "text": "6 月 5 日 20:00 起跑，风雨不改",
+    "sign": "夜跑 10K"
+  },
+  "eventName": "城市夜跑 10K",
+  "subtitle": "八点起跑，沿江一圈，慢的有人陪",
+  "poster": "media/gen-dock.jpg",
+  "date": "2027-06-05",
+  "time": "20:00",
+  "organizer": "某某跑团",
+  "venue": {
+    "name": "滨江公园 3 号门",
+    "hall": "集合点：灯塔下",
+    "address": "上海市某某区滨江大道",
+    "mapUrl": "https://uri.amap.com/search?keyword=%E6%BB%A8%E6%B1%9F%E5%85%AC%E5%9B%AD"
+  },
+  "highlights": [
+    {
+      "title": "五个配速组",
+      "desc": "从 4:30 到 7:30，每组两名领跑，最后一组专门陪第一次跑 10K 的人。"
+    },
+    {
+      "title": "全程有灯",
+      "desc": "路线全在照明路段，两个补给点提供水和盐丸。"
+    },
+    {
+      "title": "终点有汤",
+      "desc": "跑完在灯塔下喝一碗热汤，素的和荤的各一锅。"
+    }
+  ],
+  "agenda": [
+    {
+      "time": "19:20",
+      "title": "集合、存包、领号码布",
+      "speaker": "志愿者"
+    },
+    {
+      "time": "19:45",
+      "title": "集体热身 10 分钟",
+      "speaker": "教练 阿岚"
+    },
+    {
+      "time": "20:00",
+      "title": "分组起跑（间隔 1 分钟）",
+      "speaker": "—"
+    },
+    {
+      "time": "21:30",
+      "title": "终点热汤、拉伸",
+      "speaker": "—"
+    },
+    {
+      "time": "22:00",
+      "title": "收摊",
+      "speaker": "—"
+    }
+  ],
+  "speakers": [
+    {
+      "name": "阿岚",
+      "role": "领跑 · 7:30 组",
+      "photo": "media/person-lin.jpg"
+    },
+    {
+      "name": "赵行",
+      "role": "领跑 · 5:30 组",
+      "photo": "media/person-zhao.jpg"
+    }
+  ],
+  "tickets": [
+    {
+      "name": "10K 报名",
+      "price": "¥60",
+      "note": "含号码布、保险、终点热汤"
+    },
+    {
+      "name": "陪跑（不计时）",
+      "price": "¥0",
+      "note": "不需报名，跟上队伍即可"
+    }
+  ],
+  "registerUrl": "https://example.com/nightrun",
+  "faq": [
+    {
+      "q": "跑不完会被收车吗？",
+      "a": "不会。最后一组有收尾员，走完也算完赛。"
+    },
+    {
+      "q": "可以骑车跟吗？",
+      "a": "不可以，路线在人行道上。"
+    }
+  ],
+  "customSections": [
+    {
+      "title": "怎么到集合点",
+      "kicker": "交通",
+      "body": "地铁 4 号线某站 2 号口出，沿江走 8 分钟；公园门口可停自行车。",
+      "image": "media/gen-dock.jpg",
+      "imageAlt": "滨江公园入口"
+    }
+  ]
+}

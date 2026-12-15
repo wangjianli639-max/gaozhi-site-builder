@@ -1,0 +1,113 @@
+{
+  "id": "portfolio-index",
+  "name": "目录",
+  "category": "portfolio",
+  "version": "1.0.0",
+  "description": "把作品排成一份书目：序号、小图、标题说明、年份标签，左边信息栏一直停着不动",
+  "thumb": "thumb.svg",
+  "schema": "../../schema/portfolio.schema.json",
+  "engine": "1.0",
+  "sections": [
+    {
+      "id": "header",
+      "name": "你是谁",
+      "required": true,
+      "fields": [
+        "siteTitle",
+        "siteDescription",
+        "theme.palette",
+        "share.image",
+        "name",
+        "role",
+        "avatar",
+        "bio",
+        "contact",
+        "social"
+      ]
+    },
+    {
+      "id": "works",
+      "name": "作品目录",
+      "required": true,
+      "fields": [
+        "works"
+      ]
+    },
+    {
+      "id": "services",
+      "name": "服务与报价",
+      "required": false,
+      "fields": [
+        "services"
+      ]
+    },
+    {
+      "id": "clients",
+      "name": "合作过",
+      "required": false,
+      "fields": [
+        "clients"
+      ]
+    },
+    {
+      "id": "footer",
+      "name": "页脚",
+      "required": false,
+      "fields": [
+        "footer.text",
+        "footer.sign"
+      ]
+    }
+  ],
+  "features": [
+    "reveal",
+    "lightbox",
+    "copy",
+    "top"
+  ],
+  "palettes": [
+    {
+      "id": "paper",
+      "name": "纸白松绿",
+      "values": {
+        "--paper": "#fdfdfb",
+        "--paper-2": "#f2f2ee",
+        "--ink": "#121314",
+        "--ink-soft": "#4a4d4f",
+        "--grey": "#8a8d90",
+        "--line": "#e4e4de",
+        "--accent": "#1f6f5c"
+      }
+    },
+    {
+      "id": "night",
+      "name": "夜读",
+      "values": {
+        "--paper": "#101211",
+        "--paper-2": "#1a1d1b",
+        "--ink": "#f0f2ef",
+        "--ink-soft": "#b2b8b4",
+        "--grey": "#7f8682",
+        "--line": "#262b28",
+        "--accent": "#7fd0b4"
+      }
+    }
+  ],
+  "slots": {
+    "avatar": {
+      "ratio": "1:1",
+      "minWidth": 500,
+      "note": "头像，圆形裁切"
+    },
+    "works[].cover": {
+      "ratio": "4:3",
+      "minWidth": 1200,
+      "note": "作品缩略图，竖图会被裁成横的"
+    },
+    "share.image": {
+      "ratio": "1.91:1",
+      "minWidth": 1200,
+      "note": "分享缩略图"
+    }
+  }
+}

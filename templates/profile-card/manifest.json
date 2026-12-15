@@ -1,0 +1,123 @@
+{
+  "id": "profile-card",
+  "name": "名片式个人介绍",
+  "category": "resume",
+  "version": "1.1.0",
+  "description": "一张名片 + 一段自述 + 精选项目：适合个人介绍、社交主页、讲师页",
+  "thumb": "thumb.svg",
+  "schema": "../../schema/resume.schema.json",
+  "engine": "1.0",
+  "sections": [
+    {
+      "id": "header",
+      "name": "名片",
+      "required": true,
+      "fields": [
+        "siteTitle",
+        "siteDescription",
+        "name",
+        "enName",
+        "photo",
+        "jobTitle",
+        "contact",
+        "theme.palette",
+        "share.image"
+      ]
+    },
+    {
+      "id": "about",
+      "name": "自述",
+      "required": true,
+      "fields": [
+        "summary"
+      ]
+    },
+    {
+      "id": "links",
+      "name": "社交链接",
+      "required": false,
+      "fields": [
+        "links"
+      ]
+    },
+    {
+      "id": "projects",
+      "name": "精选项目",
+      "required": false,
+      "fields": [
+        "projects"
+      ]
+    },
+    {
+      "id": "skills",
+      "name": "技能",
+      "required": false,
+      "fields": [
+        "skills"
+      ]
+    },
+    {
+      "id": "awards",
+      "name": "获奖",
+      "required": false,
+      "fields": [
+        "awards"
+      ]
+    },
+    {
+      "id": "footer",
+      "name": "页脚",
+      "required": false,
+      "fields": [
+        "footer.text",
+        "footer.sign"
+      ]
+    }
+  ],
+  "features": [
+    "reveal",
+    "lightbox",
+    "copy",
+    "top"
+  ],
+  "palettes": [
+    {
+      "id": "slate",
+      "name": "沙色",
+      "values": {
+        "--paper": "#faf7f2",
+        "--paper-2": "#f1ece2",
+        "--ink": "#1d1a16",
+        "--ink-soft": "#57514a",
+        "--grey": "#8c857b",
+        "--line": "#e0d9cc",
+        "--accent": "#b4532a"
+      }
+    },
+    {
+      "id": "night",
+      "name": "夜色",
+      "values": {
+        "--paper": "#16181d",
+        "--paper-2": "#1e2128",
+        "--ink": "#eef0f3",
+        "--ink-soft": "#b4bac4",
+        "--grey": "#7d8592",
+        "--line": "#2c313a",
+        "--accent": "#7aa2f7"
+      }
+    }
+  ],
+  "slots": {
+    "photo": {
+      "ratio": "1:1",
+      "minWidth": 720,
+      "note": "头像，正方形"
+    },
+    "share.image": {
+      "ratio": "1:1",
+      "minWidth": 600,
+      "note": "分享缩略图"
+    }
+  }
+}

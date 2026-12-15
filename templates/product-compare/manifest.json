@@ -1,0 +1,82 @@
+{
+  "id": "product-compare",
+  "name": "卖点与价格页",
+  "category": "product",
+  "version": "1.1.0",
+  "description": "左文右图的首屏 + 卖点三栏 + 规格表 + 图集：适合电商详情、众筹页、要把价格说清楚的产品",
+  "thumb": "thumb.svg",
+  "schema": "../../schema/product.schema.json",
+  "engine": "1.0",
+  "sections": [
+    {
+      "id": "hero",
+      "name": "首屏与价格",
+      "required": true,
+      "fields": ["siteTitle", "siteDescription", "productName", "tagline", "heroImage", "price", "buyUrl", "theme.palette", "share.image"]
+    },
+    {
+      "id": "sellingPoints",
+      "name": "卖点",
+      "required": true,
+      "fields": ["sellingPoints"]
+    },
+    {
+      "id": "specs",
+      "name": "规格",
+      "required": false,
+      "fields": ["specs"]
+    },
+    {
+      "id": "gallery",
+      "name": "图集",
+      "required": false,
+      "fields": ["gallery"]
+    },
+    {
+      "id": "faq",
+      "name": "常见问题",
+      "required": false,
+      "fields": ["faq"]
+    },
+    {
+      "id": "contact",
+      "name": "联系与页脚",
+      "required": false,
+      "fields": ["contact", "footer.text", "footer.sign"]
+    }
+  ],
+  "features": ["reveal", "lightbox", "copy", "top"],
+  "palettes": [
+    {
+      "id": "paper",
+      "name": "米白陶土",
+      "values": {
+        "--paper": "#f8f6f1",
+        "--paper-2": "#ffffff",
+        "--ink": "#1d1a16",
+        "--ink-soft": "#5b544b",
+        "--grey": "#938a7e",
+        "--line": "#e6e1d6",
+        "--accent": "#a4552d"
+      }
+    },
+    {
+      "id": "navy",
+      "name": "深蓝",
+      "values": {
+        "--paper": "#f5f6f9",
+        "--paper-2": "#ffffff",
+        "--ink": "#141821",
+        "--ink-soft": "#4c5464",
+        "--grey": "#848c9c",
+        "--line": "#d8dde6",
+        "--accent": "#2f5d8c"
+      }
+    }
+  ],
+  "slots": {
+    "heroImage": { "ratio": "1:1", "minWidth": 1200, "note": "产品主图" },
+    "gallery[].src": { "ratio": "auto", "minWidth": 1080, "note": "图集" },
+    "share.image": { "ratio": "1:1", "minWidth": 600, "note": "分享缩略图" }
+  }
+}

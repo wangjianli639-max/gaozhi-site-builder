@@ -1,0 +1,95 @@
+{
+  "id": "wedding-minimal",
+  "name": "极简请柬",
+  "category": "wedding",
+  "version": "1.1.0",
+  "description": "一张居中的白色请柬卡 + 时间地点两栏 + 极简故事与相册：适合喜欢留白、只想把关键信息说清楚的人",
+  "thumb": "thumb.svg",
+  "schema": "../../schema/wedding.schema.json",
+  "engine": "1.0",
+  "sections": [
+    {
+      "id": "cover",
+      "name": "请柬卡",
+      "required": true,
+      "fields": [
+        "siteTitle",
+        "siteDescription",
+        "groom.name",
+        "groom.enName",
+        "bride.name",
+        "bride.enName",
+        "cover.photo",
+        "cover.kicker",
+        "dateText",
+        "theme.palette",
+        "share.image"
+      ]
+    },
+    {
+      "id": "invitation",
+      "name": "邀请正文",
+      "required": true,
+      "fields": ["invitation.to", "invitation.body", "quote", "quoteTranslation"]
+    },
+    {
+      "id": "whenwhere",
+      "name": "时间地点",
+      "required": true,
+      "fields": ["date", "time", "lunarText", "venue"]
+    },
+    {
+      "id": "story",
+      "name": "我们的故事",
+      "required": false,
+      "fields": ["story"]
+    },
+    {
+      "id": "gallery",
+      "name": "相册与音乐",
+      "required": false,
+      "fields": ["gallery", "music.src", "music.title", "music.artist"]
+    },
+    {
+      "id": "notes",
+      "name": "提示与页脚",
+      "required": false,
+      "fields": ["notes", "secret.title", "secret.text", "footer.text", "footer.sign"]
+    }
+  ],
+  "features": ["reveal", "lightbox", "music", "copy", "top"],
+  "palettes": [
+    {
+      "id": "paper",
+      "name": "素白朱砂",
+      "values": {
+        "--paper": "#ffffff",
+        "--paper-2": "#f6f4ef",
+        "--ink": "#1b1a17",
+        "--ink-soft": "#57534a",
+        "--grey": "#8f8a7e",
+        "--line": "#e4e0d6",
+        "--accent": "#a8432f"
+      }
+    },
+    {
+      "id": "sage",
+      "name": "灰绿",
+      "values": {
+        "--paper": "#f7f8f4",
+        "--paper-2": "#eef0e9",
+        "--ink": "#1d221c",
+        "--ink-soft": "#4f584c",
+        "--grey": "#88907f",
+        "--line": "#d9ddd0",
+        "--accent": "#5b7a5c"
+      }
+    }
+  ],
+  "slots": {
+    "cover.photo": { "ratio": "3:4", "minWidth": 1080, "note": "请柬卡主图" },
+    "story[].photo": { "ratio": "3:2", "minWidth": 1080, "note": "故事配图，可留空" },
+    "gallery[].src": { "ratio": "auto", "minWidth": 1080, "note": "相册图，长宽不限" },
+    "share.image": { "ratio": "1:1", "minWidth": 600, "note": "分享缩略图" }
+  }
+}

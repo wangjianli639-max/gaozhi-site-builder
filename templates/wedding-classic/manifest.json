@@ -1,0 +1,94 @@
+{
+  "id": "wedding-classic",
+  "name": "经典米白",
+  "category": "wedding",
+  "version": "1.1.0",
+  "description": "杂志感竖屏长页：封面、邀请、两位主角、故事章节、良辰、此地、相册、倒计时、温馨提示",
+  "thumb": "thumb.svg",
+  "schema": "../../schema/wedding.schema.json",
+  "engine": "1.0",
+  "sections": [
+    {
+      "id": "cover", "name": "封面", "required": true,
+      "fields": ["siteTitle", "siteDescription", "cover.photo", "cover.kicker", "cover.verticalText", "cover.whisper", "theme.palette", "share.image"]
+    },
+    {
+      "id": "invitation", "name": "邀请", "required": true,
+      "fields": ["invitation.to", "invitation.body", "quote", "quoteTranslation"]
+    },
+    {
+      "id": "couple", "name": "两位主角", "required": true,
+      "fields": ["groom.name", "groom.enName", "groom.photo", "groom.tags", "bride.name", "bride.enName", "bride.photo", "bride.tags"]
+    },
+    {
+      "id": "story", "name": "我们的故事", "required": false,
+      "fields": ["story"]
+    },
+    {
+      "id": "date", "name": "良辰", "required": true,
+      "fields": ["date", "time", "dateText", "lunarText"]
+    },
+    {
+      "id": "venue", "name": "此地", "required": true,
+      "fields": ["venue.name", "venue.hall", "venue.address", "venue.mapUrl", "venue.shuttle"]
+    },
+    {
+      "id": "gallery", "name": "影像与相册", "required": false,
+      "fields": ["gallery", "films", "music.src", "music.title", "music.artist"]
+    },
+    {
+      "id": "countdown", "name": "倒数与提示", "required": false,
+      "fields": ["countdown.enabled", "notes", "secret.title", "secret.text", "footer.text", "footer.sign"]
+    }
+  ],
+  "features": ["reveal", "lightbox", "countdown", "music", "film", "copy", "top"],
+  "palettes": [
+    {
+      "id": "paper",
+      "name": "米白朱砂",
+      "values": {
+        "--paper": "#f6f3ec",
+        "--paper-2": "#efeade",
+        "--ink": "#1b1813",
+        "--ink-soft": "#57503f",
+        "--grey": "#8d8574",
+        "--line": "#d9d1bf",
+        "--accent": "#a33f27"
+      }
+    },
+    {
+      "id": "ink",
+      "name": "墨夜鎏金",
+      "values": {
+        "--paper": "#1c1a17",
+        "--paper-2": "#24211c",
+        "--ink": "#f1ece0",
+        "--ink-soft": "#c2b9a6",
+        "--grey": "#8f8675",
+        "--line": "#3a352c",
+        "--accent": "#c9a15a"
+      }
+    },
+    {
+      "id": "sage",
+      "name": "雾绿",
+      "values": {
+        "--paper": "#f3f5ef",
+        "--paper-2": "#e7ebe0",
+        "--ink": "#1f241c",
+        "--ink-soft": "#4d5646",
+        "--grey": "#86907d",
+        "--line": "#d2d8c7",
+        "--accent": "#5b7a5c"
+      }
+    }
+  ],
+  "slots": {
+    "cover.photo": { "ratio": "3:4", "minWidth": 1080, "note": "封面竖图" },
+    "groom.photo": { "ratio": "1:1", "minWidth": 720, "note": "新郎成年照" },
+    "bride.photo": { "ratio": "1:1", "minWidth": 720, "note": "新娘成年照" },
+    "story[].photo": { "ratio": "3:4", "minWidth": 1080, "note": "故事配图，可留空" },
+    "gallery[].src": { "ratio": "auto", "minWidth": 1080, "note": "相册图，长宽不限" },
+    "share.image": { "ratio": "1:1", "minWidth": 600, "note": "分享缩略图" }
+  }
+}

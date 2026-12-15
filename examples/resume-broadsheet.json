@@ -1,0 +1,129 @@
+{
+  "lang": "zh-CN",
+  "siteTitle": "周牧｜财经记者",
+  "siteDescription": "跑了六年产业口，写过制造业、能源与地方债。",
+  "theme": {
+    "palette": "slate"
+  },
+  "share": {
+    "image": "media/resume-avatar.jpg"
+  },
+  "footer": {
+    "text": "可提供已发表作品清单",
+    "sign": "周牧"
+  },
+  "name": "周牧",
+  "enName": "ZHOU MU",
+  "photo": "media/gen-designer.jpg",
+  "jobTitle": "财经记者 · 产业报道",
+  "contact": {
+    "phone": "135-0000-0000",
+    "email": "zhoumu@example.com",
+    "city": "上海",
+    "wechat": "zhoumu_beat"
+  },
+  "links": [
+    {
+      "label": "作品集",
+      "url": "https://example.com/clips"
+    },
+    {
+      "label": "公开信源库",
+      "url": "https://example.com/sources"
+    }
+  ],
+  "summary": "六年产业记者，主跑制造业与能源，擅长从财报和环评文件里找线索。\n平均每年发稿 120 篇，其中 14 篇进入头版，3 篇推动地方整改。",
+  "education": [
+    {
+      "school": "某某大学",
+      "degree": "硕士",
+      "major": "新闻与传播",
+      "start": "2017.09",
+      "end": "2019.06",
+      "note": "毕业论文：地方债报道中的信源结构"
+    },
+    {
+      "school": "某某大学",
+      "degree": "本科",
+      "major": "财政学",
+      "start": "2013.09",
+      "end": "2017.06",
+      "note": "辅修统计学"
+    }
+  ],
+  "experience": [
+    {
+      "company": "某某财经媒体",
+      "role": "产业记者",
+      "start": "2021.07",
+      "end": "至今",
+      "bullets": [
+        "主跑长三角制造业，年发稿 120 篇以上",
+        "以环评公示与招投标数据为线索，完成 9 篇深度调查",
+        "搭建了 2000 条企业信源库，团队共用"
+      ]
+    },
+    {
+      "company": "某某日报",
+      "role": "见习记者",
+      "start": "2019.07",
+      "end": "2021.06",
+      "bullets": [
+        "负责区县经济与民生条线，日均 1.5 篇",
+        "独立完成 3 组系列报道，最长一组 6 篇"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "《一家工厂的搬迁账》",
+      "role": "采访与写作",
+      "start": "2025.03",
+      "end": "2025.05",
+      "bullets": [
+        "采访 23 人，调取 4 份环评与 2 份土地出让公告",
+        "稿后当地公开了搬迁补偿细则"
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "group": "报道",
+      "items": [
+        "深度调查",
+        "数据新闻",
+        "财报分析"
+      ]
+    },
+    {
+      "group": "工具",
+      "items": [
+        "Excel",
+        "Python 爬虫",
+        "QGIS 基础"
+      ]
+    }
+  ],
+  "awards": [
+    {
+      "title": "年度产业报道奖（入围）",
+      "year": "2025",
+      "issuer": "某某新闻奖组委会"
+    },
+    {
+      "title": "报社年度好稿",
+      "year": "2023",
+      "issuer": "某某财经媒体"
+    }
+  ],
+  "languages": [
+    {
+      "name": "英语",
+      "level": "读写流利，可英文采访"
+    },
+    {
+      "name": "日语",
+      "level": "N2"
+    }
+  ]
+}

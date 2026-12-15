@@ -1,0 +1,134 @@
+{
+  "id": "company-bento",
+  "name": "便当格",
+  "category": "company",
+  "version": "1.0.0",
+  "description": "大小不一的格子拼成一页，数字、业务、历程、团队各占一块：信息密度高但不显乱",
+  "thumb": "thumb.svg",
+  "schema": "../../schema/company.schema.json",
+  "engine": "1.0",
+  "sections": [
+    {
+      "id": "header",
+      "name": "品牌与口号",
+      "required": true,
+      "fields": [
+        "siteTitle",
+        "siteDescription",
+        "theme.palette",
+        "share.image",
+        "companyName",
+        "enName",
+        "logo",
+        "foundedYear",
+        "slogan",
+        "intro"
+      ]
+    },
+    {
+      "id": "stats",
+      "name": "数字",
+      "required": false,
+      "fields": [
+        "stats"
+      ]
+    },
+    {
+      "id": "businesses",
+      "name": "业务",
+      "required": true,
+      "fields": [
+        "businesses"
+      ]
+    },
+    {
+      "id": "milestones",
+      "name": "历程",
+      "required": false,
+      "fields": [
+        "milestones"
+      ]
+    },
+    {
+      "id": "team",
+      "name": "团队",
+      "required": false,
+      "fields": [
+        "team"
+      ]
+    },
+    {
+      "id": "contact",
+      "name": "联系",
+      "required": true,
+      "fields": [
+        "contact"
+      ]
+    },
+    {
+      "id": "footer",
+      "name": "页脚",
+      "required": false,
+      "fields": [
+        "footer.text",
+        "footer.sign"
+      ]
+    }
+  ],
+  "features": [
+    "reveal",
+    "lightbox",
+    "copy",
+    "top"
+  ],
+  "palettes": [
+    {
+      "id": "paper",
+      "name": "石墨钴蓝",
+      "values": {
+        "--paper": "#ffffff",
+        "--paper-2": "#f2f3f5",
+        "--ink": "#0f1114",
+        "--ink-soft": "#4c525a",
+        "--grey": "#7c828a",
+        "--line": "#e2e4e8",
+        "--accent": "#2649ff"
+      }
+    },
+    {
+      "id": "slate",
+      "name": "夜蓝",
+      "values": {
+        "--paper": "#16181d",
+        "--paper-2": "#0d0f12",
+        "--ink": "#f1f3f7",
+        "--ink-soft": "#b4bac4",
+        "--grey": "#838b97",
+        "--line": "#2b2f36",
+        "--accent": "#6b8cff"
+      }
+    }
+  ],
+  "slots": {
+    "logo": {
+      "ratio": "1:1",
+      "minWidth": 200,
+      "note": "品牌标志，方图或透明底 PNG"
+    },
+    "businesses[].image": {
+      "ratio": "4:3",
+      "minWidth": 1200,
+      "note": "业务配图，横版"
+    },
+    "team[].photo": {
+      "ratio": "1:1",
+      "minWidth": 600,
+      "note": "团队头像，方图"
+    },
+    "share.image": {
+      "ratio": "1.91:1",
+      "minWidth": 1200,
+      "note": "分享缩略图"
+    }
+  }
+}

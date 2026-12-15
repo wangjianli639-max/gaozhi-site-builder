@@ -1,0 +1,138 @@
+{
+  "id": "company-studio",
+  "name": "工作室名片",
+  "category": "company",
+  "version": "1.1.0",
+  "description": "深色首屏 + 业务三栏 + 发展历程 + 团队：适合小团队、工作室、机构介绍",
+  "thumb": "thumb.svg",
+  "schema": "../../schema/company.schema.json",
+  "engine": "1.0",
+  "sections": [
+    {
+      "id": "hero",
+      "name": "首屏",
+      "required": true,
+      "fields": [
+        "siteTitle",
+        "siteDescription",
+        "companyName",
+        "enName",
+        "logo",
+        "slogan",
+        "stats",
+        "theme.palette",
+        "share.image"
+      ]
+    },
+    {
+      "id": "about",
+      "name": "我们是谁",
+      "required": true,
+      "fields": [
+        "intro",
+        "foundedYear"
+      ]
+    },
+    {
+      "id": "businesses",
+      "name": "业务",
+      "required": true,
+      "fields": [
+        "businesses"
+      ]
+    },
+    {
+      "id": "milestones",
+      "name": "发展历程",
+      "required": false,
+      "fields": [
+        "milestones"
+      ]
+    },
+    {
+      "id": "team",
+      "name": "团队",
+      "required": false,
+      "fields": [
+        "team"
+      ]
+    },
+    {
+      "id": "contact",
+      "name": "联系",
+      "required": true,
+      "fields": [
+        "contact"
+      ]
+    },
+    {
+      "id": "footer",
+      "name": "页脚",
+      "required": false,
+      "fields": [
+        "footer.text",
+        "footer.sign"
+      ]
+    }
+  ],
+  "features": [
+    "reveal",
+    "lightbox",
+    "copy",
+    "top"
+  ],
+  "palettes": [
+    {
+      "id": "paper",
+      "name": "石板蓝",
+      "values": {
+        "--paper": "#f6f7f9",
+        "--paper-2": "#eceff3",
+        "--ink": "#151a21",
+        "--ink-soft": "#4d5561",
+        "--grey": "#858d99",
+        "--line": "#dbe0e7",
+        "--accent": "#2f5d8a",
+        "--band": "#1b2430",
+        "--band-ink": "#eef2f6"
+      }
+    },
+    {
+      "id": "forest",
+      "name": "松林绿",
+      "values": {
+        "--paper": "#f5f7f4",
+        "--paper-2": "#e9eee6",
+        "--ink": "#17201a",
+        "--ink-soft": "#4c584e",
+        "--grey": "#838d85",
+        "--line": "#d9e0d6",
+        "--accent": "#2f6b4f",
+        "--band": "#16261d",
+        "--band-ink": "#eef3ee"
+      }
+    }
+  ],
+  "slots": {
+    "logo": {
+      "ratio": "auto",
+      "minWidth": 400,
+      "note": "标志，透明底 PNG 或 SVG 最好"
+    },
+    "businesses[].image": {
+      "ratio": "4:3",
+      "minWidth": 1200,
+      "note": "业务配图"
+    },
+    "team[].photo": {
+      "ratio": "1:1",
+      "minWidth": 720,
+      "note": "成员头像"
+    },
+    "share.image": {
+      "ratio": "1:1",
+      "minWidth": 600,
+      "note": "分享缩略图"
+    }
+  }
+}

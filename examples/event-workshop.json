@@ -1,0 +1,121 @@
+{
+  "lang": "zh-CN",
+  "siteTitle": "拉坯四讲｜陶艺入门课",
+  "siteDescription": "连续四个周日下午，从定中心到上釉，每人带走四件自己做的器物。",
+  "theme": {
+    "palette": "paper"
+  },
+  "share": {
+    "image": "media/event-poster.jpg"
+  },
+  "footer": {
+    "text": "每期 8 人，满 5 人开课",
+    "sign": "南岭陶社"
+  },
+  "eventName": "拉坯四讲",
+  "subtitle": "四个下午，学会把一团泥定在转盘中间",
+  "poster": "media/gen-pottery-1.jpg",
+  "date": "2027-03-07",
+  "time": "14:00",
+  "organizer": "南岭陶社",
+  "venue": {
+    "name": "南岭陶社",
+    "hall": "一层 拉坯间（6 台轮）",
+    "address": "浙江省某某市某某路 9 号",
+    "mapUrl": "https://uri.amap.com/search?keyword=%E9%99%B6%E8%89%BA"
+  },
+  "highlights": [
+    {
+      "title": "定中心（第一讲）",
+      "desc": "手肘压在膝盖内侧，泥柱不晃才算过；这一讲会有 40 分钟只练这一件事。"
+    },
+    {
+      "title": "拉高与修底（第二、三讲）",
+      "desc": "从 300g 泥拉到 12cm，隔天修底足；修坯刀怎么拿，现场逐个人改。"
+    },
+    {
+      "title": "上釉与开窑（第四讲）",
+      "desc": "浸釉、擦底、装窑，两周后来自取；釉色以灰青与赭石为主。"
+    }
+  ],
+  "agenda": [
+    {
+      "time": "第 1 讲",
+      "title": "定中心 · 起底",
+      "speaker": "3/07 周日 14:00–17:00"
+    },
+    {
+      "time": "第 2 讲",
+      "title": "拉高 · 收口",
+      "speaker": "3/14 周日 14:00–17:00"
+    },
+    {
+      "time": "第 3 讲",
+      "title": "修坯 · 接把手",
+      "speaker": "3/21 周日 14:00–17:00"
+    },
+    {
+      "time": "第 4 讲",
+      "title": "上釉 · 装窑",
+      "speaker": "3/28 周日 14:00–17:00"
+    },
+    {
+      "time": "开窑日",
+      "title": "取作品（可带朋友）",
+      "speaker": "4/11 周六 15:00"
+    }
+  ],
+  "speakers": [
+    {
+      "name": "沈砚",
+      "role": "器物作者，做陶 12 年",
+      "photo": "media/gen-illustrator.jpg"
+    },
+    {
+      "name": "阿岩",
+      "role": "窑炉与釉料",
+      "photo": "media/gen-engineer.jpg"
+    }
+  ],
+  "tickets": [
+    {
+      "name": "四讲全报名",
+      "price": "¥1,280",
+      "note": "含 8kg 陶泥、釉料、烧成与工具，带走 4 件"
+    },
+    {
+      "name": "单讲体验",
+      "price": "¥380",
+      "note": "只上第一讲，带走 1 件"
+    },
+    {
+      "name": "两人同行",
+      "price": "¥2,380",
+      "note": "两张轮子，同一时间段"
+    }
+  ],
+  "registerUrl": "https://example.com/pottery-signup",
+  "faq": [
+    {
+      "q": "指甲长能做吗？",
+      "a": "建议剪短，定中心时长指甲会把泥顶出沟。"
+    },
+    {
+      "q": "作品多久能拿？",
+      "a": "上釉后两周开窑，4/11 下午来自取，也可寄顺丰到付。"
+    },
+    {
+      "q": "能补课吗？",
+      "a": "缺一堂可以插到下期的同一讲，提前三天说。"
+    }
+  ],
+  "customSections": [
+    {
+      "title": "关于这间拉坯间",
+      "kicker": "场地",
+      "body": "六台电动轮，两台手摇轮给孩子用；窗外就是窑房，上课时能听见鼓风机。围裙和毛巾都备好，穿旧衣服来就行。",
+      "image": "media/gen-workshop.jpg",
+      "imageAlt": "拉坯间"
+    }
+  ]
+}

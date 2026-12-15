@@ -1,0 +1,90 @@
+{
+  "id": "wedding-film",
+  "name": "影像叙事",
+  "category": "wedding",
+  "version": "1.1.0",
+  "description": "深色全屏首屏 + 时间线故事 + 横向滑动的相册：适合有视频、想讲一段故事的新人",
+  "thumb": "thumb.svg",
+  "schema": "../../schema/wedding.schema.json",
+  "engine": "1.0",
+  "sections": [
+    {
+      "id": "cover",
+      "name": "首屏",
+      "required": true,
+      "fields": [
+        "siteTitle",
+        "siteDescription",
+        "cover.photo",
+        "cover.kicker",
+        "cover.verticalText",
+        "groom.name",
+        "groom.enName",
+        "bride.name",
+        "bride.enName",
+        "dateText",
+        "theme.palette",
+        "share.image"
+      ]
+    },
+    {
+      "id": "story",
+      "name": "故事时间线",
+      "required": false,
+      "fields": ["story"]
+    },
+    {
+      "id": "film",
+      "name": "影像与相册",
+      "required": false,
+      "fields": ["films", "gallery", "music.src", "music.title", "music.artist"]
+    },
+    {
+      "id": "when",
+      "name": "时间与地点",
+      "required": true,
+      "fields": ["date", "time", "lunarText", "venue"]
+    },
+    {
+      "id": "secret",
+      "name": "倒数与悄悄话",
+      "required": false,
+      "fields": ["countdown.enabled", "notes", "secret.title", "secret.text", "footer.text", "footer.sign"]
+    }
+  ],
+  "features": ["reveal", "lightbox", "countdown", "music", "film", "copy", "top"],
+  "palettes": [
+    {
+      "id": "paper",
+      "name": "墨夜鎏金",
+      "values": {
+        "--paper": "#14110f",
+        "--paper-2": "#1d1916",
+        "--ink": "#f1ece2",
+        "--ink-soft": "#c6bdae",
+        "--grey": "#8f8677",
+        "--line": "#2f2a25",
+        "--accent": "#c9a15a"
+      }
+    },
+    {
+      "id": "ink",
+      "name": "深蓝银",
+      "values": {
+        "--paper": "#10141b",
+        "--paper-2": "#171d26",
+        "--ink": "#eef1f6",
+        "--ink-soft": "#b9c2d0",
+        "--grey": "#7f8898",
+        "--line": "#28303c",
+        "--accent": "#8fb0d8"
+      }
+    }
+  ],
+  "slots": {
+    "cover.photo": { "ratio": "3:4", "minWidth": 1440, "note": "首屏大图，竖图效果最好" },
+    "story[].photo": { "ratio": "3:2", "minWidth": 1080, "note": "故事配图，可留空" },
+    "gallery[].src": { "ratio": "auto", "minWidth": 1080, "note": "相册图，会横向滑动" },
+    "share.image": { "ratio": "1:1", "minWidth": 600, "note": "分享缩略图" }
+  }
+}

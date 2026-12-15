@@ -1,0 +1,100 @@
+{
+  "lang": "zh-CN",
+  "siteTitle": "宋迟｜纪录片",
+  "siteDescription": "拍长片，也拍三分钟的短纪录，题材多在工厂、码头和夜里。",
+  "theme": {
+    "palette": "mist"
+  },
+  "share": {
+    "image": "media/portfolio-work-1.jpg"
+  },
+  "footer": {
+    "text": "长片项目需先见面聊一次",
+    "sign": "宋迟"
+  },
+  "name": "宋迟",
+  "role": "纪录片导演 · 摄影",
+  "avatar": "media/portfolio-avatar.jpg",
+  "bio": "拍了十一年纪录片，两部进过影展，其余在网站和电视上放着。\n习惯一个人带机器先住进去两周，再决定拍谁。",
+  "works": [
+    {
+      "title": "《夜航》",
+      "cover": "media/gen-doc-still.jpg",
+      "summary": "跟一条夜班货船拍了四个月，片长 84 分钟。",
+      "tags": [
+        "长片",
+        "码头"
+      ],
+      "year": "2026",
+      "link": "https://example.com/works/nightship",
+      "detail": [
+        "入围两个影展",
+        "全片自然光，同期声"
+      ]
+    },
+    {
+      "title": "《三班倒》",
+      "cover": "media/gen-cinema.jpg",
+      "summary": "一家五金厂的三个班次，24 分钟短片。",
+      "tags": [
+        "短片",
+        "工厂"
+      ],
+      "year": "2025",
+      "link": "https://example.com/works/shifts",
+      "detail": [
+        "拍了 11 个月",
+        "被三家工厂拿来当培训片"
+      ]
+    },
+    {
+      "title": "《凌晨四点的市场》",
+      "cover": "media/gen-dock.jpg",
+      "summary": "蔬菜批发市场的四小时，一镜到底加三段采访。",
+      "tags": [
+        "短片",
+        "市场"
+      ],
+      "year": "2024",
+      "link": "https://example.com/works/market",
+      "detail": [
+        "单机拍摄，无补光",
+        "片长 18 分钟"
+      ]
+    }
+  ],
+  "services": [
+    {
+      "title": "品牌纪录短片",
+      "desc": "3–5 分钟，含脚本、拍摄、剪辑",
+      "price": "¥50,000 起"
+    },
+    {
+      "title": "长片跟拍",
+      "desc": "按月计，含摄影与收音",
+      "price": "¥30,000 / 月"
+    },
+    {
+      "title": "剪辑与调色",
+      "desc": "只接手上有素材的项目",
+      "price": "¥1,200 / 天"
+    }
+  ],
+  "clients": [
+    "某某电视台",
+    "某某制造企业",
+    "某某影展"
+  ],
+  "contact": {
+    "phone": "137-0000-0000",
+    "email": "songchi@example.com",
+    "city": "上海",
+    "wechat": "songchi_doc"
+  },
+  "social": [
+    {
+      "label": "Vimeo",
+      "url": "https://example.com/vimeo"
+    }
+  ]
+}

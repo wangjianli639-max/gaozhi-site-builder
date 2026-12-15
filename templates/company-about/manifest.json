@@ -1,0 +1,57 @@
+{
+  "id": "company-about",
+  "name": "关于我们",
+  "category": "company",
+  "version": "1.1.0",
+  "description": "白底大字首屏 + 关键数字 + 编号业务列表 + 横向年份条 + 团队：适合工作室、机构、社团",
+  "thumb": "thumb.svg",
+  "schema": "../../schema/company.schema.json",
+  "engine": "1.0",
+  "sections": [
+    {
+      "id": "header", "name": "首屏", "required": true,
+      "fields": ["siteTitle", "siteDescription", "theme.palette", "share.image", "companyName", "enName", "logo", "slogan", "stats"]
+    },
+    { "id": "about", "name": "我们是谁", "required": true, "fields": ["intro", "foundedYear"] },
+    { "id": "businesses", "name": "我们做什么", "required": false, "fields": ["businesses"] },
+    { "id": "milestones", "name": "发展历程", "required": false, "fields": ["milestones"] },
+    { "id": "team", "name": "团队", "required": false, "fields": ["team"] },
+    { "id": "contact", "name": "联系我们", "required": true, "fields": ["contact"] },
+    { "id": "footer", "name": "页脚", "required": false, "fields": ["footer.text", "footer.sign"] }
+  ],
+  "features": ["reveal", "lightbox", "copy", "top"],
+  "palettes": [
+    {
+      "id": "paper",
+      "name": "纸白",
+      "values": {
+        "--paper": "#fbfaf7",
+        "--paper-2": "#f2f0ea",
+        "--ink": "#15181c",
+        "--ink-soft": "#4b5058",
+        "--grey": "#878b92",
+        "--line": "#dfe2dc",
+        "--accent": "#2b4c9b"
+      }
+    },
+    {
+      "id": "moss",
+      "name": "苔绿",
+      "values": {
+        "--paper": "#f6f7f2",
+        "--paper-2": "#ebeee4",
+        "--ink": "#1a2118",
+        "--ink-soft": "#4c5547",
+        "--grey": "#808a7b",
+        "--line": "#d9dfd0",
+        "--accent": "#3a6b4a"
+      }
+    }
+  ],
+  "slots": {
+    "logo": { "ratio": "1:1", "minWidth": 480, "note": "标识，透明底 PNG 最好" },
+    "businesses[].image": { "ratio": "4:3", "minWidth": 1200, "note": "业务配图" },
+    "team[].photo": { "ratio": "1:1", "minWidth": 720, "note": "成员头像" },
+    "share.image": { "ratio": "1:1", "minWidth": 600, "note": "分享缩略图" }
+  }
+}

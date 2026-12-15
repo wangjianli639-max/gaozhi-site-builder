@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="{{lang}}">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>{{siteTitle}}</title>
+<meta name="description" content="{{siteDescription}}">
+<meta name="theme-color" content="#f2f2f0">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{{siteTitle}}">
+<meta property="og:description" content="{{siteDescription}}">
+<meta property="og:image" content="{{share.image}}">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="assets/runtime.css">
+<link rel="stylesheet" href="assets/theme.css">
+</head>
+<body>
+
+<div class="topbar" id="top">
+  <span class="tb-name">{{productName}}</span>
+  <span class="tb-price">{{price.amount}}</span>
+  {{#if buyUrl}}<a class="tb-buy" href="{{buyUrl}}" target="_blank" rel="noopener">购买</a>{{/if}}
+</div>
+
+<main class="deck">
+
+  <div class="left">
+    {{#if heroImage}}
+    <figure class="hero" data-reveal>
+      <img src="{{heroImage}}" alt="{{productName}}" data-lightbox>
+    </figure>
+    {{/if}}
+    {{#if gallery}}
+    <div class="strip">
+      {{#each gallery}}
+      <figure><img src="{{src}}" alt="{{alt}}" data-lightbox></figure>
+      {{/each}}
+    </div>
+    {{/if}}
+  </div>
+
+  <div class="right">
+
+    <header class="intro" data-reveal>
+      <p class="lab">规格与说明</p>
+      <h1>{{productName}}</h1>
+      {{#if tagline}}<p class="tag">{{tagline}}</p>{{/if}}
+      <p class="priceline">
+        <span class="amt">{{price.amount}}</span>
+        {{#if price.note}}<span class="pnote">{{price.note}}</span>{{/if}}
+      </p>
+    </header>
+
+    {{#if sellingPoints}}
+    <section class="block" data-reveal>
+      <h2 class="bh">关键几点</h2>
+      <ol class="pts">
+        {{#each sellingPoints}}
+        <li>
+          <span class="pi">{{@number}}</span>
+          <div>
+            <h3>{{title}}</h3>
+            {{#if desc}}<p>{{desc}}</p>{{/if}}
+          </div>
+        </li>
+        {{/each}}
+      </ol>
+    </section>
+    {{/if}}
+
+    {{#unless derived.hidden.specs}}
+    {{#if specs}}
+    <section data-sec="specs" class="block" id="specs" data-reveal>
+      <h2 class="bh">参数</h2>
+      <table class="spec">
+        {{#each specs}}
+        <tr><th>{{label}}</th><td>{{value}}</td></tr>
+        {{/each}}
+      </table>
+    </section>
+    {{/if}}
+    {{/unless}}
+
+    {{#if scenarios}}
+    <section class="block" data-reveal>
+      <h2 class="bh">用起来</h2>
+      <div class="scenes">
+        {{#each scenarios}}
+        <figure class="scene">
+          {{#if image}}<img src="{{image}}" alt="{{title}}" data-lightbox>{{/if}}
+          <figcaption>
+            <span class="sn">{{title}}</span>
+            {{#if desc}}<span class="sd">{{desc}}</span>{{/if}}
+          </figcaption>
+        </figure>
+        {{/each}}
+      </div>
+    </section>
+    {{/if}}
+
+    {{#if faq}}
+    <section class="block" data-reveal>
+      <h2 class="bh">常见问题</h2>
+      <div class="qa">
+        {{#each faq}}
+        <details>
+          <summary>{{q}}</summary>
+          <p>{{a}}</p>
+        </details>
+        {{/each}}
+      </div>
+    </section>
+    {{/if}}
+
+    {{#each customSections}}
+    <section data-block="{{@index}}" class="block" data-reveal>
+      <h2 class="bh">{{title}}</h2>
+      {{#if image}}<figure class="cfig"><img src="{{image}}" alt="{{imageAlt}}" data-lightbox></figure>{{/if}}
+      {{#if body}}<p class="cbody">{{body|br}}</p>{{/if}}
+    </section>
+    {{/each}}
+
+    {{#unless derived.hidden.contact}}
+    {{#if derived.hasContact}}
+    <section data-sec="contact" class="block contact" id="contact" data-reveal>
+      <h2 class="bh">联系</h2>
+      <dl>
+        {{#if contact.phone}}<dt>电话</dt><dd><button type="button" data-copy="{{contact.phone}}">{{contact.phone}}</button></dd>{{/if}}
+        {{#if contact.email}}<dt>邮箱</dt><dd><a href="mailto:{{contact.email}}">{{contact.email}}</a></dd>{{/if}}
+        {{#if contact.hours}}<dt>时间</dt><dd>{{contact.hours}}</dd>{{/if}}
+      </dl>
+    </section>
+    {{/if}}
+    {{/unless}}
+
+    <footer class="foot">
+      {{#if footer.sign}}<span class="fs">{{footer.sign}}</span>{{/if}}
+      {{#if footer.text}}<span class="ft">{{footer.text}}</span>{{/if}}
+    </footer>
+
+  </div>
+</main>
+
+<script src="assets/runtime.js"></script>
+</body>
+</html>

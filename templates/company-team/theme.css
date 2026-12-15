@@ -1,0 +1,59 @@
+/* 团队与历程页：白底、左对齐，像一份机构手册 */
+:root{
+  --paper:#f7f6f1; --paper-2:#ffffff; --ink:#191a17; --ink-soft:#54574f;
+  --grey:#8c8f85; --line:#e2e1d8; --accent:#2f5d4a;
+  --serif:"Songti SC","STSong","Noto Serif CJK SC","Source Han Serif SC",serif;
+}
+body{background:var(--paper);color:var(--ink);font-family:var(--serif);font-weight:300;line-height:1.9}
+.page{max-width:860px;margin:0 auto;padding:56px 24px calc(48px + env(safe-area-inset-bottom))}
+img{width:100%;object-fit:cover}
+
+.hero{padding-bottom:28px;border-bottom:2px solid var(--ink)}
+.logo{width:auto;max-width:120px;max-height:48px;margin-bottom:18px}
+h1{margin:0;font-size:clamp(28px,7vw,42px);font-weight:400;letter-spacing:.1em}
+h1 .en{display:block;margin-top:4px;font-size:11px;letter-spacing:.34em;color:var(--grey);text-transform:uppercase}
+.slogan{margin:16px 0 0;font-size:17px;color:var(--accent);letter-spacing:.06em}
+.intro{margin:12px 0 0;max-width:38em;font-size:14px;color:var(--ink-soft)}
+.since{margin:12px 0 0;font-size:12px;letter-spacing:.3em;color:var(--grey)}
+
+section{margin-top:56px}
+h2{margin:0 0 24px;font-size:13px;font-weight:400;letter-spacing:.4em;color:var(--accent)}
+
+.people{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:20px}
+.people article{margin:0}
+.people img{aspect-ratio:3/4;background:var(--paper-2)}
+.people h3{margin:10px 0 0;font-size:16px;font-weight:400;letter-spacing:.08em}
+.people p{margin:2px 0 0;font-size:12px;color:var(--grey);letter-spacing:.1em}
+
+.ms ol{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.ms li{display:flex;gap:20px;padding:14px 0;border-bottom:1px solid var(--line);font-size:14px}
+.ms .y{flex:none;width:76px;color:var(--accent);letter-spacing:.08em}
+.ms .t{color:var(--ink-soft)}
+
+.biz article{display:grid;grid-template-columns:48px 1fr 220px;gap:22px;align-items:start;padding:24px 0;border-top:1px solid var(--line)}
+.biz article:first-of-type{border-top:0;padding-top:0}
+.biz .no{font-size:26px;color:var(--accent);opacity:.55;line-height:1.2}
+.biz h3{margin:0;font-size:18px;font-weight:400;letter-spacing:.08em}
+.biz p{margin:8px 0 0;font-size:14px;color:var(--ink-soft)}
+.biz figure{margin:0}
+.biz figure img{aspect-ratio:4/3}
+
+.reach{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px 24px;font-size:14px}
+.reach button,.reach a{border:0;background:none;padding:0;font-family:inherit;font-size:14px;color:var(--ink);cursor:pointer;text-decoration:none;border-bottom:1px solid var(--line)}
+.reach button:hover,.reach a:hover{color:var(--accent);border-bottom-color:var(--accent)}
+.reach .plain{color:var(--ink-soft)}
+
+.more{display:inline-block;margin-top:10px;font-size:13px;color:var(--accent);text-decoration:none;border-bottom:1px solid currentColor}
+.custom .sub{margin:-16px 0 14px;font-size:12px;letter-spacing:.3em;color:var(--grey)}
+.custom .fig{margin:0 0 14px}
+.custom .body{font-size:14px;color:var(--ink-soft)}
+.custom .shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:8px;margin:12px 0}
+.custom .shots img{aspect-ratio:1/1}
+
+.foot{margin-top:56px;padding-top:18px;border-top:1px solid var(--line);font-size:12px;color:var(--grey)}
+.foot .sign{margin-top:4px;letter-spacing:.2em}
+
+@media(max-width:680px){
+  .biz article{grid-template-columns:1fr;gap:10px}
+  .biz .no{font-size:20px}
+}

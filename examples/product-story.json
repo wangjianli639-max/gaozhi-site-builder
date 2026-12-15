@@ -1,0 +1,104 @@
+{
+  "lang": "zh-CN",
+  "siteTitle": "窑变｜一只杯子的四天",
+  "siteDescription": "从拉坯到出窑要四天，每一只的颜色都不完全一样。",
+  "theme": {
+    "palette": "pine"
+  },
+  "share": {
+    "image": "media/product-hero.jpg"
+  },
+  "footer": {
+    "text": "每窑 40 只，售完等下个月",
+    "sign": "窑变"
+  },
+  "productName": "窑变 手作杯",
+  "tagline": "同一个人、同一窑，也烧不出两只一样的",
+  "heroImage": "media/gen-handmade-cup.jpg",
+  "gallery": [
+    {
+      "src": "media/gen-handmade-cup.jpg",
+      "alt": "出窑后的手作杯"
+    },
+    {
+      "src": "media/gen-pottery-1.jpg",
+      "alt": "杯身釉色细节"
+    },
+    {
+      "src": "media/gen-pottery-3.jpg",
+      "alt": "手作杯与茶"
+    },
+    {
+      "src": "media/gen-pottery-2.jpg",
+      "alt": "两只不同的手作杯"
+    }
+  ],
+  "sellingPoints": [
+    {
+      "title": "第一天：拉坯",
+      "desc": "一只杯子拉 8 分钟，壁厚控制在 3mm，晾一晚。"
+    },
+    {
+      "title": "第二天：修坯与上釉",
+      "desc": "修底足、擦水痕，浸釉两次，每次间隔四小时。"
+    },
+    {
+      "title": "第三天到第四天：烧",
+      "desc": "1250℃ 烧 11 小时，降温 12 小时，开窑才知道什么颜色。"
+    }
+  ],
+  "specs": [
+    {
+      "label": "容量",
+      "value": "约 260ml（每只略有差异）"
+    },
+    {
+      "label": "材质",
+      "value": "本地陶土 + 灰釉"
+    },
+    {
+      "label": "重量",
+      "value": "280–320g"
+    },
+    {
+      "label": "烧成",
+      "value": "1250℃，还原焰"
+    },
+    {
+      "label": "注意",
+      "value": "手作器物，口沿与釉色有差异"
+    }
+  ],
+  "scenarios": [
+    {
+      "title": "每天用",
+      "desc": "釉面密，茶渍不容易吃进去，用完冲一下就好。",
+      "image": "media/gen-pottery-1.jpg"
+    },
+    {
+      "title": "送人",
+      "desc": "每只附一张卡片，写着烧成日期和窑位号。",
+      "image": "media/product-scene-1.jpg"
+    }
+  ],
+  "price": {
+    "amount": "¥228",
+    "note": "随机发色，如需挑选可备注偏好"
+  },
+  "buyUrl": "https://example.com/buy/yaobian",
+  "faq": [
+    {
+      "q": "颜色能指定吗？",
+      "a": "只能备注偏好（偏青 / 偏赭），不能保证。"
+    },
+    {
+      "q": "有瑕疵怎么办？",
+      "a": "明显磕碰或渗水包换，釉面差异不算瑕疵。"
+    }
+  ],
+  "contact": {
+    "phone": "400-000-0000",
+    "email": "hi@yaobian.example.com",
+    "hours": "每月 1 号与 15 号开窑发货"
+  }
+}

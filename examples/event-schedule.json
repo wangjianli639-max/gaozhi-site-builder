@@ -1,0 +1,117 @@
+{
+  "lang": "zh-CN",
+  "siteTitle": "木工入门 · 一日工作坊",
+  "siteDescription": "一天做一张小凳，从量料到打磨，工具全提供。",
+  "theme": {
+    "palette": "paper"
+  },
+  "share": {
+    "image": "media/event-poster.jpg"
+  },
+  "footer": {
+    "text": "每场限 8 人，提前一周截止",
+    "sign": "木工房"
+  },
+  "eventName": "木工入门 · 一日工作坊",
+  "subtitle": "早上量料，下午上蜡，走的时候带走一张凳子",
+  "poster": "media/gen-workshop.jpg",
+  "date": "2027-03-21",
+  "time": "09:30",
+  "organizer": "某某木工房",
+  "venue": {
+    "name": "木工房",
+    "hall": "一层 车间",
+    "address": "上海市某某区某某路 200 号",
+    "mapUrl": "https://uri.amap.com/search?keyword=%E6%9C%A8%E5%B7%A5%E6%88%BF"
+  },
+  "highlights": [
+    {
+      "title": "只做一件东西",
+      "desc": "一天一张 30cm 小凳，四根腿一个面，尺寸误差控制在 1mm 内。"
+    },
+    {
+      "title": "工具不用自备",
+      "desc": "手锯、凿子、砂纸、木蜡油全在工位；护目镜和围裙也备好。"
+    },
+    {
+      "title": "八个人",
+      "desc": "两位师傅带八个人，每个人都会被手把手纠正一次握锯姿势。"
+    }
+  ],
+  "agenda": [
+    {
+      "time": "09:30",
+      "title": "安全讲解、认识工具",
+      "speaker": "师傅 老陈"
+    },
+    {
+      "time": "10:00",
+      "title": "量料、划线、锯切",
+      "speaker": "师傅 老陈"
+    },
+    {
+      "time": "12:00",
+      "title": "午饭（含）与休息",
+      "speaker": "—"
+    },
+    {
+      "time": "13:00",
+      "title": "开榫、组装、校正",
+      "speaker": "师傅 小满"
+    },
+    {
+      "time": "15:30",
+      "title": "打磨到 240 目",
+      "speaker": "师傅 小满"
+    },
+    {
+      "time": "16:30",
+      "title": "上木蜡油、带走",
+      "speaker": "—"
+    }
+  ],
+  "speakers": [
+    {
+      "name": "老陈",
+      "role": "木工 20 年",
+      "photo": "media/person-zhao.jpg"
+    },
+    {
+      "name": "小满",
+      "role": "家具设计与制作",
+      "photo": "media/person-lin.jpg"
+    }
+  ],
+  "tickets": [
+    {
+      "name": "一日工位",
+      "price": "¥480",
+      "note": "含木料、耗材、午饭，作品带走"
+    },
+    {
+      "name": "两人同行",
+      "price": "¥880",
+      "note": "同一张桌，各做一张凳"
+    }
+  ],
+  "registerUrl": "https://example.com/woodwork",
+  "faq": [
+    {
+      "q": "完全没有基础可以吗？",
+      "a": "可以，这一场就是为零基础设计的。"
+    },
+    {
+      "q": "要穿什么？",
+      "a": "包脚的鞋和不怕木屑的衣服，长发请扎起来。"
+    }
+  ],
+  "customSections": [
+    {
+      "title": "车间与停车",
+      "kicker": "到店",
+      "body": "园区北门进来第二栋，门口有木料堆；园区内可免费停车 4 小时。",
+      "image": "media/gen-workshop.jpg",
+      "imageAlt": "木工房车间"
+    }
+  ]
+}

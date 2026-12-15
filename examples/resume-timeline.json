@@ -1,0 +1,119 @@
+{
+  "lang": "zh-CN",
+  "siteTitle": "郑野｜生产管理",
+  "siteDescription": "十二年制造业现场管理，从班组长做到厂长。",
+  "theme": {
+    "palette": "forest"
+  },
+  "share": {
+    "image": "media/resume-avatar.jpg"
+  },
+  "footer": {
+    "text": "接受异地派驻",
+    "sign": "郑野"
+  },
+  "name": "郑野",
+  "enName": "ZHENG YE",
+  "photo": "media/gen-engineer.jpg",
+  "jobTitle": "生产经理 · 精密加工",
+  "contact": {
+    "phone": "133-0000-0000",
+    "email": "zhengye@example.com",
+    "city": "苏州",
+    "wechat": "zhengye_mfg"
+  },
+  "links": [
+    {
+      "label": "精益项目简报",
+      "url": "https://example.com/lean"
+    }
+  ],
+  "summary": "十二年都在车间，做过班组长、工艺、生产经理。\n最擅长的是把交期和良率同时往上拉，而不是二选一。",
+  "education": [
+    {
+      "school": "某某职业技术学院",
+      "degree": "大专",
+      "major": "机械制造与自动化",
+      "start": "2009.09",
+      "end": "2012.06",
+      "note": "在职完成本科自考（工商管理，2018）"
+    }
+  ],
+  "experience": [
+    {
+      "company": "某某精密制造",
+      "role": "生产经理",
+      "start": "2019.04",
+      "end": "至今",
+      "bullets": [
+        "管 3 条线、86 人，月产值约 1200 万",
+        "把换型时间从 95 分钟压到 40 分钟",
+        "良率从 94.2% 提到 98.1%，连续 14 个月无客诉"
+      ]
+    },
+    {
+      "company": "某某机械",
+      "role": "工艺工程师",
+      "start": "2015.08",
+      "end": "2019.03",
+      "bullets": [
+        "重排 12 道工序的工装与节拍",
+        "编写 40 份作业指导书，新人上手从 3 周缩到 9 天"
+      ]
+    },
+    {
+      "company": "某某五金",
+      "role": "班组长",
+      "start": "2012.07",
+      "end": "2015.07",
+      "bullets": [
+        "带 12 人班组，两班倒",
+        "连续 18 个月零安全事故"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "换型时间减半",
+      "role": "项目负责人",
+      "start": "2023.02",
+      "end": "2023.09",
+      "bullets": [
+        "用视频拆分换型动作，去掉 7 个等待环节",
+        "单次换型节省 55 分钟，年增产能约 6%"
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "group": "现场",
+      "items": [
+        "精益生产",
+        "5S",
+        "快速换型 SMED",
+        "安全管理"
+      ]
+    },
+    {
+      "group": "工具",
+      "items": [
+        "MES",
+        "Excel 排产",
+        "CAD 读图"
+      ]
+    }
+  ],
+  "awards": [
+    {
+      "title": "集团精益改善一等奖",
+      "year": "2023",
+      "issuer": "某某集团"
+    }
+  ],
+  "languages": [
+    {
+      "name": "英语",
+      "level": "可读写工艺文件"
+    }
+  ]
+}

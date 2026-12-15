@@ -1,0 +1,123 @@
+/* 一封信 —— 以文字为主角：姓名竖排成版心，正文像信一样窄，图片只做插图不抢戏 */
+:root{
+  --paper:#f8f7f3; --paper-2:#eeeee7; --ink:#1c1e1a; --ink-soft:#555a50;
+  --grey:#8a8f83; --line:#dedfd5; --accent:#3f5c3a;
+  --serif:"Songti SC","Noto Serif CJK SC","Source Han Serif SC",Georgia,serif;
+  --sans:-apple-system,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;
+  --mono:ui-monospace,"SF Mono","Cascadia Mono",Consolas,monospace;
+}
+
+body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.85;
+  -webkit-font-smoothing:antialiased}
+.letter{max-width:760px;margin:0 auto;padding:56px 32px 90px}
+
+/* ── 开场：一行小字 + 两个名字 + 日期，全部居中，靠字距和细线分层 ── */
+.open{text-align:center}
+.to{margin:0;font-size:12px;letter-spacing:.34em;color:var(--grey)}
+.names{display:flex;flex-direction:column;align-items:center;gap:2px;margin:0;
+  font-family:var(--serif);font-weight:400;line-height:1.08}
+.pair{display:flex;align-items:center;justify-content:center;gap:22px;margin-top:26px}
+.pf{width:74px;height:74px;border-radius:50%;object-fit:cover;background:var(--paper-2);flex:0 0 auto}
+.en{margin:10px 0 0;font-family:var(--mono);font-size:10.5px;letter-spacing:.22em;color:var(--grey)}
+.cover figcaption{margin-top:10px;text-align:center;font-size:12px;color:var(--grey);letter-spacing:.08em}
+.n{font-size:clamp(44px,8.4vw,82px);letter-spacing:.08em}
+.amp{font-size:clamp(18px,3vw,26px);color:var(--grey);font-style:italic;letter-spacing:0;margin:2px 0}
+.when{display:flex;flex-direction:column;gap:6px;margin:28px 0 0;font-family:var(--mono);font-size:13px;
+  color:var(--ink-soft)}
+.big{font-size:14px;letter-spacing:.18em;color:var(--ink)}
+.lunar{font-size:12px;color:var(--grey);letter-spacing:.06em}
+.clock{font-size:12.5px;color:var(--ink-soft)}
+.rule{width:38px;height:1px;background:var(--ink);border:0;margin:34px auto 0}
+
+/* ── 封面：一张图压住全宽，下面不加说明，交给正文 ── */
+.cover{margin:38px -32px 0}
+.cover img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;background:var(--paper-2)}
+
+/* ── 正文：窄栏、首字下沉，签名靠右 ── */
+.invite{margin-top:44px}
+.first{margin:0;font-family:var(--serif);font-size:17.5px;line-height:2.1;color:var(--ink-soft);
+  text-indent:2em}
+.sign{margin:22px 0 0;text-align:right;font-family:var(--serif);font-size:15px;color:var(--ink);
+  letter-spacing:.06em}
+
+/* ── 倒计时：四个数字并排，像信纸上的手写日期 ── */
+.count{margin-top:52px;text-align:center}
+.cl{margin:0 0 12px;font-size:12px;letter-spacing:.22em;color:var(--grey)}
+.cd-grid{display:flex;justify-content:center;gap:26px}
+.cd-i{display:flex;flex-direction:column;align-items:center;gap:2px}
+.cd-i b{font-family:var(--serif);font-size:clamp(26px,4.4vw,38px);font-weight:400;letter-spacing:.02em;
+  font-variant-numeric:tabular-nums}
+.cd-i i{font-style:normal;font-size:11px;color:var(--grey);letter-spacing:.1em}
+
+/* ── 故事：每章一段，编号在左，段落错位一点，避免整齐得发假 ── */
+.story{margin-top:64px}
+.chap + .chap{margin-top:54px}
+.chap:nth-child(even){margin-left:clamp(0px,4vw,48px)}
+.chap-h{padding-bottom:16px;border-bottom:1px solid var(--line)}
+.cno{font-family:var(--mono);font-size:11.5px;color:var(--accent);letter-spacing:.1em}
+.chap-h h2{margin:8px 0 0;font-family:var(--serif);font-size:clamp(21px,3vw,27px);font-weight:400;
+  letter-spacing:.02em;line-height:1.4}
+.csub{margin:6px 0 0;font-size:12.5px;color:var(--grey);letter-spacing:.04em}
+.cfig{margin:18px 0 0}
+.cfig img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover;background:var(--paper-2)}
+.cbody{margin:16px 0 0;font-family:var(--serif);font-size:16px;line-height:2.05;color:var(--ink-soft)}
+
+/* ── 相片：两列错落，第二列整体下移，形成手贴相册的感觉 ── */
+.gallery{margin-top:64px}
+.gl{margin:0 0 16px;font-size:11.5px;letter-spacing:.24em;color:var(--grey)}
+.g-grid{columns:2;column-gap:12px}
+.g-i{margin:0 0 12px;break-inside:avoid}
+.g-i img{display:block;width:100%;object-fit:cover;background:var(--paper-2)}
+.g-i:nth-child(4n+1) img{aspect-ratio:3/4}
+.g-i:nth-child(4n+2) img{aspect-ratio:1/1}
+.g-i:nth-child(4n+3) img{aspect-ratio:4/5}
+.g-i:nth-child(4n+4) img{aspect-ratio:3/2}
+.g-i figcaption{margin-top:6px;font-size:11.5px;color:var(--grey);letter-spacing:.04em}
+
+/* ── 几件小事：三条并列，前面一条短横 ── */
+.notes{margin-top:56px}
+.n-list{list-style:none;margin:0;padding:0}
+.n-list li{position:relative;padding:9px 0 9px 20px;border-top:1px solid var(--line);font-size:14px;
+  color:var(--ink-soft);line-height:1.85}
+.n-list li:first-child{border-top:0}
+.n-list li::before{content:"";position:absolute;left:0;top:18px;width:9px;height:1px;background:var(--accent)}
+
+/* ── 引文 ── */
+.quote{margin-top:60px;text-align:center;padding:0 8px}
+.quote blockquote{margin:0;font-family:var(--serif);font-size:clamp(18px,2.6vw,22px);line-height:1.95;
+  color:var(--ink)}
+.trans{margin:12px 0 0;font-size:12.5px;color:var(--grey);letter-spacing:.04em}
+
+/* 自定义区块 */
+.kick{margin:0 0 8px;font-size:13px;color:var(--accent)}
+.custom{margin-top:56px}
+.cbody{font-family:var(--serif);color:var(--ink-soft);line-height:2}
+.cstrip{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:16px}
+.cstrip img{width:100%;aspect-ratio:1/1;object-fit:cover;display:block;background:var(--paper-2)}
+.btn{display:inline-block;margin-top:18px;padding:10px 22px;border:1px solid var(--ink);color:var(--ink);
+  font-size:13px;text-decoration:none;letter-spacing:.06em}
+.btn:hover{background:var(--ink);color:var(--paper)}
+
+.secret{margin:56px 0 0;white-space:pre-line;text-align:center;font-family:var(--serif);font-size:13.5px;color:var(--grey);
+  letter-spacing:.08em}
+
+.foot{display:flex;flex-wrap:wrap;gap:6px 20px;justify-content:space-between;margin-top:54px;
+  padding-top:16px;border-top:1px solid var(--line);font-size:11.5px;color:var(--grey);
+  font-family:var(--mono);letter-spacing:.04em}
+.fs{color:var(--ink);font-family:var(--serif);letter-spacing:.08em;font-size:13px}
+
+.bgm{position:fixed;right:22px;bottom:22px;width:42px;height:42px;border-radius:50%;cursor:pointer;
+  border:1px solid var(--line);background:var(--paper);color:var(--ink);font-size:15px}
+.bgm[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--paper)}
+
+@media(max-width:640px){
+  .letter{padding:40px 20px 70px}
+  .cover{margin:32px -20px 0}
+  .cd-grid{gap:16px}
+  .pf{width:56px;height:56px}
+  .pair{gap:14px;flex-wrap:wrap}
+  .chap:nth-child(even){margin-left:0}
+  .g-grid{columns:2;column-gap:8px}
+  .g-i{margin-bottom:8px}
+  .foot{flex-direction:column}
+}

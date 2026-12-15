@@ -1,0 +1,72 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "company.schema.json",
+  "title": "公司/组织介绍",
+  "type": "object",
+  "properties": {
+    "lang": { "type": "string" },
+    "siteTitle": { "type": "string", "maxLength": 40 },
+    "siteDescription": { "type": "string", "maxLength": 80 },
+    "theme": { "$ref": "common.schema.json#/$defs/theme" },
+    "share": { "$ref": "common.schema.json#/$defs/share" },
+    "footer": { "$ref": "common.schema.json#/$defs/footer" },
+    "hiddenSections": { "$ref": "common.schema.json#/$defs/hiddenSections" },
+    "customSections": { "$ref": "common.schema.json#/$defs/customSections" },
+
+    "companyName": { "type": "string", "maxLength": 40 },
+    "enName": { "type": "string", "maxLength": 60 },
+    "logo": { "$ref": "common.schema.json#/$defs/image" },
+    "slogan": { "type": "string", "maxLength": 60 },
+    "intro": { "$ref": "common.schema.json#/$defs/text" },
+    "foundedYear": { "type": "string", "maxLength": 10 },
+    "stats": {
+      "type": "array",
+      "maxItems": 6,
+      "items": {
+        "type": "object",
+        "properties": {
+          "value": { "type": "string", "maxLength": 12 },
+          "label": { "type": "string", "maxLength": 20 }
+        },
+        "required": ["value", "label"]
+      }
+    },
+    "businesses": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "title": { "type": "string", "maxLength": 24 },
+          "desc": { "type": "string", "maxLength": 300 },
+          "image": { "$ref": "common.schema.json#/$defs/image" }
+        },
+        "required": ["title", "desc"]
+      }
+    },
+    "milestones": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "year": { "type": "string", "maxLength": 10 },
+          "text": { "type": "string", "maxLength": 120 }
+        },
+        "required": ["year", "text"]
+      }
+    },
+    "team": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": { "type": "string", "maxLength": 20 },
+          "role": { "type": "string", "maxLength": 30 },
+          "photo": { "$ref": "common.schema.json#/$defs/image" }
+        },
+        "required": ["name", "role"]
+      }
+    },
+    "contact": { "$ref": "common.schema.json#/$defs/contact" }
+  },
+  "required": ["siteTitle", "siteDescription", "companyName", "slogan", "intro", "businesses", "contact"]
+}

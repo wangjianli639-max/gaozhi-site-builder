@@ -1,0 +1,121 @@
+{
+  "lang": "zh-CN",
+  "siteTitle": "许知 & 陈屿｜婚礼",
+  "siteDescription": "2027 年 10 月 3 日，山里的一间民宿，只请三十个人。",
+  "theme": {
+    "palette": "slate"
+  },
+  "share": {
+    "image": "media/wedding-cover.jpg"
+  },
+  "footer": {
+    "text": "十月三日 15:00，半山民宿后院",
+    "sign": "许知 & 陈屿"
+  },
+  "groom": {
+    "name": "许知",
+    "enName": "XU ZHI",
+    "photo": "media/wedding-groom.jpg",
+    "tags": [
+      "编辑",
+      "写长信",
+      "喝手冲"
+    ]
+  },
+  "bride": {
+    "name": "陈屿",
+    "enName": "CHEN YU",
+    "photo": "media/wedding-bride.jpg",
+    "tags": [
+      "植物学",
+      "认得出每一棵树",
+      "早起"
+    ]
+  },
+  "date": "2027-10-03",
+  "time": "15:00",
+  "dateText": "2027 年 10 月 3 日 · 星期日",
+  "lunarText": "农历九月初四",
+  "venue": {
+    "name": "半山民宿",
+    "hall": "后院桂花树下",
+    "address": "浙江省某某县某某村",
+    "mapUrl": "https://uri.amap.com/search?keyword=%E6%B0%91%E5%AE%BF",
+    "shuttle": [
+      {
+        "label": "高铁站接驳",
+        "time": "13:30",
+        "note": "一辆中巴，认牌子「许陈」"
+      },
+      {
+        "label": "返程",
+        "time": "次日 10:00",
+        "note": "送到高铁站"
+      }
+    ]
+  },
+  "cover": {
+    "photo": "media/wedding-cover.jpg",
+    "kicker": "许知 & 陈屿",
+    "verticalText": "山中三日",
+    "whisper": "住一晚再走，房间都留好了"
+  },
+  "invitation": {
+    "to": "你",
+    "body": "这封信写给三十个人。\n十月三日，山里，桂花该开了。我们不办仪式，只在树下吃一顿晚饭，第二天早上一起走一段山路。房间都留好了，你只要来。"
+  },
+  "quote": "山不说话，但一直在。",
+  "quoteTranslation": "",
+  "story": [
+    {
+      "chapter": "一",
+      "title": "一棵树",
+      "subtitle": "2019 年，标本室",
+      "body": "她给他讲一棵树怎么认，他记了四页笔记，后来写成一篇稿子。",
+      "photo": "media/wedding-story-1.jpg"
+    },
+    {
+      "chapter": "二",
+      "title": "很多封信",
+      "subtitle": "2020–2022 年，两地",
+      "body": "两年里写了 87 封信，最长的一封 11 页，最短的一封只有一句「今天下雨」。",
+      "photo": "media/wedding-story-2.jpg"
+    },
+    {
+      "chapter": "三",
+      "title": "山里",
+      "subtitle": "2025 年，一起看房",
+      "body": "看了七处，最后选了半山这一间，因为后院有一棵老桂花树。",
+      "photo": "media/wedding-g3.jpg"
+    }
+  ],
+  "gallery": [
+    {
+      "src": "media/gen-wedding-courtyard.jpg",
+      "alt": "山中合照",
+      "caption": "后院"
+    },
+    {
+      "src": "media/gen-teahill.jpg",
+      "alt": "桂花",
+      "caption": "十月初的桂花"
+    }
+  ],
+  "music": {
+    "src": "media/bgm.wav",
+    "title": "山里的一首",
+    "artist": "朋友弹的"
+  },
+  "countdown": {
+    "enabled": true
+  },
+  "notes": [
+    "婚礼当天事务繁忙，若招待不周，请多包涵。",
+    "如果拍到了新娘的照片，请帮她美图一下。",
+    "剩下的，就请大家玩得开心。"
+  ],
+  "secret": {
+    "title": "请带一样东西",
+    "text": "带一本你愿意留下的书，放进后院的木箱，走的时候可以换走一本别人的。"
+  }
+}

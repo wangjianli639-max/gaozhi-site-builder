@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="{{lang}}">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>{{siteTitle}}</title>
+<meta name="description" content="{{siteDescription}}">
+<meta name="theme-color" content="#f9f7f2">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{{siteTitle}}">
+<meta property="og:description" content="{{siteDescription}}">
+<meta property="og:image" content="{{share.image}}">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="assets/runtime.css">
+<link rel="stylesheet" href="assets/theme.css">
+</head>
+<body>
+
+<div class="note">
+
+  <header class="top">
+    <h1>{{name}}</h1>
+    <p class="role">{{role}}</p>
+    {{#if bio}}<p class="bio">{{bio|br}}</p>{{/if}}
+    <p class="mail">
+      {{#if contact.email}}<a href="mailto:{{contact.email}}">{{contact.email}}</a>{{/if}}
+      {{#if contact.city}}<span>{{contact.city}}</span>{{/if}}
+    </p>
+  </header>
+
+  <main class="entries">
+    {{#unless derived.hidden.works}}
+    {{#each works}}
+    <article data-sec="works" class="en" data-reveal>
+      <div class="en-h">
+        {{#if year}}<span class="yr">{{year}}</span>{{/if}}
+        <h2>{{#if link}}<a href="{{link}}" target="_blank" rel="noopener">{{title}}</a>{{else}}{{title}}{{/if}}</h2>
+      </div>
+      {{#if summary}}<p class="tx">{{summary}}</p>{{/if}}
+      {{#if detail}}<ul class="dt">{{#each detail}}<li>{{this}}</li>{{/each}}</ul>{{/if}}
+      {{#if cover}}<figure class="fig"><img src="{{cover}}" alt="{{title}}" data-lightbox></figure>{{/if}}
+      {{#if tags}}<p class="tg">{{#each tags}}<span>{{this}}</span>{{/each}}</p>{{/if}}
+    </article>
+    {{/each}}
+    {{/unless}}
+  </main>
+
+  {{#unless derived.hidden.services}}
+  {{#if services}}
+  <section data-sec="services" class="svc" data-reveal>
+    <h2 class="lab">能帮你做什么</h2>
+    {{#each services}}
+    <p class="svc-i"><b>{{title}}</b>{{desc}}{{#if price}}<span class="pr">{{price}}</span>{{/if}}</p>
+    {{/each}}
+  </section>
+  {{/if}}
+  {{/unless}}
+
+  {{#if clients}}
+  <section class="cl" data-reveal>
+    <h2 class="lab">合作过</h2>
+    <p class="cl-l">{{#each clients}}<span>{{this}}</span>{{/each}}</p>
+  </section>
+  {{/if}}
+
+  {{#each customSections}}
+  <section data-block="{{@index}}" class="cu" data-reveal>
+    <h2 class="lab">{{title}}</h2>
+    {{#if kicker}}<p class="kick">{{kicker}}</p>{{/if}}
+    {{#if image}}<figure class="fig"><img src="{{image}}" alt="{{imageAlt}}" data-lightbox></figure>{{/if}}
+    {{#if body}}<div class="tx">{{body|br}}</div>{{/if}}
+    {{#if images}}<div class="strip">{{#each images}}<img src="{{this}}" alt="" data-lightbox>{{/each}}</div>{{/if}}
+    {{#if buttonUrl}}<a class="btn" href="{{buttonUrl}}" target="_blank" rel="noopener">{{#if buttonLabel}}{{buttonLabel}}{{else}}查看详情{{/if}}</a>{{/if}}
+  </section>
+  {{/each}}
+
+  <footer class="foot">
+    <span>{{#if footer.sign}}{{footer.sign}}{{else}}{{name}}{{/if}}</span>
+    <span>{{#if footer.text}}{{footer.text}}{{else}}{{derived.year}}{{/if}}</span>
+  </footer>
+</div>
+
+<script src="assets/runtime.js"></script>
+</body>
+</html>

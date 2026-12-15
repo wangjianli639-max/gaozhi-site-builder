@@ -1,0 +1,46 @@
+{
+  "lang": "zh-CN",
+  "siteTitle": "青禾心理｜机构介绍",
+  "siteDescription": "面向青少年与家庭的心理健康服务机构。",
+  "theme": { "palette": "paper" },
+  "share": { "image": "media/company-biz-1.jpg" },
+  "footer": { "text": "让每一次求助都被认真对待", "sign": "青禾心理" },
+
+  "companyName": "青禾心理健康服务中心",
+  "enName": "QINGHE MENTAL HEALTH",
+  "logo": "media/logo.svg",
+  "slogan": "让每一次求助，都被认真对待。",
+  "intro": "青禾心理成立于 2018 年，专注青少年与家庭的心理健康服务。\n团队由心理咨询师、心理学教师与社工组成，\n提供个体咨询、团体辅导、家长课堂与校园心理支持。",
+  "foundedYear": "2018",
+
+  "stats": [
+    { "value": "8 年", "label": "服务经验" },
+    { "value": "120+", "label": "合作学校" },
+    { "value": "3,600", "label": "累计个案" }
+  ],
+
+  "businesses": [
+    { "title": "个体咨询", "desc": "面向青少年与家长的一对一咨询，涵盖情绪、学业、人际与亲子议题。", "image": "media/company-biz-1.jpg" },
+    { "title": "团体辅导", "desc": "按主题设计 6~8 次结构化团体，帮助学生在互动中练习技能。", "image": "media/company-biz-2.jpg" },
+    { "title": "校园支持", "desc": "为学校提供心理测评、危机干预流程与教师培训。", "image": "media/company-biz-3.jpg" }
+  ],
+
+  "milestones": [
+    { "year": "2018", "text": "中心成立，首批 3 位咨询师入驻。" },
+    { "year": "2021", "text": "启动校园心理支持项目，合作学校突破 50 所。" },
+    { "year": "2024", "text": "发布青少年学业压力自助课程。" }
+  ],
+
+  "team": [
+    { "name": "林静", "role": "创始人 · 注册心理师", "photo": "media/person-lin.jpg" },
+    { "name": "赵航", "role": "团体辅导负责人", "photo": "media/person-zhao.jpg" }
+  ],
+
+  "contact": {
+    "address": "上海市徐汇区某某路 100 号 3 层",
+    "phone": "021-0000-0000",
+    "email": "hello@example.com",
+    "hours": "周一至周六 9:00 — 18:00",
+    "mapUrl": "https://uri.amap.com/search?keyword=%E4%B8%8A%E6%B5%B7%E5%B8%82%E5%BE%90%E6%B1%87%E5%8C%BA"
+  }
+}
